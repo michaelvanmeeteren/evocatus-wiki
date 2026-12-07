@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title }} · Evocatus Wiki</title>
+<style>
+  :root { --bg: #474747; --panel: #3a3a3a; --ink: #e8e8e8; --dim: #b4b4b4; --line: #8a8a8a; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 Georgia, "Times New Roman", serif; }
+  .wrap { display: flex; min-height: 100vh; }
+  nav { flex: 0 0 230px; background: var(--panel); border-right: 1px solid var(--line); padding: 28px 22px; position: sticky; top: 0; align-self: flex-start; height: 100vh; }
+  nav .brand { font: 600 13px/1 system-ui, sans-serif; letter-spacing: .32em; text-transform: uppercase; color: var(--ink); text-decoration: none; display: block; margin-bottom: 26px; }
+  nav a { display: block; color: var(--dim); text-decoration: none; padding: 6px 0; font: 15px/1.4 system-ui, sans-serif; }
+  nav a:hover, nav a.on { color: var(--ink); }
+  nav a.on::before { content: "▪ "; }
+  main { flex: 1; max-width: 860px; padding: 40px 48px 80px; }
+  h1, h2 { font-family: system-ui, sans-serif; font-weight: 300; letter-spacing: .12em; text-transform: uppercase; }
+  h1 { font-size: 30px; border-bottom: 1px solid var(--line); padding-bottom: 14px; }
+  h2 { font-size: 19px; margin-top: 44px; }
+  a { color: var(--ink); }
+  img { width: 100%; height: auto; display: block; border: 1px solid var(--line); margin: 26px 0 6px; }
+  p > em:only-child { display: block; color: var(--dim); font-size: 15px; margin-bottom: 24px; }
+  table { border-collapse: collapse; width: 100%; font-size: 15px; margin: 18px 0; }
+  th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: var(--panel); font-family: system-ui, sans-serif; font-weight: 600; }
+  code { background: var(--panel); padding: 1px 5px; font-size: 14px; }
+  @media (max-width: 760px) {
+    .wrap { display: block; }
+    nav { position: static; height: auto; border-right: 0; border-bottom: 1px solid var(--line); padding: 18px; }
+    nav a { display: inline-block; margin-right: 14px; }
+    main { padding: 24px 18px 60px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <a class="brand" href="{{ '/' | relative_url }}">Evocatus</a>
+    {% assign pages_nav = "index.html|Start,aletheia.html|Hoofdstuk I – Aletheia,vitium.html|Hoofdstuk II – Vitium,arcana.html|Hoofdstuk III – Arcana,athanor.html|Hoofdstuk IV – Athanor,puzzels.html|Puzzels" | split: "," %}
+    {% for item in pages_nav %}{% assign p = item | split: "|" %}
+    <a href="{{ p[0] | relative_url }}"{% if page.url == "/" and p[0] == "index.html" %} class="on"{% elsif page.url contains p[0] %} class="on"{% endif %}>{{ p[1] }}</a>
+    {% endfor %}
+  </nav>
+  <main>
+{{ content }}
+  </main>
+</div>
+</body>
+</html>

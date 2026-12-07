@@ -1,0 +1,5 @@
+title: Evocatus Wiki
+baseurl: /evocatus-wiki
+markdown: kramdown
+kramdown:
+  input: GFM
