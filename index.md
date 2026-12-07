@@ -42,10 +42,10 @@ This wiki is updated whenever something in the game changes.
 A boss dies once all its crystals (weak spots) have been torn out. The health bar at the top counts every block still attached.
 
 - **Cluster.** A crystal is made of 1 to 8 blocks; every tear breaks one off. The further into the game, the bigger the clusters (one more block every four bosses).
-- **Cage (sealed).** The crystal sits behind stone bars. You can see it, but your harpoon glances off.
+- **Sealed.** Crystals hidden inside the stone. You cannot see or hook them until the trick: then they burst out as clusters.
 - **Heart (hidden).** A big crystal, usually on the back, that only appears once the boss has been tricked.
-- **The trick.** Every boss has an opening that takes skill. Pull it off and the boss lies open for a few seconds: cages spring open, the heart grows out, and tearing does not cut that chance short.
-- **Trick crystal.** For bosses where the trick needs you to hook a crystal, the last of it stays hanging by one block while there are still cages or a heart. That way a fight cannot get stuck.
+- **The trick.** Every boss has an opening that takes skill. Pull it off and the boss lies open for a few seconds: the sealed clusters burst out, the heart grows out, and tearing does not cut that chance short.
+- **Trick crystal.** For bosses where the trick needs you to hook a crystal, the last of it stays hanging by one block while there are still sealed crystals or a heart. That way a fight cannot get stuck.
 
 How the trick works for each boss is on the [boss pages](bosses.html).
 
