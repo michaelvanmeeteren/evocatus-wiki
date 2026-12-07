@@ -21,7 +21,7 @@ crumb: "aletheia"
 
 # The Cliff Goat
 
-**The Cliff Goat** (Capricornus (the Goat)) is a boss in [Chapter I – Aletheia]({{ '/aletheia.html' | relative_url }}). Lean and sure-footed, long horns sweeping straight back, a beard of stone and a mantle of overlapping plates like scales (the sea-goat's tail, worn as armour).
+**The Cliff Goat** (Capricornus (the Goat)) is a boss in [Chapter I – Aletheia]({{ '/aletheia.html' | relative_url }}). An ibex of stone, stocky and sure-footed on split hooves, neck held high, a beard of stone, and two great ridged horns sweeping up and back over him like sickles, crystal at their tips. The Goat is cut into his flanks.
 
 <blockquote class="q">Up here the air is clean. Down there is only you.<cite>on waking</cite></blockquote>
 

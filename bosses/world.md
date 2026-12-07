@@ -21,7 +21,7 @@ crumb: "arcana"
 
 # The World, Dancing
 
-**The World, Dancing** (Card XXI – The World, final boss of Chapter III) is a boss in [Chapter III – The Arcana]({{ '/arcana.html' | relative_url }}). The very first Evocatus. She finished every contract she was given; when there was nothing left to do, she dealt out the Arcana, laid the others on the cards and kept the last card for herself. Now she dances. In the corners of her card stand the four creatures of the fixed signs: bull, lion, eagle and man. The same four you met first in Aletheia.
+**The World, Dancing** (Card XXI – The World, final boss of Chapter III) is a boss in [Chapter III – The Arcana]({{ '/arcana.html' | relative_url }}). The very first Evocatus. She finished every contract she was given; when there was nothing left to do, she dealt out the Arcana, laid the others on the cards and kept the last card for herself. Now she dances, a wand in each hand, inside a wreath of laurel that turns round her and never stops. In the corners of her card stand the four creatures of the fixed signs: bull, lion, eagle and man. The same four you met first in Aletheia.
 
 <blockquote class="q">Every contract, done. Every one. So I dance. Will you?<cite>on waking</cite></blockquote>
 

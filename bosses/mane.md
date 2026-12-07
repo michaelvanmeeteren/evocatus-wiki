@@ -21,7 +21,7 @@ crumb: "aletheia"
 
 # The Sun Mane
 
-**The Sun Mane** (Leo (the Lion)) is a boss in [Chapter I – Aletheia]({{ '/aletheia.html' | relative_url }}). Broad-chested in heavy plate, a mane of crystal spikes standing out round his helm like the sun's rays, and gauntlets ending in three crystal talons. The Lion is cut into his breastplate.
+**The Sun Mane** (Leo (the Lion)) is a boss in [Chapter I – Aletheia]({{ '/aletheia.html' | relative_url }}). A great cat of stone on four legs, deep-chested and long, a mane of crystal rays standing out round his face like the sun, and a little crystal sun at the end of his tail. The Lion is cut into his flanks.
 
 <blockquote class="q">Kneel. The sun still rises over this court, and so do I.<cite>on waking</cite></blockquote>
 

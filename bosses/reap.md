@@ -21,7 +21,7 @@ crumb: "aletheia"
 
 # The Harvest Maiden
 
-**The Harvest Maiden** (Virgo (the Maiden)) is a boss in [Chapter I – Aletheia]({{ '/aletheia.html' | relative_url }}). Tall and slender, her armour falling to the ground like a long robe, a deep hood, a sheaf of crystal ears on her back and a great stone scythe with a crystal edge.
+**The Harvest Maiden** (Virgo (the Maiden)) is a boss in [Chapter I – Aletheia]({{ '/aletheia.html' | relative_url }}). Tall and slender, her armour falling to the ground like a long robe, her face uncovered under a circlet with her bright star (Spica) on it. Great stone wings with crystal feathers stand behind her; she holds a sheaf of crystal ears, and a scythe whose blade is a sickle moon.
 
 <blockquote class="q">Nothing has grown here in a hundred years. I bring it in all the same.<cite>on waking</cite></blockquote>
 

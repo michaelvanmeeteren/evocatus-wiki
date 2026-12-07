@@ -21,7 +21,7 @@ crumb: "vitium"
 
 # The Open Mouth
 
-**The Open Mouth** (Sin V (Gluttony)) is a boss in [Chapter II – Vitium]({{ '/vitium.html' | relative_url }}). An Evocatus who took the hearts of what he hunted, as he was meant to, and then went on taking: everything, until there was nothing he had not tried to swallow. A belly like a cask, a little head, and a jaw that opens far wider than it should.
+**The Open Mouth** (Sin V (Gluttony)) is a boss in [Chapter II – Vitium]({{ '/vitium.html' | relative_url }}). An Evocatus who took the hearts of what he hunted, as he was meant to, and then went on taking, until there was nothing he had not tried to swallow. Now there is nothing left of him but the mouth: a great dome of an upper jaw with beady eyes on top, a lower jaw that drops far wider than it should, crystal teeth, little arms, and two short legs to carry it about.
 
 <blockquote class="q">Ah. Something new. I haven't tried you yet.<cite>on waking</cite></blockquote>
 

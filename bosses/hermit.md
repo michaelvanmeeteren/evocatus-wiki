@@ -21,7 +21,7 @@ crumb: "arcana"
 
 # The Hermit, Who Keeps the Lamp
 
-**The Hermit, Who Keeps the Lamp** (Card IX – The Hermit) is a boss in [Chapter III – The Arcana]({{ '/arcana.html' | relative_url }}). He took the Arcana contract to get away from everyone, and has not spoken since. An old man, hooded, a staff in one hand and a lantern with a star burning in it in the other. He has walked his card in the dark so long he no longer needs to see. He listens.
+**The Hermit, Who Keeps the Lamp** (Card IX – The Hermit) is a boss in [Chapter III – The Arcana]({{ '/arcana.html' | relative_url }}). He took the Arcana contract to get away from everyone, and has not spoken since. An old owl, big as a house, a lantern with a star burning in it hung from one wing. He has kept his card in the dark so long he no longer needs the lamp: in the dark his eyes go round and round, and he listens, until they find you.
 
 <blockquote class="q">Shh. Listen.<cite>on waking</cite></blockquote>
 
@@ -49,7 +49,7 @@ RELAY after the fall:
 | --- | --- |
 | Shutter | He shuts the lantern and the world goes dark. In the dark he listens and lunges at any sound (a dash, a footstep), on past where he heard you, and he stops for nothing. |
 | Flare | He throws the lantern open: a ring of light runs out over the floor. |
-| Staff | Up close, the staff brought down. |
+| Wing | Up close, a wing brought down. |
 | Stones | Loose rock comes down from his peak. |
 
 ## The trick

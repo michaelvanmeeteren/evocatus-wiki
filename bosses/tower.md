@@ -21,7 +21,7 @@ crumb: "arcana"
 
 # The Tower, Struck
 
-**The Tower, Struck** (Card XVI – The Tower) is a boss in [Chapter III – The Arcana]({{ '/arcana.html' | relative_url }}). A man who built himself up and up till he was more tower than man: a body of laid stone, a head of battlements, and somewhere inside it the lightning that broke him the first time.
+**The Tower, Struck** (Card XVI – The Tower) is a boss in [Chapter III – The Arcana]({{ '/arcana.html' | relative_url }}). A man who built himself up and up till he was nothing but tower: a round keep of laid stone walking on two pillars, turrets hung on his sides for arms, his top blown open, and the old crack running all the way down where the lightning broke him the first time.
 
 <blockquote class="q">Higher. I built it higher. Look how high.<cite>on waking</cite></blockquote>
 

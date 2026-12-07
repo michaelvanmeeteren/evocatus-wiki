@@ -21,7 +21,7 @@ crumb: "vitium"
 
 # The Unbowed
 
-**The Unbowed** (Sin VII (Pride)) is a boss in [Chapter II – Vitium]({{ '/vitium.html' | relative_url }}). The first Evocatus, he says, and the best, and he never once looked down. Tall, robed to the floor, a crown grown into his head and a sceptre as long as he is, his chin always lifted.
+**The Unbowed** (Sin VII (Pride)) is a boss in [Chapter II – Vitium]({{ '/vitium.html' | relative_url }}). The first Evocatus, he says, and the best, and he never once looked down. A peacock as tall as a house, his train fanned behind him and every feather an eye, a crest grown into his head like a crown, and one long feather of his own in his wing for a sceptre. His beak always lifted.
 
 <blockquote class="q">Kneel. Everyone kneels. You will too, before the end.<cite>on waking</cite></blockquote>
 

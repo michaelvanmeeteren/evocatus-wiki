@@ -21,7 +21,7 @@ crumb: "aletheia"
 
 # The Hollow Pair
 
-**The Hollow Pair** (Gemini (the Twins)) is a boss in [Chapter I – Aletheia]({{ '/aletheia.html' | relative_url }}). Two veiled sisters, each with a crystal blade in her outer hand. Between their inner hands hangs a chain of light they never let go of. Each bears half of the constellation; her bright star (Castor or Pollux) is on her brow.
+**The Hollow Pair** (Gemini (the Twins)) is a boss in [Chapter I – Aletheia]({{ '/aletheia.html' | relative_url }}). Two great wolves of stone, lean and long-legged, hackles of crystal down their backs. Between their collars runs a chain of light, a leash neither will slip. Each bears half of the constellation: her stick figure on her flank, her bright star (Castor or Pollux) on her brow.
 
 <blockquote class="q">Sister, stay close. Like the old days.<cite>on waking</cite></blockquote>
 
@@ -44,7 +44,7 @@ Outside the arena a shade waits and speaks of this boss:
 | Attack | What happens |
 | --- | --- |
 | Chain | They stand either side of you and sweep the chain through you. Jump it or dash through it (nothing hits you mid-dash). |
-| Blade | Up close a sister cuts with her blade. |
+| Paws and jaws | Up close a wolf rears and comes down on you with her forepaws, or lunges and snaps. |
 | Pincer | Now and then both rush at you at once from either side. |
 
 ## The trick

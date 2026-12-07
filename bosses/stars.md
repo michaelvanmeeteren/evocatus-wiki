@@ -21,7 +21,7 @@ crumb: "aletheia"
 
 # The Star Watcher
 
-**The Star Watcher** (Final boss of Chapter I) is a boss in [Chapter I – Aletheia]({{ '/aletheia.html' | relative_url }}). The one who drew the twelve signs in the sky over Aletheia and gave each Evocatus their sign. Tall and thin in a long robe, a hood crowned with crystal stars, and a staff with a star at its tip: his stylus. All twelve signs are cut small on his breast.
+**The Star Watcher** (Final boss of Chapter I) is a boss in [Chapter I – Aletheia]({{ '/aletheia.html' | relative_url }}). The one who drew the twelve signs in the sky over Aletheia and gave each Evocatus their sign. A tall mantle with nobody in it: its hood crowned with crystal stars and two stars for eyes in the dark of it, its sleeves empty, and inside it, where it falls open, the night sky with the chart of the twelve signs. A staff floats in the right sleeve with a star at its tip: his stylus.
 
 <blockquote class="q">Twelve signs. I drew every one of them. And here you are, the thirteenth.<cite>on waking</cite></blockquote>
 

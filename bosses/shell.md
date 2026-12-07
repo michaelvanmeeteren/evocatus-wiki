@@ -21,7 +21,7 @@ crumb: "aletheia"
 
 # The Moon Shell
 
-**The Moon Shell** (Cancer (the Crab)) is a boss in [Chapter I – Aletheia]({{ '/aletheia.html' | relative_url }}). Low and wide, a great domed shell over his back, his right arm one huge claw held up like a shield, his left a small quick pincer. The Crab is cut into his shell. There is nothing on the shield.
+**The Moon Shell** (Cancer (the Crab)) is a boss in [Chapter I – Aletheia]({{ '/aletheia.html' | relative_url }}). A true crab of stone: a wide low shell on eight legs, eyes on stalks over its rim, his right claw one huge flat hand held across his front like a shield, his left a small quick pincer. The Crab is cut into his shell. There is nothing on the shield.
 
 <blockquote class="q">The tide comes in. The tide goes out. I stay where I am.<cite>on waking</cite></blockquote>
 

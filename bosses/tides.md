@@ -21,7 +21,7 @@ crumb: "aletheia"
 
 # The Two Tides
 
-**The Two Tides** (Pisces (the Fishes)) is a boss in [Chapter I – Aletheia]({{ '/aletheia.html' | relative_url }}). Two Evocati who drowned together. Sleek and quick, fin-crests on helm and forearms, scaled armour and a long tail-plate. A cord of light runs between their waists.
+**The Two Tides** (Pisces (the Fishes)) is a boss in [Chapter I – Aletheia]({{ '/aletheia.html' | relative_url }}). Two Evocati who drowned together. Now two great fish of stone that swim in the air above the water, blunt-headed and deep-bodied, crystal rays in their fins. A cord of light runs between their tails.
 
 <blockquote class="q">Two of us went under. Two of us came up. Not the same two.<cite>on waking</cite></blockquote>
 

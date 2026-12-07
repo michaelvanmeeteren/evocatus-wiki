@@ -21,7 +21,7 @@ crumb: "aletheia"
 
 # The Far Warden
 
-**The Far Warden** (Sagittarius (the Archer)) is a boss in [Chapter I – Aletheia]({{ '/aletheia.html' | relative_url }}). Lean and long-legged in close stone armour, a crest of crystal arrowheads along his helm, a quiver of crystal shafts on his back and a great stone bow. The Archer's Teapot is cut into his breastplate.
+**The Far Warden** (Sagittarius (the Archer)) is a boss in [Chapter I – Aletheia]({{ '/aletheia.html' | relative_url }}). A bird of prey that stands like a man: a hawk's head with a hooked beak and a crest of crystal feathers, wings folded down his back, a fanned tail, long bird's legs on talons, and still a man's arms for the great stone bow. The Archer's Teapot is cut into his breastplate.
 
 <blockquote class="q">You walked into my sight. Few walk out of it.<cite>on waking</cite></blockquote>
 

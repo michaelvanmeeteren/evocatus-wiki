@@ -21,7 +21,7 @@ crumb: "vitium"
 
 # The Long Sleeper
 
-**The Long Sleeper** (Sin IV (Sloth)) is a boss in [Chapter II – Vitium]({{ '/vitium.html' | relative_url }}). An Evocatus who lay down between two contracts and never saw a reason to get up. Huge and soft, wrapped in his bedclothes, head too heavy for his neck, eyes half shut. Slow in everything, and what he does is heavy.
+**The Long Sleeper** (Sin IV (Sloth)) is a boss in [Chapter II – Vitium]({{ '/vitium.html' | relative_url }}). An Evocatus who lay down between two contracts and never saw a reason to get up. Now a great snail of stone: a soft foot, a shell wound in on itself on his back, eyes on stalks with their lids half down, and still the nightcap he lay down in. Slow in everything, and what he does is heavy.
 
 <blockquote class="q">Mm. Is it morning. Go away. Come back when it isn't.<cite>on waking</cite></blockquote>
 

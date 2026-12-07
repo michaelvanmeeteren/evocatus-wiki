@@ -21,7 +21,7 @@ crumb: "aletheia"
 
 # The Buried Sting
 
-**The Buried Sting** (Scorpio (the Scorpion)) is a boss in [Chapter I – Aletheia]({{ '/aletheia.html' | relative_url }}). Hunched and broad in plated stone, his hands grown into great crystal-lined pincers, and from the small of his back a jointed stone tail curls over his head to a crystal sting. The Scorpion is cut into his back.
+**The Buried Sting** (Scorpio (the Scorpion)) is a boss in [Chapter I – Aletheia]({{ '/aletheia.html' | relative_url }}). A true scorpion of plated stone: a low body on eight legs, great crystal-toothed pincers held out before him, and a jointed tail curling up and forward over his head to a crystal sting. The Scorpion is cut into his back.
 
 <blockquote class="q">The sand carries every step. I hear all of yours.<cite>on waking</cite></blockquote>
 

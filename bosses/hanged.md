@@ -21,7 +21,7 @@ crumb: "arcana"
 
 # The Hanged Man
 
-**The Hanged Man** (Card XII – The Hanged Man) is a boss in [Chapter III – The Arcana]({{ '/arcana.html' | relative_url }}). He hangs head down by one foot from a rope that goes up into the dark, and nobody has ever seen what holds the other end. He drifts over his card until he is above you.
+**The Hanged Man** (Card XII – The Hanged Man) is a boss in [Chapter III – The Arcana]({{ '/arcana.html' | relative_url }}). A wooden puppet hung head down by one foot. Strings run from his hands, his knee and his back up to a cross of wood in the dark, and from it one line higher still: nobody has ever seen the hand that works him. He drifts over his card until he is above you.
 
 <blockquote class="q">Everything is the right way up from here. You'll see.<cite>on waking</cite></blockquote>
 

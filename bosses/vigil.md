@@ -21,7 +21,7 @@ crumb: "aletheia"
 
 # Vigil, the Bull
 
-**Vigil, the Bull** (Taurus (the Bull)) is a boss in [Chapter I – Aletheia]({{ '/aletheia.html' | relative_url }}). A broad warrior in stone armour with a crystal-headed maul. Crystal horns have grown out through his helm; the stars of the Bull are cut into his breastplate, and his weak spots sit on those stars. He held his plaza longer than anyone held anything.
+**Vigil, the Bull** (Taurus (the Bull)) is a boss in [Chapter I – Aletheia]({{ '/aletheia.html' | relative_url }}). A hulk of stone that goes on its knuckles like an ape: a vast armoured chest and shoulders, arms long enough to walk on, short legs, and a bull's head where his helm was, crystal horns grown out of it. The stars of the Bull are cut into his breastplate, and his weak spots sit on those stars. He held his plaza longer than anyone held anything.
 
 <blockquote class="q">...another one. There is always another one.<cite>on waking</cite></blockquote>
 
@@ -43,8 +43,8 @@ Outside the arena a shade waits and speaks of this boss:
 
 | Attack | What happens |
 | --- | --- |
-| Maul smash | He smashes the maul into the ground: a shock ring rolls out over the plaza. |
-| Sweep | Up close he swings the maul round. |
+| Fist | He brings a fist down into the ground: a shock ring rolls out over the plaza. |
+| Sweep | Up close he swings a long arm round. |
 | Charge | He paws the ground, lowers his horns and runs straight at where you stood. |
 
 ## The trick

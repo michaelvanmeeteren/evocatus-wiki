@@ -21,7 +21,7 @@ crumb: "aletheia"
 
 # The Wellkeeper
 
-**The Wellkeeper** (Aquarius (the Water-Bearer)) is a boss in [Chapter I – Aletheia]({{ '/aletheia.html' | relative_url }}). A tall robed figure, hooded, carrying a great stone urn; what spills from it is crystal. The Water-Bearer is cut into the robe. He kept the water clean for a city that was already gone.
+**The Wellkeeper** (Aquarius (the Water-Bearer)) is a boss in [Chapter I – Aletheia]({{ '/aletheia.html' | relative_url }}). The statue of a fountain: a tall robed figure, hooded, standing waist-deep in his own stone basin, a great urn in his hand pouring a stream that has set to crystal. He does not walk: the whole fountain grinds across the floor. The Water-Bearer is cut into the robe. He kept the water clean for a city that was already gone.
 
 <blockquote class="q">You came by the water road. So did I, long ago.<cite>on waking</cite></blockquote>
 

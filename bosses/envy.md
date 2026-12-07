@@ -21,7 +21,7 @@ crumb: "vitium"
 
 # The Borrowed Face
 
-**The Borrowed Face** (Sin II (Envy)) is a boss in [Chapter II – Vitium]({{ '/vitium.html' | relative_url }}). An Evocatus who could never be the one sent first, and so learned to be whoever was. Long and thin, a smooth mask for a face, and on his right arm a launcher like yours, made from memory and not quite right.
+**The Borrowed Face** (Sin II (Envy)) is a boss in [Chapter II – Vitium]({{ '/vitium.html' | relative_url }}). An Evocatus who could never be the one sent first, and so learned to be whoever was. Now a chameleon of stone, low on four sprawled legs, a tail curled under him, turret eyes that each look their own way, and your own face scratched into his casque. His launcher, made from memory and not quite right, is his tongue.
 
 <blockquote class="q">You. They sent you. They should have sent me. Let me show you how it's done.<cite>on waking</cite></blockquote>
 

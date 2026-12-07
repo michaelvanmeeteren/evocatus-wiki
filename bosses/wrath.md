@@ -21,7 +21,7 @@ crumb: "vitium"
 
 # The Kindled Brow
 
-**The Kindled Brow** (Sin III (Wrath)) is a boss in [Chapter II – Vitium]({{ '/vitium.html' | relative_url }}). An Evocatus who was angry once, with reason, and found it was the only thing that ever made him strong. Broad and bare to the waist, fists bound in iron, the crystal running through him in veins that brighten as he burns. Every crystal you take and every blow he throws feeds it.
+**The Kindled Brow** (Sin III (Wrath)) is a boss in [Chapter II – Vitium]({{ '/vitium.html' | relative_url }}). An Evocatus who was angry once, with reason, and found it was the only thing that ever made him strong. Now he walks burning: a heavy body of smouldering stone, fists like coals, tongues of flame leaping off his shoulders, back, arms and legs, a tall flame for hair. Every crystal you take and every blow he throws feeds it.
 
 <blockquote class="q">Good. Good. Somebody to hit.<cite>on waking</cite></blockquote>
 
