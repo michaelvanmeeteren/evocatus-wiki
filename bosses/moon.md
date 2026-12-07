@@ -21,7 +21,7 @@ crumb: "arcana"
 
 # The Moon, Many-Faced
 
-**The Moon, Many-Faced** (Card XVIII – The Moon) is a boss in [Chapter III – The Arcana]({{ '/arcana.html' | relative_url }}). She was sent to the Arcana to find out what was true, and found that nothing out here quite is. She learned to be several of herself. Pale and tall, her face a round of white stone, a crescent standing on her head.
+**The Moon, Many-Faced** (Card XVIII – The Moon) is a boss in [Chapter III – The Arcana]({{ '/arcana.html' | relative_url }}). She was sent to the Arcana to find out what was true, and found that nothing out here quite is. She learned to be several of herself, and in the end became what crawls out of the pool on her card: a great crayfish of pale stone, two claws held before her, feelers swept back, a crescent cut in her shell.
 
 <blockquote class="q">Which one of me are you looking at? Are you sure?<cite>on waking</cite></blockquote>
 
@@ -47,10 +47,10 @@ RELAY after the fall:
 
 | Attack | What happens |
 | --- | --- |
-| Mirage | She turns on her heel and there are three of her, coming in together and lunging. Only one is real; a path of moonlight runs over the floor to her feet alone. |
+| Mirage | She turns on the spot and there are three of her, coming in together and lunging. Only one is real; a path of moonlight runs over the floor to her alone. |
 | Howl | Two rings at once, one from each side: the dog and the wolf of her card. |
 | Dew | Drops fall round you and harden. |
-| Slam | Up close, a hand brought down. |
+| Slam | Up close, a claw brought down. |
 
 ## The trick
 

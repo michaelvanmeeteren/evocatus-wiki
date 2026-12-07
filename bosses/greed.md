@@ -21,7 +21,7 @@ crumb: "vitium"
 
 # The Gilded Hand
 
-**The Gilded Hand** (Sin I (Avarice)) is a boss in [Chapter II – Vitium]({{ '/vitium.html' | relative_url }}). An Evocatus who was paid by the head, kept the heads, and then kept everything. Squat and broad in a long coat, sacks of coin on his belt and a crown of standing coins. His right hand has grown half again as big as the left, plated with what he took.
+**The Gilded Hand** (Sin I (Avarice)) is a boss in [Chapter II – Vitium]({{ '/vitium.html' | relative_url }}). An Evocatus who was paid by the head, kept the heads, and then kept everything. All that is left of him is the hand that took it: a great right hand of stone, palm down, walking on its fingertips like a spider with the wrist held high. Rings on every finger, gold bands and a ring of coins round the wrist, and crystal breaking out of the stump.
 
 <blockquote class="q">Shut the door behind you. Everything in here is counted.<cite>on waking</cite></blockquote>
 
@@ -43,15 +43,15 @@ RELAY after the fall:
 
 | Attack | What happens |
 | --- | --- |
-| Grab | He rears back with the great hand and lunges a long way at you, palm first. |
-| Toss | He digs into a sack and flings coins high: they come down where you stand. More when angry. |
+| Grab | He rears up and throws himself a long way at you, slapping down flat. |
+| Toss | He flicks coins high off his back: they come down where you stand. More when angry. |
 | Sweep | Up close he swings round. |
 
 ## The trick
 
 Every boss has one opening. Only after the trick do the sealed crystals open.
 
-<div class="trick">He cannot pass a coin and leave it lying. Stand by one of his piles when he grabs for you and get out of the way: his hand comes down in the gold, and he kneels there scooping it together with his back to you.</div>
+<div class="trick">He cannot pass a coin and leave it lying. Stand by one of his piles when he grabs for you and get out of the way: he comes down in the gold and stays there, fingers digging, his wrist in the air.</div>
 
 ## Power
 

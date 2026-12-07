@@ -21,7 +21,7 @@ crumb: "arcana"
 
 # Death, Unhorsed
 
-**Death, Unhorsed** (Card XIII – Death) is a boss in [Chapter III – The Arcana]({{ '/arcana.html' | relative_url }}). On the card he rides a pale horse; the horse is long gone, and he walks. He was once the company's last resort, sent when a contract had to be ended and nobody else would end it. Nobody has ever seen him move.
+**Death, Unhorsed** (Card XIII – Death) is a boss in [Chapter III – The Arcana]({{ '/arcana.html' | relative_url }}). On the card he rides a pale horse; the horse is long gone, and so is he: what is left is his cloak, hood up, hanging over the floor with nothing in it but two points of light, and bone hands round the haft of a scythe. He was once the company's last resort, sent when a contract had to be ended and nobody else would end it. Nobody has ever seen him move.
 
 <blockquote class="q">...<cite>on waking</cite></blockquote>
 
@@ -48,8 +48,8 @@ RELAY after the fall:
 | Attack | What happens |
 | --- | --- |
 | Stalk | While you look at him he stands like a statue. Look away and he comes, fast and without a sound. |
-| Reap | Close behind you he lifts his banner on its long pole and sweeps it round. Its shadow falls across the floor ahead of you. |
-| Toll | Watched too long, he brings the pole down: a ring (two when angry). |
+| Reap | Close behind you he lifts the scythe high and sweeps it round. Its shadow falls across the floor ahead of you. |
+| Toll | Watched too long, he brings the butt of the haft down: a ring (two when angry). |
 
 ## The trick
 
