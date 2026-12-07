@@ -11,9 +11,12 @@ Evocatus is een 1-bit first-person soulslike: twee grijstinten, witte lijnen, en
 
 Het spel is opgedeeld in hoofdstukken (contracten):
 
-- **Hoofdstuk I – Aletheia.** Een open landschap met stad, aquaduct en ruïnes. Twaalf bazen, elk een voormalige Evocatus met een sterrenbeeld, daarna de Sterrenwachter in de lucht.
-- **Hoofdstuk II – De zeven zonden.** Een eigen planeet met een eigen stijl: zeven zaalbazen en een eindbaas.
-- **Hoofdstuk III – Tarot.** Een derde wereld rond de grote arcana: zes kaartbazen en een eindbaas, The World.
+- **[Hoofdstuk I – Aletheia](aletheia.html).** Een open landschap met stad, aquaduct en ruïnes. Twaalf bazen, elk een voormalige Evocatus met een sterrenbeeld, daarna de Sterrenwachter in de lucht.
+- **[Hoofdstuk II – Vitium](vitium.html).** Een kleine planeet onder een eclips: zeven zonden, elk in een eigen zaal, en daarna de achtste.
+- **[Hoofdstuk III – De Arcana](arcana.html).** Een stenen tafel in de leegte met reusachtige tarotkaarten: zes kaartbazen en een eindbaas, The World.
+- **[Hoofdstuk IV – De Athanor](athanor.html).** De alchemistenoven van het bedrijf: vier fasen van het Werk en daarna het bestuur zelf.
+
+Elke baas heeft een eigen pagina met portret, verhaal, aanvallen, truc en kracht: zie [alle bazen](bazen.html) en [alle krachten](krachten.html). Elke wereld heeft een getekende kaart waarop je de bazen kunt aanklikken. Zoeken kan via het zoekvak links.
 
 Deze wiki wordt bijgewerkt telkens als er iets aan het spel verandert.
 
