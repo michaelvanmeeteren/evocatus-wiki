@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="nl">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -92,8 +92,8 @@
 <div class="wrap">
   <nav>
     <a class="brand" href="{{ '/' | relative_url }}">Evocatus</a>
-    <form action="{{ '/zoeken.html' | relative_url }}"><input name="q" type="search" placeholder="Zoeken…" aria-label="Zoeken"></form>
-    {% assign pages_nav = "index.html|Start,aletheia.html|Hoofdstuk I – Aletheia,vitium.html|Hoofdstuk II – Vitium,arcana.html|Hoofdstuk III – Arcana,athanor.html|Hoofdstuk IV – Athanor,bazen.html|Alle bazen,krachten.html|Alle krachten,puzzels.html|Puzzels,zoeken.html|Zoeken" | split: "," %}
+    <form action="{{ '/search.html' | relative_url }}"><input name="q" type="search" placeholder="Search…" aria-label="Search"></form>
+    {% assign pages_nav = "index.html|Home,aletheia.html|Chapter I – Aletheia,vitium.html|Chapter II – Vitium,arcana.html|Chapter III – The Arcana,athanor.html|Chapter IV – The Athanor,bosses.html|All bosses,powers.html|All powers,puzzles.html|Puzzles,search.html|Search" | split: "," %}
     {% for item in pages_nav %}{% assign p = item | split: "|" %}
     <a href="{{ p[0] | relative_url }}"{% if page.url == "/" and p[0] == "index.html" %} class="on"{% elsif page.url contains p[0] %} class="on"{% elsif page.crumb and p[0] contains page.crumb %} class="on"{% endif %}>{{ p[1] }}</a>
     {% endfor %}

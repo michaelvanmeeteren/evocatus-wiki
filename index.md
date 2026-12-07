@@ -5,61 +5,61 @@ title: "Evocatus Wiki"
 
 # Evocatus Wiki
 
-## Wat is Evocatus
+## What is Evocatus
 
-Evocatus is een 1-bit first-person soulslike: twee grijstinten, witte lijnen, en alleen de zwakke plekken van vijanden in een bismut-regenboog. Je bent een **Evocatus**, een huurling van "het bedrijf", met een walvisharpoen-kanon dat alleen kristallen raakt.
+Evocatus is a 1-bit first-person soulslike: two shades of grey, white lines, and only the weak spots of enemies in a bismuth rainbow. You are an **Evocatus**, a mercenary of "the company", with a whaling-harpoon launcher that only hits crystals.
 
-Het spel is opgedeeld in hoofdstukken (contracten):
+The game is split into chapters (contracts):
 
-- **[Hoofdstuk I – Aletheia](aletheia.html).** Een open landschap met stad, aquaduct en ruïnes. Twaalf bazen, elk een voormalige Evocatus met een sterrenbeeld, daarna de Sterrenwachter in de lucht.
-- **[Hoofdstuk II – Vitium](vitium.html).** Een kleine planeet onder een eclips: zeven zonden, elk in een eigen zaal, en daarna de achtste.
-- **[Hoofdstuk III – De Arcana](arcana.html).** Een stenen tafel in de leegte met reusachtige tarotkaarten: zes kaartbazen en een eindbaas, The World.
-- **[Hoofdstuk IV – De Athanor](athanor.html).** De alchemistenoven van het bedrijf: vier fasen van het Werk en daarna het bestuur zelf.
+- **[Chapter I – Aletheia](aletheia.html).** Open country with a city, an aqueduct and ruins. Twelve bosses, each a former Evocatus with a sign of the zodiac, then the Star Watcher in the sky.
+- **[Chapter II – Vitium](vitium.html).** A small planet under an eclipse: seven sins, each in a hall of her own, and then the eighth.
+- **[Chapter III – The Arcana](arcana.html).** A stone table in the void ringed by giant tarot cards: six card bosses and a final boss, The World.
+- **[Chapter IV – The Athanor](athanor.html).** The company's alchemical furnace: four stages of the Work, and then the board itself.
 
-Elke baas heeft een eigen pagina met portret, verhaal, aanvallen, truc en kracht: zie [alle bazen](bazen.html) en [alle krachten](krachten.html). Elke wereld heeft een getekende kaart waarop je de bazen kunt aanklikken. Zoeken kan via het zoekvak links.
+Every boss has a page of its own with portrait, story, attacks, trick and power: see [all bosses](bosses.html) and [all powers](powers.html). Every world has a drawn map on which you can click the bosses. Use the search box on the left to search.
 
-Deze wiki wordt bijgewerkt telkens als er iets aan het spel verandert.
+This wiki is updated whenever something in the game changes.
 
-## Bediening en basis
+## Controls and basics
 
-| Actie | Toets | Wat het doet |
+| Action | Key | What it does |
 | --- | --- | --- |
-| Lopen | WASD of pijltjes |  |
-| Springen | Spatie | Vasthouden springt hoger; met krachten dubbele sprong en zweven |
-| Dash | Shift | 3 ladingen (bogen rond het vizier), elke lading komt in 1,4 s terug; ingedrukt houden herhaalt |
-| Harpoen schieten | Linkermuis | Raakt alleen kristallen; ketst af op steen |
-| Harpoen loslaten | Rechtermuis |  |
-| Sterrenbeelden | Tab | Toont de tekens van levende bazen in de lucht boven hun arena |
-| Pauze | Esc | Echte pauze: alles staat stil |
+| Move | WASD or arrow keys |  |
+| Jump | Space | Hold to jump higher; with powers, double jump and glide |
+| Dash | Shift | 3 charges (arcs round the crosshair), each comes back in 1.4 s; hold to repeat |
+| Fire harpoon | Left mouse | Only hits crystals; glances off stone |
+| Release harpoon | Right mouse |  |
+| Constellations | Tab | Shows the signs of living bosses in the sky above their arenas |
+| Pause | Esc | A real pause: everything stops |
 
-**De harpoen.** Haak een kristal en dash dan **weg** van de haak: dat is een ruk (er breekt een blokje af). Is het laatste blokje weg, dan scheur je het kristal los. Dash je **naar** de haak toe, dan trek je jezelf ernaartoe.
+**The harpoon.** Hook a crystal and then dash **away** from the hook: that is a tear (one block breaks off). When the last block is gone, you rip the crystal loose. Dash **toward** the hook and you pull yourself to it.
 
-**Levens.** Je begint met 3 levens: twee klappen overleef je, de derde beëindigt je contract. Bij je laatste leven hoor je een hartslag en worden de schermranden donker. Een klap van opzij licht die kant van het scherm op.
+**Marks.** You start with 3 marks (lives): you survive two blows, the third ends your contract. On your last mark you hear a heartbeat and the edges of the screen go dark. A blow from the side lights up that side of the screen.
 
-## Kristallen en de truc
+## Crystals and the trick
 
-Elke baas gaat dood als al zijn kristallen (zwakke plekken) zijn losgescheurd. De levensbalk bovenaan telt alle blokjes die nog vastzitten.
+A boss dies once all its crystals (weak spots) have been torn out. The health bar at the top counts every block still attached.
 
-- **Cluster.** Een kristal bestaat uit 1 tot 8 blokjes; elke ruk breekt er één af. Hoe verder in het spel, hoe groter de clusters (elke vier bazen één blokje erbij).
-- **Kooi (verzegeld).** Het kristal zit achter stenen tralies. Je ziet het, maar je harpoen ketst af.
-- **Hart (verborgen).** Een groot kristal, meestal op de rug, dat er pas is als de baas getrucd is.
-- **De truc.** Elke baas heeft een opening die vaardigheid vraagt. Lukt die, dan ligt hij een paar seconden open: kooien springen open, het hart groeit uit, en lostrekken onderbreekt die kans niet.
-- **Truc-kristal.** Bij bazen waar je voor de truc een kristal moet haken, blijft het laatste daarvan aan één blokje hangen zolang er nog kooien of een hart zijn. Zo kan een gevecht niet vastlopen.
+- **Cluster.** A crystal is made of 1 to 8 blocks; every tear breaks one off. The further into the game, the bigger the clusters (one more block every four bosses).
+- **Cage (sealed).** The crystal sits behind stone bars. You can see it, but your harpoon glances off.
+- **Heart (hidden).** A big crystal, usually on the back, that only appears once the boss has been tricked.
+- **The trick.** Every boss has an opening that takes skill. Pull it off and the boss lies open for a few seconds: cages spring open, the heart grows out, and tearing does not cut that chance short.
+- **Trick crystal.** For bosses where the trick needs you to hook a crystal, the last of it stays hanging by one block while there are still cages or a heart. That way a fight cannot get stuck.
 
-Hoe de truc per baas werkt, staat in de tabbladen per hoofdstuk.
+How the trick works for each boss is on the [boss pages](bosses.html).
 
-## De wereld om je heen
+## The world around you
 
-- **Wegstenen.** Checkpoints. Een slapende wegsteen rijst op met zijn teken als je hem vindt; de huidige trilt. Na je dood begin je bij de laatste.
-- **Schimmen.** Geesten van Evocati die je voorgingen. Ze praten in een lage zang. Zodra een schim verschijnt sta je stil tot zijn laatste woord (niet tijdens gevechten, niet zolang RELAY praat). Een schim verschijnt na een gewonnen arena, na 3 keer doodgaan bij dezelfde baas (een hint voor de truc) en na 5 minuten zonder baas (een richting).
-- **RELAY.** De stem van het bedrijf, linksboven: eerst gaat hij over (INCOMING, het lampje knippert), dan praat hij. Je kunt gewoon blijven bewegen.
-- **Krachten.** Elke verslagen baas laat een hart achter. Pak het op en je krijgt een kracht (zie de tabbladen per hoofdstuk).
-- **Dood.** Je wordt teruggezet bij de wegsteen; de arena gaat weer open en de baas herstelt volledig.
+- **Waystones.** Checkpoints. A sleeping waystone rises with its sign when you find it; the current one trembles. After you die you start at the last one.
+- **Shades.** Ghosts of Evocati who went before you. They speak in a low chant. When a shade appears you stand still until its last word (not during fights, not while RELAY is talking). A shade appears after a won arena, after dying 3 times to the same boss (a hint for the trick) and after 5 minutes without a boss (a direction).
+- **RELAY.** The company's voice, top left: first it rings (INCOMING, the light blinks), then it talks. You can keep moving.
+- **Powers.** Every boss you defeat leaves a heart behind. Pick it up and you gain a power (see [all powers](powers.html)).
+- **Death.** You are put back at the waystone; the arena opens again and the boss heals completely.
 
-## Per hoofdstuk
+## By chapter
 
-- [Hoofdstuk I – Aletheia](aletheia.html)
-- [Hoofdstuk II – Vitium](vitium.html)
-- [Hoofdstuk III – Arcana](arcana.html)
-- [Hoofdstuk IV – Athanor](athanor.html)
-- [Puzzels](puzzels.html)
+- [Chapter I – Aletheia](aletheia.html)
+- [Chapter II – Vitium](vitium.html)
+- [Chapter III – The Arcana](arcana.html)
+- [Chapter IV – The Athanor](athanor.html)
+- [Puzzles](puzzles.html)
