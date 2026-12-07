@@ -1,14 +1,14 @@
 ---
 layout: default
-title: "The Gilded Hand"
+title: "Crassus"
 crumb: "vitium"
 ---
 
 <div class="crumbs"><a href="{{ '/vitium.html' | relative_url }}">Chapter II – Vitium</a> › Bosses</div>
 
 <aside class="infobox">
-<div class="ibtitle">The Gilded Hand</div>
-<img src="{{ '/img/boss/greed.png' | relative_url }}" alt="The Gilded Hand">
+<div class="ibtitle">Crassus</div>
+<img src="{{ '/img/boss/greed.png' | relative_url }}" alt="Crassus">
 <table>
 <tr><th>World</th><td><a href="{{ '/vitium.html' | relative_url }}">Vitium</a></td></tr>
 <tr><th>Role</th><td>Sin I (Avarice)</td></tr>
@@ -19,9 +19,9 @@ crumb: "vitium"
 </table>
 </aside>
 
-# The Gilded Hand
+# Crassus
 
-**The Gilded Hand** (Sin I (Avarice)) is a boss in [Chapter II – Vitium]({{ '/vitium.html' | relative_url }}). An Evocatus who was paid by the head, kept the heads, and then kept everything. All that is left of him is the hand that took it: a great right hand of stone, palm down, walking on its fingertips like a spider with the wrist held high. Rings on every finger, gold bands and a ring of coins round the wrist, and crystal breaking out of the stump.
+**Crassus** (Sin I (Avarice)) is a boss in [Chapter II – Vitium]({{ '/vitium.html' | relative_url }}). An Evocatus who was paid by the head, kept the heads, and then kept everything. All that is left of him is the hand that took it: a great right hand of stone, palm down, walking on its fingertips like a spider with the wrist held high. Rings on every finger, gold bands and a ring of coins round the wrist, and crystal breaking out of the stump.
 
 <blockquote class="q">Shut the door behind you. Everything in here is counted.<cite>on waking</cite></blockquote>
 
@@ -29,11 +29,11 @@ crumb: "vitium"
 
 Halfway through the fight:
 
-<blockquote class="q">That was mine. All of it is mine.<cite>The Gilded Hand</cite></blockquote>
+<blockquote class="q">That was mine. All of it is mine.<cite>Crassus</cite></blockquote>
 
 On falling:
 
-<blockquote class="q">...count it for me. I can't. I can't remember the number.<cite>The Gilded Hand</cite></blockquote>
+<blockquote class="q">...count it for me. I can't. I can't remember the number.<cite>Crassus</cite></blockquote>
 
 RELAY after the fall:
 
@@ -69,17 +69,17 @@ Whoever defeats this boss gets **Heart of Avarice**: every crystal you tear out 
 ## Gallery
 
 <div class="gallery">
-<figure><img src="{{ '/img/boss/greed.png' | relative_url }}" alt=""><figcaption>The Gilded Hand</figcaption></figure>
+<figure><img src="{{ '/img/boss/greed.png' | relative_url }}" alt=""><figcaption>Crassus</figcaption></figure>
 <figure><img src="{{ '/img/arena/greed.png' | relative_url }}" alt=""><figcaption>The Counting House</figcaption></figure>
 </div>
 
-<div class="prevnext"><span></span><a href="{{ '/bosses/envy.html' | relative_url }}">The Borrowed Face →</a></div>
+<div class="prevnext"><span></span><a href="{{ '/bosses/envy.html' | relative_url }}">Tertius →</a></div>
 
 <div class="navbox">
 <div class="navtitle"><a href="{{ '/bosses.html' | relative_url }}">Bosses of Evocatus</a></div>
-<div class="navrow"><a class="navgroup" href="{{ '/aletheia.html' | relative_url }}">Aletheia</a><span><a href="{{ '/bosses/vigil.html' | relative_url }}">Vigil, the Bull</a> · <a href="{{ '/bosses/pair.html' | relative_url }}">The Hollow Pair</a> · <a href="{{ '/bosses/keeper.html' | relative_url }}">The Wellkeeper</a> · <a href="{{ '/bosses/warden.html' | relative_url }}">The Far Warden</a> · <a href="{{ '/bosses/sting.html' | relative_url }}">The Buried Sting</a> · <a href="{{ '/bosses/mane.html' | relative_url }}">The Sun Mane</a> · <a href="{{ '/bosses/horn.html' | relative_url }}">The Battering Horn</a> · <a href="{{ '/bosses/shell.html' | relative_url }}">The Moon Shell</a> · <a href="{{ '/bosses/reap.html' | relative_url }}">The Harvest Maiden</a> · <a href="{{ '/bosses/scales.html' | relative_url }}">The Even Hand</a> · <a href="{{ '/bosses/cliff.html' | relative_url }}">The Cliff Goat</a> · <a href="{{ '/bosses/tides.html' | relative_url }}">The Two Tides</a> · <a href="{{ '/bosses/stars.html' | relative_url }}">The Star Watcher</a></span></div>
-<div class="navrow"><a class="navgroup" href="{{ '/vitium.html' | relative_url }}">Vitium</a><span><b>The Gilded Hand</b> · <a href="{{ '/bosses/envy.html' | relative_url }}">The Borrowed Face</a> · <a href="{{ '/bosses/wrath.html' | relative_url }}">The Kindled Brow</a> · <a href="{{ '/bosses/sloth.html' | relative_url }}">The Long Sleeper</a> · <a href="{{ '/bosses/gluttony.html' | relative_url }}">The Open Mouth</a> · <a href="{{ '/bosses/lust.html' | relative_url }}">The Veiled Call</a> · <a href="{{ '/bosses/pride.html' | relative_url }}">The Unbowed</a> · <a href="{{ '/bosses/sorrow.html' | relative_url }}">Tristitia, the Struck Name</a></span></div>
-<div class="navrow"><a class="navgroup" href="{{ '/arcana.html' | relative_url }}">The Arcana</a><span><a href="{{ '/bosses/tower.html' | relative_url }}">The Tower, Struck</a> · <a href="{{ '/bosses/hanged.html' | relative_url }}">The Hanged Man</a> · <a href="{{ '/bosses/wheel.html' | relative_url }}">The Wheel of Fortune</a> · <a href="{{ '/bosses/death.html' | relative_url }}">Death, Unhorsed</a> · <a href="{{ '/bosses/moon.html' | relative_url }}">The Moon, Many-Faced</a> · <a href="{{ '/bosses/hermit.html' | relative_url }}">The Hermit, Who Keeps the Lamp</a> · <a href="{{ '/bosses/world.html' | relative_url }}">The World, Dancing</a></span></div>
+<div class="navrow"><a class="navgroup" href="{{ '/aletheia.html' | relative_url }}">Aletheia</a><span><a href="{{ '/bosses/vigil.html' | relative_url }}">Kleon</a> · <a href="{{ '/bosses/pair.html' | relative_url }}">Ione &amp; Eudora</a> · <a href="{{ '/bosses/keeper.html' | relative_url }}">Thales</a> · <a href="{{ '/bosses/warden.html' | relative_url }}">Kallias</a> · <a href="{{ '/bosses/sting.html' | relative_url }}">Nikandros</a> · <a href="{{ '/bosses/mane.html' | relative_url }}">Leontios</a> · <a href="{{ '/bosses/horn.html' | relative_url }}">Kriton</a> · <a href="{{ '/bosses/shell.html' | relative_url }}">Damon</a> · <a href="{{ '/bosses/reap.html' | relative_url }}">Demetria</a> · <a href="{{ '/bosses/scales.html' | relative_url }}">Aristides</a> · <a href="{{ '/bosses/cliff.html' | relative_url }}">Aigeus</a> · <a href="{{ '/bosses/tides.html' | relative_url }}">Nerea &amp; Halia</a> · <a href="{{ '/bosses/stars.html' | relative_url }}">Hipparchos</a></span></div>
+<div class="navrow"><a class="navgroup" href="{{ '/vitium.html' | relative_url }}">Vitium</a><span><b>Crassus</b> · <a href="{{ '/bosses/envy.html' | relative_url }}">Tertius</a> · <a href="{{ '/bosses/wrath.html' | relative_url }}">Furius</a> · <a href="{{ '/bosses/sloth.html' | relative_url }}">Lentulus</a> · <a href="{{ '/bosses/gluttony.html' | relative_url }}">Apicius</a> · <a href="{{ '/bosses/lust.html' | relative_url }}">Lucilla</a> · <a href="{{ '/bosses/pride.html' | relative_url }}">Tarquin</a> · <a href="{{ '/bosses/sorrow.html' | relative_url }}">Tristitia</a></span></div>
+<div class="navrow"><a class="navgroup" href="{{ '/arcana.html' | relative_url }}">The Arcana</a><span><a href="{{ '/bosses/tower.html' | relative_url }}">Ugolino</a> · <a href="{{ '/bosses/hanged.html' | relative_url }}">Fedele</a> · <a href="{{ '/bosses/wheel.html' | relative_url }}">Fortunato</a> · <a href="{{ '/bosses/death.html' | relative_url }}">Lazzaro</a> · <a href="{{ '/bosses/moon.html' | relative_url }}">Lunetta</a> · <a href="{{ '/bosses/hermit.html' | relative_url }}">Anselmo</a> · <a href="{{ '/bosses/world.html' | relative_url }}">Allegra</a></span></div>
 <div class="navrow"><a class="navgroup" href="{{ '/athanor.html' | relative_url }}">The Athanor</a><span><a href="{{ '/bosses/nigredo.html' | relative_url }}">Nigredo, the Blackened</a> · <a href="{{ '/bosses/albedo.html' | relative_url }}">Albedo, the Whitened</a> · <a href="{{ '/bosses/citrinitas.html' | relative_url }}">Citrinitas, the Yellowed</a> · <a href="{{ '/bosses/rubedo.html' | relative_url }}">Rubedo, the Reddened</a> · <a href="{{ '/bosses/board.html' | relative_url }}">The Board, in Person</a></span></div>
 <div class="navrow"><a class="navgroup" href="{{ '/powers.html' | relative_url }}">Lists</a><span><a href="{{ '/bosses.html' | relative_url }}">All bosses</a> · <a href="{{ '/powers.html' | relative_url }}">All powers</a> · <a href="{{ '/puzzles.html' | relative_url }}">Puzzles</a> · <a href="{{ '/search.html' | relative_url }}">Search</a></span></div>
 </div>
