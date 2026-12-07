@@ -31,7 +31,7 @@ This wiki is updated whenever something in the game changes.
 | Release harpoon | Right mouse |  |
 | Constellations | Tab | Shows the signs of living bosses in the sky above their arenas |
 | Pause | Esc | A real pause: everything stops |
-| Report | P | Saves a screenshot and your position for the developer (in the game's user folder, `reports`) |
+| Report | P | Saves a screenshot and your position for the developer, then asks for a short note (Enter sends, Esc sends without) |
 
 **The harpoon.** Hook a crystal and then dash **away** from the hook: that is a tear (one block breaks off). When the last block is gone, you rip the crystal loose. Dash **toward** the hook and you pull yourself to it.
 
