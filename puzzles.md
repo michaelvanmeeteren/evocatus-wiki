@@ -9,7 +9,7 @@ Ten puzzles on the land of Aletheia (Chapter I). They are all solved with the ha
 
 ## Kinds
 
-- **Constellation**: a sighting stone with a stele showing a boss's sign, and posts with crystals. Seen from the sighting stone, some posts stand exactly where the stars of the sign are; three posts are not stars. Hook the stars, each new one to one that is already burning. A wrong post puts everything out.
+- **Constellation**: a sighting stone (a shaft of light over it shows where it is, until solved) with a stele showing a boss's sign, the same sign turning in light over a plinth beside it, and posts with crystals. Seen from the sighting stone, some posts stand exactly where the stars of the sign are; three posts are not stars. Hook the stars, each new one to one that is already burning. A wrong post puts everything out.
 - **Light and shadow**: a stone floor of 6 by 6 squares. A sunstone casts a beam, mirrors turn an eighth of a turn with every tear, and crates in the way block the light (shadow). Bring the beam to the receiver. The grey post resets the floor.
 - **Crates**: hook a crate and dash away; it slides toward you until it hits something. Every marked square wants a crate. Grey post = reset.
 - **Drawbridge**: a walkway stands upright above the gap in the aqueduct; hook its end and pull it down.
