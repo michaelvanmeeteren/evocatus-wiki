@@ -12,7 +12,7 @@ title: "Chapter IV – The Halcyon Sea"
 <tr><th>Colours</th><td>Night-sea blue stone, foam-white lines</td></tr>
 <tr><th>Bosses</th><td>5</td></tr>
 <tr><th>Final boss</th><td><a href="{{ '/bosses/winds.html' | relative_url }}">Aeolus</a></td></tr>
-<tr><th>Getting there</th><td>By the portal on Aletheia (a wave with a kingfisher over it), or the lander, once the Arcana is done.</td></tr>
+<tr><th>Getting there</th><td>By the portal on Aletheia (a wave with a kingfisher over it), or the portal on Vitium or the Arcana, once the Arcana is done.</td></tr>
 <tr><th>Previous</th><td><a href="{{ '/arcana.html' | relative_url }}">The Arcana</a></td></tr>
 </table>
 </aside>
@@ -32,9 +32,9 @@ The map is drawn from above. Click a boss to go to its page.
 <a class="pin" style="left:34.96%;top:82.87%" href="{{ '/bosses/dream.html' | relative_url }}" title="Morpheus"><span>3</span><em>Morpheus</em></a>
 <a class="pin" style="left:65.04%;top:82.87%" href="{{ '/bosses/tide.html' | relative_url }}" title="Kymodoke"><span>4</span><em>Kymodoke</em></a>
 <a class="pin" style="left:50.00%;top:17.13%" href="{{ '/bosses/winds.html' | relative_url }}" title="Aeolus"><span>5</span><em>Aeolus</em></a>
-<i class="lander" style="left:50.00%;top:34.07%" title="Lander"></i>
+<i class="lander" style="left:50.00%;top:34.07%" title="Portal"></i>
 </div>
-<p class="legend"><span class="pinkey">1</span> boss &nbsp; <i class="lander key"></i> lander</p>
+<p class="legend"><span class="pinkey">1</span> boss &nbsp; <i class="lander key"></i> portal</p>
 
 ## Places and bosses
 
@@ -50,17 +50,17 @@ The map is drawn from above. Click a boss to go to its page.
 
 - **Its own colours.** Stone turns deep night-sea blue, lines foam white.
 - **The island.** One island to walk: hills and dunes with grass, sand down to the water, and a jagged mountain in the middle with a ridge running north. Step into the sea and you are back where you last rested.
-- **The harbour.** The lander sets you down on the beach in the south, among fishermen's cottages, a boat drawn up on the sand and nets hung to dry. Low stones carved with a kingfisher mark the ways to the four floors.
+- **The harbour.** You come down on the beach in the south, by a portal home in the shape of Aletheia's gate (twelve stars along its lintel), among fishermen's cottages, a boat drawn up on the sand and nets hung to dry. Low stones carved with a kingfisher mark the ways to the four floors.
 - **Places.** A lighthouse on the headland in the north; a wreck heeled over on the rocks in the east; in the west, the cave of sleep in a bluff over the shore, with poppies at its mouth.
-- **The floors.** Four square floors laid level into the island, numbered I to IV in the sand, each a day of how it ended: a beach with four mooring posts, a ship's deck, a floor of poppies with a couch by a river, and a shore with three rocks. Walk onto the floor and the fight begins.
-- **Her father's isle.** To the south, a round rock with the four winds cut into its rim and standing stones round it, hidden behind a wall of driving rain.
+- **The floors.** Four square floors laid level into the island, numbered I to IV in the sand, each a day of how it ended: a beach with four mooring posts, a ship's deck, a floor of poppies with a couch by a river, and a shore with three rocks. There is no rail round them: walk onto a floor and the fight begins, and the sea stands up round it in a wall, its crest curling in over you. It lets itself down again once the fight is over.
+- **Her father's isle.** To the south, a round rock with the four winds cut into its rim and standing stones round it, hidden inside a whirlwind of sea: water spiralling up round it in a great funnel, always turning.
 - **The distance.** Sea stacks standing in the swell, and a low moon with its path on the water.
 
 The order is free: you can do the four isles in any order. As you come to each, Halcy (RELAY) remembers that day; as each falls, she says what it left her, and how many of the four are done.
 
 ## The final boss: Aeolus
 
-Once all four isles are done, the storm round her father's isle lifts into the sky and a causeway of stones comes up out of the sea from the beach. On the isle waits **Aeolus**, keeper of the winds, Halcy's father.
+Once all four isles are done, the whirlwind round her father's isle lifts into the sky and a causeway of stones comes up out of the sea from the beach. On the isle waits **Aeolus**, keeper of the winds, Halcy's father.
 
 After his fall the sea goes calm: the halcyon days, seven still days every winter when the kingfishers nest on the water. Halcy opens her eyes and looks at you.
 

@@ -12,7 +12,7 @@ title: "Chapter III – The Arcana"
 <tr><th>Colours</th><td>Night-blue stone, parchment-white lines</td></tr>
 <tr><th>Bosses</th><td>7</td></tr>
 <tr><th>Final boss</th><td><a href="{{ '/bosses/world.html' | relative_url }}">Allegra</a></td></tr>
-<tr><th>Getting there</th><td>By the lander, once Contract II is done.</td></tr>
+<tr><th>Getting there</th><td>By the portal on Aletheia (a great card stood on end), or from Vitium, once Contract II is done.</td></tr>
 <tr><th>Previous</th><td><a href="{{ '/vitium.html' | relative_url }}">Vitium</a></td></tr>
 <tr><th>Next</th><td><a href="{{ '/athanor.html' | relative_url }}">The Halcyon Sea</a></td></tr>
 </table>
@@ -35,9 +35,9 @@ The map is drawn from above. Click a boss to go to its page.
 <a class="pin" style="left:27.11%;top:57.84%" href="{{ '/bosses/moon.html' | relative_url }}" title="Lunetta"><span>5</span><em>Lunetta</em></a>
 <a class="pin" style="left:72.89%;top:24.09%" href="{{ '/bosses/hermit.html' | relative_url }}" title="Anselmo"><span>6</span><em>Anselmo</em></a>
 <a class="pin" style="left:43.86%;top:83.65%" href="{{ '/bosses/world.html' | relative_url }}" title="Allegra"><span>7</span><em>Allegra</em></a>
-<i class="lander" style="left:43.86%;top:16.35%" title="Lander"></i>
+<i class="lander" style="left:43.86%;top:16.35%" title="Portal"></i>
 </div>
-<p class="legend"><span class="pinkey">1</span> boss &nbsp; <i class="lander key"></i> lander</p>
+<p class="legend"><span class="pinkey">1</span> boss &nbsp; <i class="lander key"></i> portal</p>
 
 ## Places and bosses
 
@@ -55,7 +55,7 @@ The map is drawn from above. Click a boss to go to its page.
 
 - **Its own colours.** Stone turns deep night blue, lines turn parchment white.
 - **The land.** One tableland hanging in the dark among the stars, rocky underneath. It has rolling ground, mountains at its corners, and old cards stuck upright and leaning in the earth, with a tall one on each high peak. Walk off its rim and you fall.
-- **The table.** A round table with a star in its top, set into the land. The lander sets you down here.
+- **The table.** A round table with a star in its top, set into the land. You come down here, and a portal by it takes you away again.
 - **Ways of cards.** Fans of small cards lie along level ways from the table to the foot of each great card.
 - **The cards.** Each great card lies set into the land like a stone floor. It has a border, a numeral, a name and a frame of light with one opening on the south side. Walk onto the card and the light closes: the fight begins.
 - **The distance.** Far off, tilted cards (sun, moon, star, pierced heart) float among the stars.

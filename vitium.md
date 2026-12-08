@@ -12,7 +12,7 @@ title: "Chapter II – Vitium"
 <tr><th>Colours</th><td>Red-brown stone, golden lines</td></tr>
 <tr><th>Bosses</th><td>8</td></tr>
 <tr><th>Final boss</th><td><a href="{{ '/bosses/sorrow.html' | relative_url }}">Tristitia</a></td></tr>
-<tr><th>Getting there</th><td>By the lander at the foot of the stair in Aletheia, after the Star Watcher.</td></tr>
+<tr><th>Getting there</th><td>By the portal at the foot of the stair in Aletheia, after the Star Watcher.</td></tr>
 <tr><th>Previous</th><td><a href="{{ '/aletheia.html' | relative_url }}">Aletheia</a></td></tr>
 <tr><th>Next</th><td><a href="{{ '/arcana.html' | relative_url }}">The Arcana</a></td></tr>
 </table>
@@ -36,9 +36,9 @@ The map is drawn from above. Click a boss to go to its page.
 <a class="pin" style="left:71.44%;top:47.47%" href="{{ '/bosses/lust.html' | relative_url }}" title="Lucilla"><span>6</span><em>Lucilla</em></a>
 <a class="pin" style="left:87.87%;top:47.47%" href="{{ '/bosses/pride.html' | relative_url }}" title="Tarquin"><span>7</span><em>Tarquin</em></a>
 <a class="pin" style="left:12.13%;top:42.73%" href="{{ '/bosses/sorrow.html' | relative_url }}" title="Tristitia"><span>8</span><em>Tristitia</em></a>
-<i class="lander" style="left:79.65%;top:41.93%" title="Lander"></i>
+<i class="lander" style="left:79.65%;top:41.93%" title="Portal"></i>
 </div>
-<p class="legend"><span class="pinkey">1</span> boss &nbsp; <i class="lander key"></i> lander</p>
+<p class="legend"><span class="pinkey">1</span> boss &nbsp; <i class="lander key"></i> portal</p>
 
 ## Places and bosses
 
@@ -55,7 +55,7 @@ The map is drawn from above. Click a boss to go to its page.
 
 ## The journey
 
-After the Star Watcher, a **lander** stands at the foot of the stair in Aletheia. Walk in through the open door: the screen goes dark, you rise between streaks of starlight and land on **Vitium**, a small planet far from Aletheia. A lander on Vitium takes you back. The first time, a chapter card appears.
+After the Star Watcher, a **portal** stands at the foot of the stair in Aletheia: a Roman arch with seven barred gates along its lintel and the eclipse in its mouth. Walk through it: the screen goes dark, you rise between streaks of starlight and land on **Vitium**, a small planet far from Aletheia. A portal on Vitium takes you back, in the shape of where it goes: Aletheia's gate, or later the next world's own. The first time, a chapter card appears.
 
 ## Vitium
 
@@ -73,7 +73,7 @@ The sins go in order. Only the hall of the next sin is open; the other gates are
 
 When all seven have fallen, an eighth, dark star appears, and a ring of light in the middle of the plain. Through it you reach the hall of **Tristitia, the Struck Name**: the sin that was struck from the list (sorrow once stood among the sins).
 
-With her fall Vitium ends. Halcy points you to the cards, the days everything turned, and from then on the lander goes to the Arcana.
+With her fall Vitium ends. Halcy points you to the cards, the days everything turned, and from then on its portal goes to the Arcana.
 
 ## Views
 

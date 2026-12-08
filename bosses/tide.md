@@ -56,7 +56,7 @@ RELAY after the fall:
 
 Every boss has one opening. Only after the trick do the sealed crystals open.
 
-<div class="trick">She goes out with the tide, unless she has come too far up the beach to get back. Draw her up the sand at high water and wait on the rocks for it to turn: she is left lying on the sand, stranded, open.</div>
+<div class="trick">She goes out with the tide, unless she has come too far up the beach to get back. A line of wrack across the sand marks how far: at high water, stand on one of the two rocks beyond it and she comes up past it to you. Just before the tide turns the sea draws back a little, with a sigh. When it turns she is left lying on the sand, stranded, open.</div>
 
 ## Power
 
@@ -68,7 +68,7 @@ Whoever defeats this boss gets **Heart of the Finding**: nothing to wield: only 
 - The harpoon only hits crystals; it glances off stone. Tear (dash away) to rip crystals loose.
 - Fall three times to this boss and a shade waits with a hint:
 
-<blockquote class="q">She goes out with the tide, if she can still get back to it.<br>Draw her up the sand while the water is high. Wait on the rocks for it to turn.<cite>a shade</cite></blockquote>
+<blockquote class="q">She goes out with the tide, if she can still get back to it. See the line of wrack on the sand?<br>Wait on a far rock while the water is high, and she comes up past it to you. When the sea draws back, it turns.<cite>a shade</cite></blockquote>
 
 
 ## Gallery
