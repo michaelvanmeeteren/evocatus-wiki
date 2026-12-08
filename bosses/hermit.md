@@ -13,7 +13,7 @@ crumb: "arcana"
 <tr><th>World</th><td><a href="{{ '/arcana.html' | relative_url }}">The Arcana</a></td></tr>
 <tr><th>Role</th><td>Card IX – The Hermit</td></tr>
 <tr><th>Place</th><td>Card IX of the Arcana</td></tr>
-<tr><th>Power</th><td><b>Heart of the Hermit</b><br>You start every fight with all your marks.</td></tr>
+<tr><th>Power</th><td><b>Heart of the Hermit</b><br>Nothing to wield: only what you remember.</td></tr>
 <tr><th>Weak spots</th><td>Crystals on the body; heart and back open only after the trick</td></tr>
 <tr><th>Contract</th><td>Contract III, boss 6 of 7</td></tr>
 </table>
@@ -29,7 +29,7 @@ crumb: "arcana"
 
 As you arrive, RELAY reads out the file:
 
-<blockquote class="q">Card nine. He walked off on his own and nobody followed. He prefers it.<br>He has not needed his eyes in years. Do not make a sound you do not mean.<cite>RELAY</cite></blockquote>
+<blockquote class="q">The ninth. When you went off alone and would let no one follow. Not even me.<br>In the dark he only listens. Make your noise near the edge.<cite>RELAY</cite></blockquote>
 
 Halfway through the fight:
 
@@ -41,16 +41,16 @@ On falling:
 
 RELAY after the fall:
 
-<blockquote class="q">Card turned. His lamp is still lit.<br>Leave it. Someone may need to find their way.<cite>RELAY</cite></blockquote>
+<blockquote class="q">His lamp is still lit. Leave it burning.<br>You came back, that time. Someone always needs a light to find the way.<cite>RELAY</cite></blockquote>
 
 ## Attacks
 
 | Attack | What happens |
 | --- | --- |
 | Shutter | He shuts the lantern and the world goes dark. In the dark he listens and lunges at any sound (a dash, a footstep), on past where he heard you, and he stops for nothing. |
-| Flare | He throws the lantern open: a ring of light runs out over the floor. |
+| Beam | He throws the lantern open and turns its light across his card in a long cone. In it you burn. Get under his wing, where it goes over you. |
 | Wing | Up close, a wing brought down. |
-| Stones | Loose rock comes down from his peak. |
+| Snow | He shakes his feathers and snow comes down round you. In it your feet drag. |
 
 ## The trick
 
@@ -60,7 +60,7 @@ Every boss has one opening. Only after the trick do the sealed crystals open.
 
 ## Power
 
-Whoever defeats this boss gets **Heart of the Hermit**: you start every fight with all your marks. In the game: *"you begin every fight whole"*.
+Whoever defeats this boss gets **Heart of the Hermit**: nothing to wield: only what you remember. In the game: *"you begin every fight whole"*.
 
 ## Tips
 
@@ -85,6 +85,6 @@ Whoever defeats this boss gets **Heart of the Hermit**: you start every fight wi
 <div class="navrow"><a class="navgroup" href="{{ '/aletheia.html' | relative_url }}">Aletheia</a><span><a href="{{ '/bosses/vigil.html' | relative_url }}">Kleon</a> · <a href="{{ '/bosses/pair.html' | relative_url }}">Ione &amp; Eudora</a> · <a href="{{ '/bosses/keeper.html' | relative_url }}">Thales</a> · <a href="{{ '/bosses/warden.html' | relative_url }}">Kallias</a> · <a href="{{ '/bosses/sting.html' | relative_url }}">Nikandros</a> · <a href="{{ '/bosses/mane.html' | relative_url }}">Leontios</a> · <a href="{{ '/bosses/horn.html' | relative_url }}">Kriton</a> · <a href="{{ '/bosses/shell.html' | relative_url }}">Damon</a> · <a href="{{ '/bosses/reap.html' | relative_url }}">Demetria</a> · <a href="{{ '/bosses/scales.html' | relative_url }}">Aristides</a> · <a href="{{ '/bosses/cliff.html' | relative_url }}">Aigeus</a> · <a href="{{ '/bosses/tides.html' | relative_url }}">Nerea &amp; Halia</a> · <a href="{{ '/bosses/stars.html' | relative_url }}">Hipparchos</a></span></div>
 <div class="navrow"><a class="navgroup" href="{{ '/vitium.html' | relative_url }}">Vitium</a><span><a href="{{ '/bosses/greed.html' | relative_url }}">Crassus</a> · <a href="{{ '/bosses/envy.html' | relative_url }}">Tertius</a> · <a href="{{ '/bosses/wrath.html' | relative_url }}">Furius</a> · <a href="{{ '/bosses/sloth.html' | relative_url }}">Lentulus</a> · <a href="{{ '/bosses/gluttony.html' | relative_url }}">Apicius</a> · <a href="{{ '/bosses/lust.html' | relative_url }}">Lucilla</a> · <a href="{{ '/bosses/pride.html' | relative_url }}">Tarquin</a> · <a href="{{ '/bosses/sorrow.html' | relative_url }}">Tristitia</a></span></div>
 <div class="navrow"><a class="navgroup" href="{{ '/arcana.html' | relative_url }}">The Arcana</a><span><a href="{{ '/bosses/tower.html' | relative_url }}">Ugolino</a> · <a href="{{ '/bosses/hanged.html' | relative_url }}">Fedele</a> · <a href="{{ '/bosses/wheel.html' | relative_url }}">Fortunato</a> · <a href="{{ '/bosses/death.html' | relative_url }}">Lazzaro</a> · <a href="{{ '/bosses/moon.html' | relative_url }}">Lunetta</a> · <b>Anselmo</b> · <a href="{{ '/bosses/world.html' | relative_url }}">Allegra</a></span></div>
-<div class="navrow"><a class="navgroup" href="{{ '/athanor.html' | relative_url }}">The Athanor</a><span><a href="{{ '/bosses/nigredo.html' | relative_url }}">Nigredo, the Blackened</a> · <a href="{{ '/bosses/albedo.html' | relative_url }}">Albedo, the Whitened</a> · <a href="{{ '/bosses/citrinitas.html' | relative_url }}">Citrinitas, the Yellowed</a> · <a href="{{ '/bosses/rubedo.html' | relative_url }}">Rubedo, the Reddened</a> · <a href="{{ '/bosses/board.html' | relative_url }}">The Board, in Person</a></span></div>
+<div class="navrow"><a class="navgroup" href="{{ '/athanor.html' | relative_url }}">The Halcyon Sea</a><span><a href="{{ '/bosses/ship.html' | relative_url }}">Trachis</a> · <a href="{{ '/bosses/storm.html' | relative_url }}">Lailaps</a> · <a href="{{ '/bosses/dream.html' | relative_url }}">Morpheus</a> · <a href="{{ '/bosses/tide.html' | relative_url }}">Kymodoke</a> · <a href="{{ '/bosses/winds.html' | relative_url }}">Aeolus</a></span></div>
 <div class="navrow"><a class="navgroup" href="{{ '/powers.html' | relative_url }}">Lists</a><span><a href="{{ '/bosses.html' | relative_url }}">All bosses</a> · <a href="{{ '/powers.html' | relative_url }}">All powers</a> · <a href="{{ '/puzzles.html' | relative_url }}">Puzzles</a> · <a href="{{ '/search.html' | relative_url }}">Search</a></span></div>
 </div>

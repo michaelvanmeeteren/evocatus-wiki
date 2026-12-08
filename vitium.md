@@ -62,17 +62,18 @@ After the Star Watcher, a **lander** stands at the foot of the stair in Aletheia
 - **Its own colours.** On Vitium stone turns dark red-brown and lines turn golden yellow. In Aletheia everything stays grey and white; the change is gradual.
 - **The sky.** A black sun with a corona (an eclipse), Aletheia as a globe in the sky, and seven stars: one per sin. A defeated sin puts out her star.
 - **A real planet.** The plain is round and curves away at the edge; you cannot go further than about 340 m from the middle.
+- **Mountains.** A ring of jagged peaks stands round the rim of the plain, low behind the halls and highest in the south. Flat-topped mesas stand out on the open plain south of the lander.
 - **Roads.** From the landing platform, roads with dotted edges run to seven gates, each with a Roman numeral on its lintel. Behind each gate lies the hall of a sin.
 
 ## Order
 
-The sins go in order. Only the hall of the next sin is open; the other gates are barred. When a sin falls, the bars of the next gate slide open and RELAY reads the next file ("CONTRACT II  n of seven").
+The sins go in order. Only the hall of the next sin is open; the other gates are barred. When a sin falls, the bars of the next gate slide open and Halcy (RELAY) reads the next file ("VITIUM  n of seven"): something you blame yourself for.
 
 ## The eighth – Tristitia
 
 When all seven have fallen, an eighth, dark star appears, and a ring of light in the middle of the plain. Through it you reach the hall of **Tristitia, the Struck Name**: the sin that was struck from the list (sorrow once stood among the sins).
 
-With her fall Contract II ends. RELAY announces the next contract, and from then on the lander goes to the Arcana.
+With her fall Vitium ends. Halcy points you to the cards, the days everything turned, and from then on the lander goes to the Arcana.
 
 ## Views
 
@@ -86,6 +87,6 @@ With her fall Contract II ends. RELAY announces the next contract, and from then
 <div class="navrow"><a class="navgroup" href="{{ '/aletheia.html' | relative_url }}">Aletheia</a><span><a href="{{ '/bosses/vigil.html' | relative_url }}">Kleon</a> · <a href="{{ '/bosses/pair.html' | relative_url }}">Ione &amp; Eudora</a> · <a href="{{ '/bosses/keeper.html' | relative_url }}">Thales</a> · <a href="{{ '/bosses/warden.html' | relative_url }}">Kallias</a> · <a href="{{ '/bosses/sting.html' | relative_url }}">Nikandros</a> · <a href="{{ '/bosses/mane.html' | relative_url }}">Leontios</a> · <a href="{{ '/bosses/horn.html' | relative_url }}">Kriton</a> · <a href="{{ '/bosses/shell.html' | relative_url }}">Damon</a> · <a href="{{ '/bosses/reap.html' | relative_url }}">Demetria</a> · <a href="{{ '/bosses/scales.html' | relative_url }}">Aristides</a> · <a href="{{ '/bosses/cliff.html' | relative_url }}">Aigeus</a> · <a href="{{ '/bosses/tides.html' | relative_url }}">Nerea &amp; Halia</a> · <a href="{{ '/bosses/stars.html' | relative_url }}">Hipparchos</a></span></div>
 <div class="navrow"><a class="navgroup" href="{{ '/vitium.html' | relative_url }}">Vitium</a><span><a href="{{ '/bosses/greed.html' | relative_url }}">Crassus</a> · <a href="{{ '/bosses/envy.html' | relative_url }}">Tertius</a> · <a href="{{ '/bosses/wrath.html' | relative_url }}">Furius</a> · <a href="{{ '/bosses/sloth.html' | relative_url }}">Lentulus</a> · <a href="{{ '/bosses/gluttony.html' | relative_url }}">Apicius</a> · <a href="{{ '/bosses/lust.html' | relative_url }}">Lucilla</a> · <a href="{{ '/bosses/pride.html' | relative_url }}">Tarquin</a> · <a href="{{ '/bosses/sorrow.html' | relative_url }}">Tristitia</a></span></div>
 <div class="navrow"><a class="navgroup" href="{{ '/arcana.html' | relative_url }}">The Arcana</a><span><a href="{{ '/bosses/tower.html' | relative_url }}">Ugolino</a> · <a href="{{ '/bosses/hanged.html' | relative_url }}">Fedele</a> · <a href="{{ '/bosses/wheel.html' | relative_url }}">Fortunato</a> · <a href="{{ '/bosses/death.html' | relative_url }}">Lazzaro</a> · <a href="{{ '/bosses/moon.html' | relative_url }}">Lunetta</a> · <a href="{{ '/bosses/hermit.html' | relative_url }}">Anselmo</a> · <a href="{{ '/bosses/world.html' | relative_url }}">Allegra</a></span></div>
-<div class="navrow"><a class="navgroup" href="{{ '/athanor.html' | relative_url }}">The Athanor</a><span><a href="{{ '/bosses/nigredo.html' | relative_url }}">Nigredo, the Blackened</a> · <a href="{{ '/bosses/albedo.html' | relative_url }}">Albedo, the Whitened</a> · <a href="{{ '/bosses/citrinitas.html' | relative_url }}">Citrinitas, the Yellowed</a> · <a href="{{ '/bosses/rubedo.html' | relative_url }}">Rubedo, the Reddened</a> · <a href="{{ '/bosses/board.html' | relative_url }}">The Board, in Person</a></span></div>
+<div class="navrow"><a class="navgroup" href="{{ '/athanor.html' | relative_url }}">The Halcyon Sea</a><span><a href="{{ '/bosses/ship.html' | relative_url }}">Trachis</a> · <a href="{{ '/bosses/storm.html' | relative_url }}">Lailaps</a> · <a href="{{ '/bosses/dream.html' | relative_url }}">Morpheus</a> · <a href="{{ '/bosses/tide.html' | relative_url }}">Kymodoke</a> · <a href="{{ '/bosses/winds.html' | relative_url }}">Aeolus</a></span></div>
 <div class="navrow"><a class="navgroup" href="{{ '/powers.html' | relative_url }}">Lists</a><span><a href="{{ '/bosses.html' | relative_url }}">All bosses</a> · <a href="{{ '/powers.html' | relative_url }}">All powers</a> · <a href="{{ '/puzzles.html' | relative_url }}">Puzzles</a> · <a href="{{ '/search.html' | relative_url }}">Search</a></span></div>
 </div>

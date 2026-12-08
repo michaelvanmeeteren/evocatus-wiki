@@ -53,7 +53,7 @@ How the trick works for each boss is on the [boss pages](bosses.html).
 
 - **Waystones.** Checkpoints. A sleeping waystone rises with its sign when you find it; the current one trembles. After you die you start at the last one.
 - **Shades.** Ghosts of Evocati who went before you. They speak in a low chant. When a shade appears you stand still until its last word (not during fights, not while RELAY is talking). A shade appears after a won arena, after dying 3 times to the same boss (a hint for the trick) and after 5 minutes without a boss (a direction).
-- **RELAY.** The company's voice, top left: first it rings (INCOMING, the light blinks), then it talks. You can keep moving.
+- **RELAY.** Her voice, top left: what you kept of her. Over her portrait stand only dots; at the end of Aletheia she tells you her name, HALCY, and it stays there. First it rings (INCOMING, the light blinks), then she speaks. You can keep moving. Her portrait breathes and now and then she moves: tucks her hair behind her ear, the wind moves her hair, she sighs, or she almost looks at you. She hums her lines, one note per syllable. Her face and voice come back with the hearts you take: the voice goes through four stages, from her alone to a choir of light.
 - **Powers.** Every boss you defeat leaves a heart behind. Pick it up and you gain a power (see [all powers](powers.html)).
 - **Death.** You are put back at the waystone; the arena opens again and the boss heals completely.
 

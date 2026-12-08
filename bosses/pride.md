@@ -13,7 +13,7 @@ crumb: "vitium"
 <tr><th>World</th><td><a href="{{ '/vitium.html' | relative_url }}">Vitium</a></td></tr>
 <tr><th>Role</th><td>Sin VII (Pride)</td></tr>
 <tr><th>Place</th><td>The High Court</td></tr>
-<tr><th>Power</th><td><b>Heart of Pride</b><br>You can bear one more blow.</td></tr>
+<tr><th>Power</th><td><b>Heart of Pride</b><br>Nothing to wield: only what you remember.</td></tr>
 <tr><th>Weak spots</th><td>Crystals on the body; heart and back open only after the trick</td></tr>
 <tr><th>Contract</th><td>Contract II, boss 7 of 8</td></tr>
 </table>
@@ -29,7 +29,7 @@ crumb: "vitium"
 
 As you arrive, RELAY reads out the file:
 
-<blockquote class="q">Final file. He considers himself above the company. He considers himself above everything.<br>We would like him brought down. In every sense.<cite>RELAY</cite></blockquote>
+<blockquote class="q">The last. You could never say you were wrong. Not even at the end.<br>Bring him down. All the way down.<cite>RELAY</cite></blockquote>
 
 Halfway through the fight:
 
@@ -41,14 +41,14 @@ On falling:
 
 RELAY after the fall:
 
-<blockquote class="q">Target eliminated.<br>Seven of seven. That is every file.<cite>RELAY</cite></blockquote>
+<blockquote class="q">You were wrong. It is all right to have been.<br>Seven of seven. That is all of them.<cite>RELAY</cite></blockquote>
 
 ## Attacks
 
 | Attack | What happens |
 | --- | --- |
 | Decree | The sceptre struck on the floor: lines of spikes run out on every side. |
-| Kneel | He stamps and a ring runs out at the height of a kneeling man: jump it, or bow. |
+| Gaze | Every eye in his train opens on you. Stand in their sight too long and they burn: put one of his statues, or his dais, between you and him. |
 | Smite | The sceptre brought down on you from on high. |
 
 ## The trick
@@ -59,7 +59,7 @@ Every boss has one opening. Only after the trick do the sealed crystals open.
 
 ## Power
 
-Whoever defeats this boss gets **Heart of Pride**: you can bear one more blow. In the game: *"you can bear one more blow"*.
+Whoever defeats this boss gets **Heart of Pride**: nothing to wield: only what you remember. In the game: *"you can bear one more blow"*.
 
 ## Tips
 
@@ -84,6 +84,6 @@ Whoever defeats this boss gets **Heart of Pride**: you can bear one more blow. I
 <div class="navrow"><a class="navgroup" href="{{ '/aletheia.html' | relative_url }}">Aletheia</a><span><a href="{{ '/bosses/vigil.html' | relative_url }}">Kleon</a> · <a href="{{ '/bosses/pair.html' | relative_url }}">Ione &amp; Eudora</a> · <a href="{{ '/bosses/keeper.html' | relative_url }}">Thales</a> · <a href="{{ '/bosses/warden.html' | relative_url }}">Kallias</a> · <a href="{{ '/bosses/sting.html' | relative_url }}">Nikandros</a> · <a href="{{ '/bosses/mane.html' | relative_url }}">Leontios</a> · <a href="{{ '/bosses/horn.html' | relative_url }}">Kriton</a> · <a href="{{ '/bosses/shell.html' | relative_url }}">Damon</a> · <a href="{{ '/bosses/reap.html' | relative_url }}">Demetria</a> · <a href="{{ '/bosses/scales.html' | relative_url }}">Aristides</a> · <a href="{{ '/bosses/cliff.html' | relative_url }}">Aigeus</a> · <a href="{{ '/bosses/tides.html' | relative_url }}">Nerea &amp; Halia</a> · <a href="{{ '/bosses/stars.html' | relative_url }}">Hipparchos</a></span></div>
 <div class="navrow"><a class="navgroup" href="{{ '/vitium.html' | relative_url }}">Vitium</a><span><a href="{{ '/bosses/greed.html' | relative_url }}">Crassus</a> · <a href="{{ '/bosses/envy.html' | relative_url }}">Tertius</a> · <a href="{{ '/bosses/wrath.html' | relative_url }}">Furius</a> · <a href="{{ '/bosses/sloth.html' | relative_url }}">Lentulus</a> · <a href="{{ '/bosses/gluttony.html' | relative_url }}">Apicius</a> · <a href="{{ '/bosses/lust.html' | relative_url }}">Lucilla</a> · <b>Tarquin</b> · <a href="{{ '/bosses/sorrow.html' | relative_url }}">Tristitia</a></span></div>
 <div class="navrow"><a class="navgroup" href="{{ '/arcana.html' | relative_url }}">The Arcana</a><span><a href="{{ '/bosses/tower.html' | relative_url }}">Ugolino</a> · <a href="{{ '/bosses/hanged.html' | relative_url }}">Fedele</a> · <a href="{{ '/bosses/wheel.html' | relative_url }}">Fortunato</a> · <a href="{{ '/bosses/death.html' | relative_url }}">Lazzaro</a> · <a href="{{ '/bosses/moon.html' | relative_url }}">Lunetta</a> · <a href="{{ '/bosses/hermit.html' | relative_url }}">Anselmo</a> · <a href="{{ '/bosses/world.html' | relative_url }}">Allegra</a></span></div>
-<div class="navrow"><a class="navgroup" href="{{ '/athanor.html' | relative_url }}">The Athanor</a><span><a href="{{ '/bosses/nigredo.html' | relative_url }}">Nigredo, the Blackened</a> · <a href="{{ '/bosses/albedo.html' | relative_url }}">Albedo, the Whitened</a> · <a href="{{ '/bosses/citrinitas.html' | relative_url }}">Citrinitas, the Yellowed</a> · <a href="{{ '/bosses/rubedo.html' | relative_url }}">Rubedo, the Reddened</a> · <a href="{{ '/bosses/board.html' | relative_url }}">The Board, in Person</a></span></div>
+<div class="navrow"><a class="navgroup" href="{{ '/athanor.html' | relative_url }}">The Halcyon Sea</a><span><a href="{{ '/bosses/ship.html' | relative_url }}">Trachis</a> · <a href="{{ '/bosses/storm.html' | relative_url }}">Lailaps</a> · <a href="{{ '/bosses/dream.html' | relative_url }}">Morpheus</a> · <a href="{{ '/bosses/tide.html' | relative_url }}">Kymodoke</a> · <a href="{{ '/bosses/winds.html' | relative_url }}">Aeolus</a></span></div>
 <div class="navrow"><a class="navgroup" href="{{ '/powers.html' | relative_url }}">Lists</a><span><a href="{{ '/bosses.html' | relative_url }}">All bosses</a> · <a href="{{ '/powers.html' | relative_url }}">All powers</a> · <a href="{{ '/puzzles.html' | relative_url }}">Puzzles</a> · <a href="{{ '/search.html' | relative_url }}">Search</a></span></div>
 </div>

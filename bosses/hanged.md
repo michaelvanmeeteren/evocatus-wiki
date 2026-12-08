@@ -29,7 +29,7 @@ crumb: "arcana"
 
 As you arrive, RELAY reads out the file:
 
-<blockquote class="q">Card twelve. He hangs there by choice, apparently. Nobody has asked him why.<br>Something has to hold the rope. We would rather not find out what.<cite>RELAY</cite></blockquote>
+<blockquote class="q">The twelfth. The year you hung between staying and going, and called it waiting.<br>When he drops, he sticks fast. Pull then, and cut him down.<cite>RELAY</cite></blockquote>
 
 Halfway through the fight:
 
@@ -41,15 +41,15 @@ On falling:
 
 RELAY after the fall:
 
-<blockquote class="q">Card turned. The rope went slack the moment he fell.<br>It is still hanging there. Do not pull on it.<cite>RELAY</cite></blockquote>
+<blockquote class="q">Cut down. You chose, in the end.<br>Leave the rope. It is only rope now.<cite>RELAY</cite></blockquote>
 
 ## Attacks
 
 | Attack | What happens |
 | --- | --- |
 | Plunge | He comes over you and drops head first: a mark on the floor, then him. He sticks in the stone a moment before the rope hauls him up. |
-| Shake | Cards and coins fall from his pockets round you. |
-| Twang | He jerks on his rope: a ring runs out over the floor under him. |
+| Swing | He swings on his rope like a pendulum, right across his card through where you stand, his head skimming the floor. Back, and again (three times when angry). Out of his path, or over him. |
+| Lash | The line he hangs by cracks down along the floor at you, after a flicker where it will fall. Jump it or step off it. Angry: two lines. |
 
 ## The trick
 
@@ -84,6 +84,6 @@ Whoever defeats this boss gets **Heart of the Hanged Man**: while your line is f
 <div class="navrow"><a class="navgroup" href="{{ '/aletheia.html' | relative_url }}">Aletheia</a><span><a href="{{ '/bosses/vigil.html' | relative_url }}">Kleon</a> · <a href="{{ '/bosses/pair.html' | relative_url }}">Ione &amp; Eudora</a> · <a href="{{ '/bosses/keeper.html' | relative_url }}">Thales</a> · <a href="{{ '/bosses/warden.html' | relative_url }}">Kallias</a> · <a href="{{ '/bosses/sting.html' | relative_url }}">Nikandros</a> · <a href="{{ '/bosses/mane.html' | relative_url }}">Leontios</a> · <a href="{{ '/bosses/horn.html' | relative_url }}">Kriton</a> · <a href="{{ '/bosses/shell.html' | relative_url }}">Damon</a> · <a href="{{ '/bosses/reap.html' | relative_url }}">Demetria</a> · <a href="{{ '/bosses/scales.html' | relative_url }}">Aristides</a> · <a href="{{ '/bosses/cliff.html' | relative_url }}">Aigeus</a> · <a href="{{ '/bosses/tides.html' | relative_url }}">Nerea &amp; Halia</a> · <a href="{{ '/bosses/stars.html' | relative_url }}">Hipparchos</a></span></div>
 <div class="navrow"><a class="navgroup" href="{{ '/vitium.html' | relative_url }}">Vitium</a><span><a href="{{ '/bosses/greed.html' | relative_url }}">Crassus</a> · <a href="{{ '/bosses/envy.html' | relative_url }}">Tertius</a> · <a href="{{ '/bosses/wrath.html' | relative_url }}">Furius</a> · <a href="{{ '/bosses/sloth.html' | relative_url }}">Lentulus</a> · <a href="{{ '/bosses/gluttony.html' | relative_url }}">Apicius</a> · <a href="{{ '/bosses/lust.html' | relative_url }}">Lucilla</a> · <a href="{{ '/bosses/pride.html' | relative_url }}">Tarquin</a> · <a href="{{ '/bosses/sorrow.html' | relative_url }}">Tristitia</a></span></div>
 <div class="navrow"><a class="navgroup" href="{{ '/arcana.html' | relative_url }}">The Arcana</a><span><a href="{{ '/bosses/tower.html' | relative_url }}">Ugolino</a> · <b>Fedele</b> · <a href="{{ '/bosses/wheel.html' | relative_url }}">Fortunato</a> · <a href="{{ '/bosses/death.html' | relative_url }}">Lazzaro</a> · <a href="{{ '/bosses/moon.html' | relative_url }}">Lunetta</a> · <a href="{{ '/bosses/hermit.html' | relative_url }}">Anselmo</a> · <a href="{{ '/bosses/world.html' | relative_url }}">Allegra</a></span></div>
-<div class="navrow"><a class="navgroup" href="{{ '/athanor.html' | relative_url }}">The Athanor</a><span><a href="{{ '/bosses/nigredo.html' | relative_url }}">Nigredo, the Blackened</a> · <a href="{{ '/bosses/albedo.html' | relative_url }}">Albedo, the Whitened</a> · <a href="{{ '/bosses/citrinitas.html' | relative_url }}">Citrinitas, the Yellowed</a> · <a href="{{ '/bosses/rubedo.html' | relative_url }}">Rubedo, the Reddened</a> · <a href="{{ '/bosses/board.html' | relative_url }}">The Board, in Person</a></span></div>
+<div class="navrow"><a class="navgroup" href="{{ '/athanor.html' | relative_url }}">The Halcyon Sea</a><span><a href="{{ '/bosses/ship.html' | relative_url }}">Trachis</a> · <a href="{{ '/bosses/storm.html' | relative_url }}">Lailaps</a> · <a href="{{ '/bosses/dream.html' | relative_url }}">Morpheus</a> · <a href="{{ '/bosses/tide.html' | relative_url }}">Kymodoke</a> · <a href="{{ '/bosses/winds.html' | relative_url }}">Aeolus</a></span></div>
 <div class="navrow"><a class="navgroup" href="{{ '/powers.html' | relative_url }}">Lists</a><span><a href="{{ '/bosses.html' | relative_url }}">All bosses</a> · <a href="{{ '/powers.html' | relative_url }}">All powers</a> · <a href="{{ '/puzzles.html' | relative_url }}">Puzzles</a> · <a href="{{ '/search.html' | relative_url }}">Search</a></span></div>
 </div>
