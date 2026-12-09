@@ -59,7 +59,7 @@ Every boss has one opening. Only after the trick do the sealed crystals open.
 
 ## Power
 
-Whoever defeats this boss gets **Heart of Pride**: nothing to wield: only what you remember. In the game: *"you can bear one more blow"*.
+Whoever defeats this boss gets **Heart of Pride**, but it gives no power: *"nothing to wield: only what you remember"*.
 
 ## Tips
 

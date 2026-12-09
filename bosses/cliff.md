@@ -56,7 +56,7 @@ Every boss has one opening. Only after the trick do the sealed crystals open.
 
 ## Power
 
-Whoever defeats this boss gets **Heart of the Cliff**: jump again off any wall you touch in the air. In the game: *"jump again off any wall you touch in the air"*.
+Whoever defeats this boss gets **Heart of the Cliff**: jump again off any wall you touch in the air.
 
 ## Tips
 

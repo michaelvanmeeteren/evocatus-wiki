@@ -57,7 +57,7 @@ Every boss has one opening. Only after the trick do the sealed crystals open.
 
 ## Power
 
-Whoever defeats this boss gets **Heart of the World**: every time you trick a boss, a lost mark comes back. In the game: *"every time you trick a boss, a lost mark comes back"*.
+Whoever defeats this boss gets **Heart of the World**: every time you trick a boss, a lost mark comes back.
 
 ## Tips
 

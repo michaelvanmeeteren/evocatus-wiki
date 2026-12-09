@@ -55,7 +55,7 @@ Every boss has one opening. Only after the trick do the sealed crystals open.
 
 ## Power
 
-Whoever defeats this boss gets **Heart of the Mane**: you can jump higher. In the game: *"you can jump higher"*.
+Whoever defeats this boss gets **Heart of the Mane**: you can jump higher.
 
 ## Tips
 

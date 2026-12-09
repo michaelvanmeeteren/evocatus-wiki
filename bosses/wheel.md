@@ -60,7 +60,7 @@ Every boss has one opening. Only after the trick do the sealed crystals open.
 
 ## Power
 
-Whoever defeats this boss gets **Heart of Fortune**: nothing to wield: only what you remember. In the game: *"one blow in four misses you"*.
+Whoever defeats this boss gets **Heart of Fortune**, but it gives no power: *"nothing to wield: only what you remember"*.
 
 ## Tips
 

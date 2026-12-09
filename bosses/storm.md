@@ -48,7 +48,7 @@ RELAY after the fall:
 | Attack | What happens |
 | --- | --- |
 | Wave | He drags a sea up over the side and rolls it across the whole deck: jump it (a second from the other side when angry). |
-| Squall | The deck heels: the wind drives you toward the rail and rain hammers the low side. |
+| Squall | The deck heels: the wind drives you down the deck toward the sea, and rain hammers the low side. |
 | Bolt | Lightning walks across the deck after you, strike after strike. |
 | Sweep | Up close, an arm of rain swept round. |
 | Whirl | He winds himself up over the middle of the deck and the storm turns round him, throwing everything outward. |

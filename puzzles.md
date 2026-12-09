@@ -22,12 +22,12 @@ Ten puzzles on the land of Aletheia (Chapter I). They are all solved with the ha
 
 | Puzzle | Kind | Where | Opens |
 | --- | --- | --- | --- |
-| horn | constellation (Ram) | west of the siege yard | the gates of The Battering Horn |
-| scales | constellation (Scales) | east of the hall of the balance | the gates of The Even Hand |
-| tides | constellation (Fishes) | west of the drowned temple | the gates of The Two Tides |
-| shell | light | east of the tide flats | the gates of The Moon Shell |
-| cliff | light | west of the gorge | the gates of The Cliff Goat |
-| reap | crates | west of the dead field | the gates of The Harvest Maiden |
+| horn | constellation (Ram) | west of the siege yard | the gates of [Kriton](bosses/horn.html), the Ram |
+| scales | constellation (Scales) | east of the hall of the balance | the gates of [Aristides](bosses/scales.html), the Scales |
+| tides | constellation (Fishes) | west of the drowned temple | the gates of [Nerea & Halia](bosses/tides.html), the Fishes |
+| shell | light | east of the tide flats | the gates of [Damon](bosses/shell.html), the Crab |
+| cliff | light | west of the gorge | the gates of [Aigeus](bosses/cliff.html), the Goat |
+| reap | crates | west of the dead field | the gates of [Demetria](bosses/reap.html), the Maiden |
 | colossus | crates | northeast of the fallen colossus | a shade on the first Evocatus |
 | waystation | light | north of the western yard | a shade on Relay and those who came before you |
 | spire | light | southwest of the spire | three hook rings up to the top of the spire |

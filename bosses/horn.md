@@ -55,7 +55,7 @@ Every boss has one opening. Only after the trick do the sealed crystals open.
 
 ## Power
 
-Whoever defeats this boss gets **Heart of the Horn**: your dash carries you further. In the game: *"your dash carries you further"*.
+Whoever defeats this boss gets **Heart of the Horn**: your dash carries you further.
 
 ## Tips
 

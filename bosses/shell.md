@@ -58,7 +58,7 @@ Every boss has one opening. Only after the trick do the sealed crystals open.
 
 ## Power
 
-Whoever defeats this boss gets **Heart of the Shell**: the first blow of every fight glances off you. In the game: *"the first blow of every fight glances off you"*.
+Whoever defeats this boss gets **Heart of the Shell**: the first blow of every fight glances off you.
 
 ## Tips
 

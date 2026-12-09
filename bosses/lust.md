@@ -59,7 +59,7 @@ Every boss has one opening. Only after the trick do the sealed crystals open.
 
 ## Power
 
-Whoever defeats this boss gets **Heart of Lust**: the harpoon's line draws you in far faster. In the game: *"the harpoon's line draws you in far faster"*.
+Whoever defeats this boss gets **Heart of Lust**: the harpoon's line draws you in far faster.
 
 ## Tips
 

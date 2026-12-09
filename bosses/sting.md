@@ -55,7 +55,7 @@ Every boss has one opening. Only after the trick do the sealed crystals open.
 
 ## Power
 
-Whoever defeats this boss gets **Heart of the Sting**: you can dash again sooner. In the game: *"you can dash again sooner"*.
+Whoever defeats this boss gets **Heart of the Sting**: you can dash again sooner.
 
 ## Tips
 

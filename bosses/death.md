@@ -59,7 +59,7 @@ Every boss has one opening. Only after the trick do the sealed crystals open.
 
 ## Power
 
-Whoever defeats this boss gets **Heart of Death**: after a blow you are untouchable a little longer. In the game: *"after a blow, nothing can touch you for twice as long"*.
+Whoever defeats this boss gets **Heart of Death**: after a blow you are untouchable a little longer. In the game: *"after a blow, nothing can touch you a little longer"*.
 
 ## Tips
 

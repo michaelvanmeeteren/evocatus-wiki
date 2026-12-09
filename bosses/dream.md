@@ -60,7 +60,7 @@ Every boss has one opening. Only after the trick do the sealed crystals open.
 
 ## Power
 
-Whoever defeats this boss gets **Heart of the Dream**: the harpoon flies far faster. In the game: *"the harpoon flies far faster"*.
+Whoever defeats this boss gets **Heart of the Dream**: the harpoon flies far faster.
 
 ## Tips
 

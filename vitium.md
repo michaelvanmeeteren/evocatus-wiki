@@ -62,7 +62,7 @@ After the Star Watcher, a **portal** stands at the foot of the stair in Aletheia
 - **Its own colours.** On Vitium stone turns dark red-brown and lines turn golden yellow. In Aletheia everything stays grey and white; the change is gradual.
 - **The sky.** A black sun with a corona (an eclipse), Aletheia as a globe in the sky, and seven stars: one per sin. A defeated sin puts out her star.
 - **A real planet.** The plain is round and curves away at the edge; you cannot go further than about 340 m from the middle.
-- **Mountains.** A ring of jagged peaks stands round the rim of the plain, low behind the halls and highest in the south. Flat-topped mesas stand out on the open plain south of the lander.
+- **Mountains.** A ring of jagged peaks stands round the rim of the plain, low behind the halls and highest in the south. Flat-topped mesas stand out on the open plain south of where you come down.
 - **Roads.** From the landing platform, roads with dotted edges run to seven gates, each with a Roman numeral on its lintel. Behind each gate lies the hall of a sin.
 
 ## Order

@@ -60,7 +60,7 @@ Every boss has one opening. Only after the trick do the sealed crystals open.
 
 ## Power
 
-Whoever defeats this boss gets **Heart of Sloth**: stand still a while and a lost mark comes back. In the game: *"stand still a few seconds and a lost mark comes back"*.
+Whoever defeats this boss gets **Heart of Sloth**: stand still a while and a lost mark comes back.
 
 ## Tips
 

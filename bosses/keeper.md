@@ -57,7 +57,7 @@ Every boss has one opening. Only after the trick do the sealed crystals open.
 
 ## Power
 
-Whoever defeats this boss gets **Heart of the Keeper**: you can bear one more blow. In the game: *"you can bear one more blow"*.
+Whoever defeats this boss gets **Heart of the Keeper**: you can bear one more blow.
 
 ## Tips
 

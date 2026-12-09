@@ -19,7 +19,7 @@ title: "Chapter I – Aletheia"
 
 # Chapter I – Aletheia
 
-**Aletheia** is the world of Contract I. The first contract. Open country with a city, an aqueduct and ruins, in grey with white lines. Twelve former Evocati, each with a sign of the zodiac, guard an arena each. Once all twelve have fallen, the stair to the sky opens and the Star Watcher waits.
+**Aletheia** is the world of Contract I. The first contract. Open country with a city, an aqueduct and ruins, in grey with white lines. Twelve former Evocati, each with a sign of the zodiac, guard an arena each. Once all twelve have fallen, the stair to the sky opens and Hipparchos, the Star Watcher, waits.
 
 ## Map
 
@@ -74,9 +74,27 @@ The map is drawn from above. Click a boss to go to its page.
 <a class="place" href="{{ '/bosses/stars.html' | relative_url }}"><img src="{{ '/img/arena/stars.png' | relative_url }}" alt=""><span class="pn">13. Among the stars, above the clouds</span><span class="pb">Hipparchos</span><span class="pk">The Last Reading</span></a>
 </div>
 
+## The land
+
+- **Its colours.** Grey stone and white lines: the plain colours of the game, before the other worlds tint them.
+- **The city.** The plaza, where the first boss waits, lies in the old city.
+- **The aqueduct.** A long line of arches across the land. The cistern lies at its end and can only be reached along the top. There is a gap in it: pull the drawbridge down, or cross it with the air dash.
+- **Landmarks.** A fallen colossus lying in the grass, a tall spire with hook rings up its side, and old ruins scattered between the arenas.
+- **The twelve arenas.** Each is a place of its own: the plaza, a second arena for the twins, the cistern, an archery range, a fighting pit, the sun court with its broken throne, a siege yard, the tide flats, the dead field, the hall of the balance, a gorge and a drowned temple. Step onto its floor and the boss wakes.
+- **Waystones.** Checkpoints across the land. A sleeping waystone rises with its sign when you find it; after a death you start at the last one you touched.
+- **Puzzles and secrets.** Ten puzzles (constellations, light and shadow, crates and the drawbridge) and 28 small secrets lie on the land: see [Puzzles]({{ '/puzzles.html' | relative_url }}).
+
+## Order
+
+You start in the plaza with the first boss. The gates of the six late ones are shut and hung with chains until the puzzle beside them is solved. Press Tab to see the signs of the living bosses in the sky above their arenas.
+
 ## The Star Watcher
 
-**The Star Watcher** waits above the clouds, reached by the stair once the twelve have fallen. He draws lines of light between stars; those lines bind him just as they bind you. Make sure a burning line hangs between you when he strides at you. His fall is the end of Contract I: the sky over Aletheia is empty, and the company has a next contract.
+**Hipparchos, the Star Watcher**, waits above the clouds, reached by the stair once the twelve have fallen. He draws lines of light between stars; those lines bind him just as they bind you. Make sure a burning line hangs between you when he strides at you. His fall is the end of Contract I: the sky over Aletheia is empty, and the company has a next contract.
+
+## Portals
+
+After the Star Watcher a portal to Vitium stands at the foot of the stair. Later more portals rise on Aletheia, each in the shape of where it goes: a great tarot card stood on end for the Arcana, and a wave with a kingfisher over it for the Halcyon Sea.
 
 ## Views
 

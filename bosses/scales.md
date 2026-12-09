@@ -54,7 +54,7 @@ Every boss has one opening. Only after the trick do the sealed crystals open.
 
 ## Power
 
-Whoever defeats this boss gets **Heart of the Balance**: a lost mark comes back after a minute unharmed. In the game: *"a lost mark comes back after half a minute unharmed"*.
+Whoever defeats this boss gets **Heart of the Balance**: a lost mark comes back after a minute unharmed.
 
 ## Tips
 

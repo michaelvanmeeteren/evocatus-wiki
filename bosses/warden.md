@@ -56,7 +56,7 @@ Every boss has one opening. Only after the trick do the sealed crystals open.
 
 ## Power
 
-Whoever defeats this boss gets **Heart of the Warden**: your harpoon reaches farther. In the game: *"your harpoon reaches farther"*.
+Whoever defeats this boss gets **Heart of the Warden**: your harpoon reaches farther.
 
 ## Tips
 

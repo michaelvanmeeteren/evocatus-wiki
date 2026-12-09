@@ -59,7 +59,7 @@ Every boss has one opening. Only after the trick do the sealed crystals open.
 
 ## Power
 
-Whoever defeats this boss gets **Heart of Avarice**: every crystal you tear out gives you a dash back. In the game: *"every crystal you tear out gives you a dash back"*.
+Whoever defeats this boss gets **Heart of Avarice**: every crystal you tear out gives you a dash back.
 
 ## Tips
 

@@ -60,7 +60,7 @@ Every boss has one opening. Only after the trick do the sealed crystals open.
 
 ## Power
 
-Whoever defeats this boss gets **Heart of the Hermit**: nothing to wield: only what you remember. In the game: *"you begin every fight whole"*.
+Whoever defeats this boss gets **Heart of the Hermit**, but it gives no power: *"nothing to wield: only what you remember"*.
 
 ## Tips
 

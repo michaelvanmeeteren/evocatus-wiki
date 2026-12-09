@@ -59,7 +59,7 @@ Every boss has one opening. Only after the trick do the sealed crystals open.
 
 ## Power
 
-Whoever defeats this boss gets **Heart of Gluttony**: once in each fight, tearing out a crystal gives you back a mark. In the game: *"once in each fight, tearing out a crystal gives you back a mark"*.
+Whoever defeats this boss gets **Heart of Gluttony**: once in each fight, tearing out a crystal gives you back a mark.
 
 ## Tips
 

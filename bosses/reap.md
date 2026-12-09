@@ -57,7 +57,7 @@ Every boss has one opening. Only after the trick do the sealed crystals open.
 
 ## Power
 
-Whoever defeats this boss gets **Heart of the Reaper**: a missed harpoon comes back to you far faster. In the game: *"each tug of the harpoon tears twice as deep"*.
+Whoever defeats this boss gets **Heart of the Reaper**: a missed harpoon comes back to you far faster.
 
 ## Tips
 

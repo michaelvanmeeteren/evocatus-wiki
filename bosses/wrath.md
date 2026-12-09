@@ -60,7 +60,7 @@ Every boss has one opening. Only after the trick do the sealed crystals open.
 
 ## Power
 
-Whoever defeats this boss gets **Heart of Wrath**: with one mark left, your dashes come back three times as fast. In the game: *"with one mark left, your dashes come back three times as fast"*.
+Whoever defeats this boss gets **Heart of Wrath**: with one mark left, your dashes come back three times as fast.
 
 ## Tips
 

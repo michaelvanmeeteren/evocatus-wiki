@@ -59,7 +59,7 @@ Every boss has one opening. Only after the trick do the sealed crystals open.
 
 ## Power
 
-Whoever defeats this boss gets **Heart of Envy**: for a moment after every dash, nothing can touch you. In the game: *"for a moment after every dash, nothing can touch you"*.
+Whoever defeats this boss gets **Heart of Envy**: for a moment after every dash, nothing can touch you.
 
 ## Tips
 

@@ -64,7 +64,7 @@ After each card, Halcy (RELAY) speaks of that day, one of the days everything tu
 
 ## The last card – The World (XXI)
 
-Once all six are turned, a bridge of small cards rises out of the dark behind the Wheel's card, to a seventh card: **The World**. The final boss of the chapter waits there. She dances, in turn, each of the four creatures in the corners of her card (bull, lion, eagle and man), and each has its own opening, the same as in Chapter I.
+Once all six are turned, a bridge of small cards rises out of the dark behind the Wheel's card, to a seventh card: **The World**. Allegra, the final boss of the chapter, waits there. She dances, in turn, each of the four creatures in the corners of her card (bull, lion, eagle and man), and each has its own opening, the same as in Chapter I.
 
 When she falls (the dance on the halcyon days), Halcy says one place is left: the sea, where it ended. A way to it opens back home on Aletheia, marked by a wave with a kingfisher over it.
 

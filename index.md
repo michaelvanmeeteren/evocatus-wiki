@@ -14,7 +14,7 @@ The game is split into chapters (contracts):
 - **[Chapter I – Aletheia](aletheia.html).** Open country with a city, an aqueduct and ruins. Twelve bosses, each a former Evocatus with a sign of the zodiac, then the Star Watcher in the sky.
 - **[Chapter II – Vitium](vitium.html).** A small planet under an eclipse: seven sins, each in a hall of her own, and then the eighth.
 - **[Chapter III – The Arcana](arcana.html).** A stone table in the void ringed by giant tarot cards: six card bosses and a final boss, The World.
-- **[Chapter IV – The Athanor](athanor.html).** The company's alchemical furnace: four stages of the Work, and then the board itself.
+- **[Chapter IV – The Halcyon Sea](athanor.html).** Their own myth, the sea where it ended: an island with four floors (ship, storm, dream, tide) and her father's isle, where Aeolus keeps the winds.
 
 Every boss has a page of its own with portrait, story, attacks, trick and power: see [all bosses](bosses.html) and [all powers](powers.html). Every world has a drawn map on which you can click the bosses. Use the search box on the left to search.
 
@@ -54,6 +54,8 @@ How the trick works for each boss is on the [boss pages](bosses.html).
 - **Waystones.** Checkpoints. A sleeping waystone rises with its sign when you find it; the current one trembles. After you die you start at the last one.
 - **Shades.** Ghosts of Evocati who went before you. They speak in a low chant. When a shade appears you stand still until its last word (not during fights, not while RELAY is talking). A shade appears after a won arena, after dying 3 times to the same boss (a hint for the trick) and after 5 minutes without a boss (a direction).
 - **RELAY.** Her voice, top left: what you kept of her. Over her portrait stand only dots; at the end of Aletheia she tells you her name, HALCY, and it stays there. First it rings (INCOMING, the light blinks), then she speaks. You can keep moving. Her portrait breathes and now and then she moves: tucks her hair behind her ear, the wind moves her hair, she sighs, or she almost looks at you. She hums her lines, one note per syllable. Her face and voice come back with the hearts you take: the voice goes through four stages, from her alone to a choir of light.
+- **Portals.** You travel between worlds through portals. Each portal is built in the shape of where it goes: Aletheia's gate of stars, Vitium's arch with the eclipse, a great tarot card stood on end, or a wave with a kingfisher over it.
+- **Arenas.** Every boss sleeps in its arena until you step in. A sleeping boss cannot be hurt from outside: the harpoon will not take it until the fight begins.
 - **Powers.** Every boss you defeat leaves a heart behind. Pick it up and you gain a power (see [all powers](powers.html)).
 - **Death.** You are put back at the waystone; the arena opens again and the boss heals completely.
 
@@ -62,5 +64,5 @@ How the trick works for each boss is on the [boss pages](bosses.html).
 - [Chapter I – Aletheia](aletheia.html)
 - [Chapter II – Vitium](vitium.html)
 - [Chapter III – The Arcana](arcana.html)
-- [Chapter IV – The Athanor](athanor.html)
+- [Chapter IV – The Halcyon Sea](athanor.html)
 - [Puzzles](puzzles.html)

@@ -56,7 +56,7 @@ Every boss has one opening. Only after the trick do the sealed crystals open.
 
 ## Power
 
-Whoever defeats this boss gets **Heart of the Tides**: hold jump as you fall and you drift down slowly. In the game: *"hold jump as you fall and you drift down slowly"*.
+Whoever defeats this boss gets **Heart of the Tides**: hold jump as you fall and you drift down slowly.
 
 ## Tips
 
