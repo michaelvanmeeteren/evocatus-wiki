@@ -95,7 +95,7 @@ You start in the plaza with the first boss. The gates of the six late ones are s
 
 ## Portals
 
-After the Star Watcher a portal to Vitium stands at the foot of the stair. Later more portals rise on Aletheia, each in the shape of where it goes: a great tarot card stood on end for the Arcana, and a wave with a kingfisher over it for the Halcyon Sea.
+After the Star Watcher a portal to Vitium stands at the foot of the stair. Later more portals rise on Aletheia, each in the shape of where it goes: a great tarot card stood on end for the Arcana, and a wave with a kingfisher over it for the Halcyon Sea. Every other world has a portal home in the shape of Aletheia's gate, so you can always come back here and pick another way.
 
 ## Views
 

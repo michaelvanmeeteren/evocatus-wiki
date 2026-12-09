@@ -55,7 +55,7 @@ The map is drawn from above. Click a boss to go to its page.
 
 - **Its own colours.** Stone turns deep night blue, lines turn parchment white.
 - **The land.** One tableland hanging in the dark among the stars, rocky underneath. It has rolling ground, mountains at its corners, and old cards stuck upright and leaning in the earth, with a tall one on each high peak. Walk off its rim and you fall.
-- **The table.** A round table with a star in its top, set into the land. You come down here, and a portal by it takes you away again.
+- **The table.** A round table with a star in its top, set into the land. You come down here, and a portal by it takes you on, once the next world is open. Beside it a portal in the shape of Aletheia's gate always takes you home.
 - **Ways of cards.** Fans of small cards lie along level ways from the table to the foot of each great card.
 - **The cards.** Each great card lies set into the land like a stone floor. It has a border, a numeral, a name and a frame of light with one opening on the south side. Walk onto the card and the light closes: the fight begins.
 - **Temple ruins.** Along the ways stand pairs of columns, robed statues with a ring over their heads, altars with three candles, and stairs that climb to nothing.

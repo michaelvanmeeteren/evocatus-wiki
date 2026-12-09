@@ -77,7 +77,7 @@ All seven gates stand open: face the sins in any order. As you walk up to a hall
 
 When all seven have fallen, an eighth, dark star appears, and a ring of light in the middle of the plain. Through it you reach the hall of **Tristitia, the Struck Name**: the sin that was struck from the list (sorrow once stood among the sins).
 
-With her fall Vitium ends. Halcy points you to the cards, the days everything turned, and from then on its portal goes to the Arcana.
+With her fall Vitium ends. Halcy points you to the cards, the days everything turned, and from then on its portal goes on to the next world. Beside it stands a second portal in the shape of Aletheia's gate that always takes you home.
 
 ## Views
 
