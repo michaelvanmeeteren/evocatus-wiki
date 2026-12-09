@@ -61,6 +61,10 @@ Every boss has one opening. Only after the trick do the sealed crystals open.
 
 Whoever defeats this boss gets **Heart of Death**: after a blow you are untouchable a little longer. In the game: *"after a blow, nothing can touch you a little longer"*.
 
+When you take its heart, the screen goes dark and a poem stands there for a moment:
+
+<blockquote class="q">Death, be not proud, though some have called thee<br>Mighty and dreadful, for thou art not so;<br><br>One short sleep past, we wake eternally,<br>And death shall be no more; Death, thou shalt die.<cite>John Donne, Holy Sonnet X</cite></blockquote>
+
 ## Tips
 
 - Crystals on the body; heart and back open only after the trick.

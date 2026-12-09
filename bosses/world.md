@@ -59,6 +59,10 @@ Every boss has one opening. Only after the trick do the sealed crystals open.
 
 Whoever defeats this boss gets **Heart of the World**: every time you trick a boss, a lost mark comes back.
 
+When you take its heart, the screen goes dark and a poem stands there for a moment:
+
+<blockquote class="q">O chestnut-tree, great-rooted blossomer,<br>Are you the leaf, the blossom or the bole?<br>O body swayed to music, O brightening glance,<br>How can we know the dancer from the dance?<cite>W. B. Yeats, Among School Children</cite></blockquote>
+
 ## Tips
 
 - Crystals on the body; heart, back and arms and legs open only after the trick.

@@ -57,6 +57,10 @@ Every boss has one opening. Only after the trick do the sealed crystals open.
 
 Whoever defeats this boss gets **Heart of the Mane**: you can jump higher.
 
+When you take its heart, the screen goes dark and a poem stands there for a moment:
+
+<blockquote class="q">And there the lion's ruddy eyes<br>Shall flow with tears of gold,<br>And pitying the tender cries,<br>And walking round the fold.<cite>William Blake, Night</cite></blockquote>
+
 ## Tips
 
 - Crystals on the body; heart and back open only after the trick.

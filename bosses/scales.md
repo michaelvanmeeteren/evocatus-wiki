@@ -56,6 +56,10 @@ Every boss has one opening. Only after the trick do the sealed crystals open.
 
 Whoever defeats this boss gets **Heart of the Balance**: a lost mark comes back after a minute unharmed.
 
+When you take its heart, the screen goes dark and a poem stands there for a moment:
+
+<blockquote class="q">Thou art weighed in the balances,<br>and art found wanting.<cite>Daniel 5, King James Version</cite></blockquote>
+
 ## Tips
 
 - Crystals on the body; heart and back open only after the trick.

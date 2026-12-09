@@ -62,6 +62,10 @@ Every boss has one opening. Only after the trick do the sealed crystals open.
 
 Whoever defeats this boss gets **Heart of Wrath**: with one mark left, your dashes come back three times as fast.
 
+When you take its heart, the screen goes dark and a poem stands there for a moment:
+
+<blockquote class="q">I was angry with my friend;<br>I told my wrath, my wrath did end.<br>I was angry with my foe:<br>I told it not, my wrath did grow.<cite>William Blake, A Poison Tree</cite></blockquote>
+
 ## Tips
 
 - Crystals on the body; heart open only after the trick.

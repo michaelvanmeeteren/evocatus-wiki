@@ -62,6 +62,10 @@ Every boss has one opening. Only after the trick do the sealed crystals open.
 
 Whoever defeats this boss gets **Heart of Fortune**, but it gives no power: *"nothing to wield: only what you remember"*.
 
+When you take its heart, the screen goes dark and a poem stands there for a moment:
+
+<blockquote class="q">The race is not to the swift,<br>nor the battle to the strong,<br>neither yet bread to the wise;<br>but time and chance happeneth to them all.<cite>Ecclesiastes 9, King James Version</cite></blockquote>
+
 ## Tips
 
 - Crystals on the body; heart and back open only after the trick.

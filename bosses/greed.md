@@ -61,6 +61,10 @@ Every boss has one opening. Only after the trick do the sealed crystals open.
 
 Whoever defeats this boss gets **Heart of Avarice**: every crystal you tear out gives you a dash back.
 
+When you take its heart, the screen goes dark and a poem stands there for a moment:
+
+<blockquote class="q">Lay not up for yourselves treasures upon earth,<br>where moth and rust doth corrupt,<br>and where thieves break through and steal.<br><br>For where your treasure is,<br>there will your heart be also.<cite>Matthew 6, King James Version</cite></blockquote>
+
 ## Tips
 
 - Crystals on the body; arms and legs and heart open only after the trick.

@@ -62,6 +62,10 @@ Every boss has one opening. Only after the trick do the sealed crystals open.
 
 Whoever defeats this boss gets **Heart of the Dream**: the harpoon flies far faster.
 
+When you take its heart, the screen goes dark and a poem stands there for a moment:
+
+<blockquote class="q">Full fathom five thy father lies;<br>Of his bones are coral made;<br>Those are pearls that were his eyes:<br>Nothing of him that doth fade<br>But doth suffer a sea-change<br>Into something rich and strange.<cite>William Shakespeare, The Tempest</cite></blockquote>
+
 ## Tips
 
 - Crystals on the body; heart and back open only after the trick.

@@ -62,6 +62,10 @@ Every boss has one opening. Only after the trick do the sealed crystals open.
 
 Whoever defeats this boss gets **Heart of the Leaving**: you can hold four dashes instead of three. In the game: *"you can hold four dashes"*.
 
+When you take its heart, the screen goes dark and a poem stands there for a moment:
+
+<blockquote class="q">Sunset and evening star,<br>And one clear call for me!<br>And may there be no moaning of the bar,<br>When I put out to sea.<cite>Alfred Tennyson, Crossing the Bar</cite></blockquote>
+
 ## Tips
 
 - Crystals on the body; heart and back open only after the trick.

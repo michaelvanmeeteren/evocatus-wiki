@@ -60,6 +60,10 @@ Every boss has one opening. Only after the trick do the sealed crystals open.
 
 Whoever defeats this boss gets **Heart of the Shell**: the first blow of every fight glances off you.
 
+When you take its heart, the screen goes dark and a poem stands there for a moment:
+
+<blockquote class="q">Build thee more stately mansions, O my soul,<br>As the swift seasons roll!<br>Leave thy low-vaulted past!<br><br>Till thou at length art free,<br>Leaving thine outgrown shell by life's unresting sea!<cite>Oliver Wendell Holmes, The Chambered Nautilus</cite></blockquote>
+
 ## Tips
 
 - Crystals on the body; back open only after the trick.

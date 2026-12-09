@@ -61,6 +61,10 @@ Every boss has one opening. Only after the trick do the sealed crystals open.
 
 Whoever defeats this boss gets **Heart of Envy**: for a moment after every dash, nothing can touch you.
 
+When you take its heart, the screen goes dark and a poem stands there for a moment:
+
+<blockquote class="q">Wishing me like to one more rich in hope,<br>Featured like him, like him with friends possessed,<br>Desiring this man's art and that man's scope,<br>With what I most enjoy contented least.<cite>William Shakespeare, Sonnet 29</cite></blockquote>
+
 ## Tips
 
 - Crystals on the body; heart open only after the trick.

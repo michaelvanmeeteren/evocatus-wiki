@@ -63,6 +63,10 @@ Every boss has one opening. Only after the trick do the sealed crystals open.
 
 Whoever defeats this boss gets **Heart of the Storm**: nothing that pulls at you or weighs your feet down can hold you (except her father's winds). In the game: *"nothing that pulls at you or weighs your feet down can hold you"*.
 
+When you take its heart, the screen goes dark and a poem stands there for a moment:
+
+<blockquote class="q">They that go down to the sea in ships,<br>that do business in great waters;<br><br>They mount up to the heaven,<br>they go down again to the depths:<br>their soul is melted because of trouble.<cite>Psalm 107, King James Version</cite></blockquote>
+
 ## Tips
 
 - Crystals on the body; heart and back open only after the trick.

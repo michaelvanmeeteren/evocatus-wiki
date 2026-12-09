@@ -62,6 +62,10 @@ Every boss has one opening. Only after the trick do the sealed crystals open.
 
 Whoever defeats this boss gets **Heart of the Finding**, but it gives no power: *"nothing to wield: only what you remember"*.
 
+When you take its heart, the screen goes dark and a poem stands there for a moment:
+
+<blockquote class="q">Listen! you hear the grating roar<br>Of pebbles which the waves draw back, and fling,<br>At their return, up the high strand.<br><br>Ah, love, let us be true<br>To one another!<cite>Matthew Arnold, Dover Beach</cite></blockquote>
+
 ## Tips
 
 - Crystals on the body; heart and back open only after the trick.

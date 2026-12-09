@@ -55,6 +55,10 @@ Every boss has one opening. Only after the trick do the sealed crystals open.
 
 Whoever defeats this boss gets **The Last Reading**: the last reading: the sky over Aletheia is empty. His fall ends Contract I. In the game: *"the sky over Aletheia is empty"*.
 
+When you take its heart, the screen goes dark and a poem stands there for a moment:
+
+<blockquote class="q">Till rising and gliding out I wander'd off by myself,<br>In the mystical moist night-air, and from time to time,<br>Look'd up in perfect silence at the stars.<cite>Walt Whitman, When I Heard the Learn'd Astronomer</cite></blockquote>
+
 ## Tips
 
 - Crystals on the body; heart and back open only after the trick.

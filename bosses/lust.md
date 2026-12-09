@@ -61,6 +61,10 @@ Every boss has one opening. Only after the trick do the sealed crystals open.
 
 Whoever defeats this boss gets **Heart of Lust**: the harpoon's line draws you in far faster.
 
+When you take its heart, the screen goes dark and a poem stands there for a moment:
+
+<blockquote class="q">Th' expense of spirit in a waste of shame<br>Is lust in action;<br><br>All this the world well knows; yet none knows well<br>To shun the heaven that leads men to this hell.<cite>William Shakespeare, Sonnet 129</cite></blockquote>
+
 ## Tips
 
 - Crystals on the body; back and heart open only after the trick.

@@ -54,6 +54,10 @@ Every boss has one opening. Only after the trick do the sealed crystals open.
 
 Whoever defeats this boss gets **Heart of the Winds**, but it gives no power: *"nothing to wield: only what you remember"*.
 
+When you take its heart, the screen goes dark and a poem stands there for a moment:
+
+<blockquote class="q">The winds, with wonder whist,<br>Smoothly the waters kissed,<br>Whispering new joys to the mild Ocean,<br>Who now hath quite forgot to rave,<br>While birds of calm sit brooding on the charmèd wave.<cite>John Milton, On the Morning of Christ's Nativity</cite></blockquote>
+
 ## Tips
 
 - Crystals on the body; heart and back open only after the trick.

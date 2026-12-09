@@ -57,6 +57,10 @@ Every boss has one opening. Only after the trick do the sealed crystals open.
 
 Whoever defeats this boss gets **Heart of Kleon**: you can dash once in mid-air. In the game: *"you can now dash once in mid-air"*.
 
+When you take its heart, the screen goes dark and a poem stands there for a moment:
+
+<blockquote class="q">Many bulls have compassed me:<br>strong bulls of Bashan have beset me round.<cite>Psalm 22, King James Version</cite></blockquote>
+
 ## Tips
 
 - Crystals on the body; heart open only after the trick.

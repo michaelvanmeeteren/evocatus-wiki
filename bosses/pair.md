@@ -59,6 +59,10 @@ Every boss has one opening. Only after the trick do the sealed crystals open.
 
 Whoever defeats this boss gets **Heart of the Pair**: you can jump once more in mid-air. In the game: *"you can now jump once more in mid-air"*.
 
+When you take its heart, the screen goes dark and a poem stands there for a moment:
+
+<blockquote class="q">Nothing in the world is single;<br>All things by a law divine<br>In one spirit meet and mingle.<br>Why not I with thine?<cite>Percy Bysshe Shelley, Love's Philosophy</cite></blockquote>
+
 ## Tips
 
 - Crystals on the body; heart open only after the trick.

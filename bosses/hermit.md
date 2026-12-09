@@ -62,6 +62,10 @@ Every boss has one opening. Only after the trick do the sealed crystals open.
 
 Whoever defeats this boss gets **Heart of the Hermit**, but it gives no power: *"nothing to wield: only what you remember"*.
 
+When you take its heart, the screen goes dark and a poem stands there for a moment:
+
+<blockquote class="q">I will arise and go now, and go to Innisfree,<br>And a small cabin build there, of clay and wattles made;<br>Nine bean-rows will I have there, a hive for the honey-bee,<br>And live alone in the bee-loud glade.<cite>W. B. Yeats, The Lake Isle of Innisfree</cite></blockquote>
+
 ## Tips
 
 - Crystals on the body; heart and back open only after the trick.

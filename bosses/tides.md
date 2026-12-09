@@ -58,6 +58,10 @@ Every boss has one opening. Only after the trick do the sealed crystals open.
 
 Whoever defeats this boss gets **Heart of the Tides**: hold jump as you fall and you drift down slowly.
 
+When you take its heart, the screen goes dark and a poem stands there for a moment:
+
+<blockquote class="q">When I had laid it on the floor<br>I went to blow the fire a-flame,<br>But something rustled on the floor,<br>And someone called me by my name:<br>It had become a glimmering girl<br>With apple blossom in her hair<br>Who called me by my name and ran<br>And faded through the brightening air.<cite>W. B. Yeats, The Song of Wandering Aengus</cite></blockquote>
+
 ## Tips
 
 - Crystals on the body; heart open only after the trick.

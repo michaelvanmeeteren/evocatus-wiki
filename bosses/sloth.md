@@ -62,6 +62,10 @@ Every boss has one opening. Only after the trick do the sealed crystals open.
 
 Whoever defeats this boss gets **Heart of Sloth**: stand still a while and a lost mark comes back.
 
+When you take its heart, the screen goes dark and a poem stands there for a moment:
+
+<blockquote class="q">Had we but world enough and time,<br>This coyness, lady, were no crime.<br><br>But at my back I always hear<br>Time's wingèd chariot hurrying near;<br>And yonder all before us lie<br>Deserts of vast eternity.<cite>Andrew Marvell, To His Coy Mistress</cite></blockquote>
+
 ## Tips
 
 - Crystals on the body; back and heart open only after the trick.

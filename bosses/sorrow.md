@@ -54,6 +54,10 @@ Every boss has one opening. Only after the trick do the sealed crystals open.
 
 Whoever defeats this boss gets **Heart of Sorrow**, but it gives no power: *"nothing to wield: only what you remember"*.
 
+When you take its heart, the screen goes dark and a poem stands there for a moment:
+
+<blockquote class="q">Break, break, break,<br>On thy cold gray stones, O Sea!<br>And I would that my tongue could utter<br>The thoughts that arise in me.<br><br>But O for the touch of a vanish'd hand,<br>And the sound of a voice that is still!<cite>Alfred Tennyson, Break, Break, Break</cite></blockquote>
+
 ## Tips
 
 - Crystals on the body; heart and back open only after the trick.

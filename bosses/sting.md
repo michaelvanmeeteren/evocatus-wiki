@@ -57,6 +57,10 @@ Every boss has one opening. Only after the trick do the sealed crystals open.
 
 Whoever defeats this boss gets **Heart of the Sting**: you can dash again sooner.
 
+When you take its heart, the screen goes dark and a poem stands there for a moment:
+
+<blockquote class="q">O death, where is thy sting?<br>O grave, where is thy victory?<br>The sting of death is sin.<cite>1 Corinthians 15, King James Version</cite></blockquote>
+
 ## Tips
 
 - Crystals on the body; heart and back open only after the trick.

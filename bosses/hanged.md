@@ -61,6 +61,10 @@ Every boss has one opening. Only after the trick do the sealed crystals open.
 
 Whoever defeats this boss gets **Heart of the Hanged Man**: while your line is fast in a crystal, dashes come back twice as fast. In the game: *"while your line holds fast to a crystal, your dashes come back twice as fast"*.
 
+When you take its heart, the screen goes dark and a poem stands there for a moment:
+
+<blockquote class="q">She only said, &quot;My life is dreary,<br>He cometh not,&quot; she said;<br>She said, &quot;I am aweary, aweary,<br>I would that I were dead!&quot;<cite>Alfred Tennyson, Mariana</cite></blockquote>
+
 ## Tips
 
 - Crystals on the body; heart and back open only after the trick.

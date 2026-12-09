@@ -61,6 +61,10 @@ Every boss has one opening. Only after the trick do the sealed crystals open.
 
 Whoever defeats this boss gets **Heart of Gluttony**: once in each fight, tearing out a crystal gives you back a mark.
 
+When you take its heart, the screen goes dark and a poem stands there for a moment:
+
+<blockquote class="q">Thus do I pine and surfeit day by day,<br>Or gluttoning on all, or all away.<cite>William Shakespeare, Sonnet 75</cite></blockquote>
+
 ## Tips
 
 - Crystals on the body; heart and arms and legs open only after the trick.

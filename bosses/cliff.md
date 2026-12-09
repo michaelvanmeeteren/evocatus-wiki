@@ -58,6 +58,10 @@ Every boss has one opening. Only after the trick do the sealed crystals open.
 
 Whoever defeats this boss gets **Heart of the Cliff**: jump again off any wall you touch in the air.
 
+When you take its heart, the screen goes dark and a poem stands there for a moment:
+
+<blockquote class="q">The high hills are a refuge for the wild goats;<br>and the rocks for the conies.<cite>Psalm 104, King James Version</cite></blockquote>
+
 ## Tips
 
 - Crystals on the body; heart and back open only after the trick.

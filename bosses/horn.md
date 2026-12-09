@@ -57,6 +57,10 @@ Every boss has one opening. Only after the trick do the sealed crystals open.
 
 Whoever defeats this boss gets **Heart of the Horn**: your dash carries you further.
 
+When you take its heart, the screen goes dark and a poem stands there for a moment:
+
+<blockquote class="q">And Abraham lifted up his eyes, and looked,<br>and behold behind him a ram<br>caught in a thicket by his horns.<cite>Genesis 22, King James Version</cite></blockquote>
+
 ## Tips
 
 - Crystals on the body; heart and back open only after the trick.

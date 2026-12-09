@@ -59,6 +59,10 @@ Every boss has one opening. Only after the trick do the sealed crystals open.
 
 Whoever defeats this boss gets **Heart of the Keeper**: you can bear one more blow.
 
+When you take its heart, the screen goes dark and a poem stands there for a moment:
+
+<blockquote class="q">Water, water, every where,<br>And all the boards did shrink;<br>Water, water, every where,<br>Nor any drop to drink.<cite>Samuel Taylor Coleridge, The Rime of the Ancient Mariner</cite></blockquote>
+
 ## Tips
 
 - Crystals on the body; heart and back open only after the trick.

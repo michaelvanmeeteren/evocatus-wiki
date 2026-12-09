@@ -58,6 +58,10 @@ Every boss has one opening. Only after the trick do the sealed crystals open.
 
 Whoever defeats this boss gets **Heart of the Warden**: your harpoon reaches farther.
 
+When you take its heart, the screen goes dark and a poem stands there for a moment:
+
+<blockquote class="q">I shot an arrow into the air,<br>It fell to earth, I knew not where;<br><br>Long, long afterward, in an oak<br>I found the arrow, still unbroke;<br>And the song, from beginning to end,<br>I found again in the heart of a friend.<cite>Henry Wadsworth Longfellow, The Arrow and the Song</cite></blockquote>
+
 ## Tips
 
 - Crystals on the body; back open only after the trick.

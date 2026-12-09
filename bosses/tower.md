@@ -62,6 +62,10 @@ Every boss has one opening. Only after the trick do the sealed crystals open.
 
 Whoever defeats this boss gets **Heart of the Tower**: a tricked boss stays open a third longer. In the game: *"a boss you have tricked stays open a third longer"*.
 
+When you take its heart, the screen goes dark and a poem stands there for a moment:
+
+<blockquote class="q">Turning and turning in the widening gyre<br>The falcon cannot hear the falconer;<br>Things fall apart; the centre cannot hold;<br>Mere anarchy is loosed upon the world.<cite>W. B. Yeats, The Second Coming</cite></blockquote>
+
 ## Tips
 
 - Crystals on the body; heart and back open only after the trick.

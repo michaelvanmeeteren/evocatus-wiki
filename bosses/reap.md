@@ -59,6 +59,10 @@ Every boss has one opening. Only after the trick do the sealed crystals open.
 
 Whoever defeats this boss gets **Heart of the Reaper**: a missed harpoon comes back to you far faster.
 
+When you take its heart, the screen goes dark and a poem stands there for a moment:
+
+<blockquote class="q">Behold her, single in the field,<br>Yon solitary Highland Lass!<br>Reaping and singing by herself;<br>Stop here, or gently pass!<br><br>The music in my heart I bore,<br>Long after it was heard no more.<cite>William Wordsworth, The Solitary Reaper</cite></blockquote>
+
 ## Tips
 
 - Crystals on the body; heart and back open only after the trick.

@@ -62,6 +62,10 @@ Every boss has one opening. Only after the trick do the sealed crystals open.
 
 Whoever defeats this boss gets **Heart of the Moon**: for a moment after every crystal you tear out, nothing can touch you. In the game: *"for a moment after you tear out a crystal, nothing can touch you"*.
 
+When you take its heart, the screen goes dark and a poem stands there for a moment:
+
+<blockquote class="q">Art thou pale for weariness<br>Of climbing heaven and gazing on the earth,<br>Wandering companionless<br>Among the stars that have a different birth,<br>And ever changing, like a joyless eye<br>That finds no object worth its constancy?<cite>Percy Bysshe Shelley, To the Moon</cite></blockquote>
+
 ## Tips
 
 - Crystals on the body; heart and back open only after the trick.
