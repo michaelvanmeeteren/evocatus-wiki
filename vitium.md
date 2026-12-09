@@ -20,7 +20,7 @@ title: "Chapter II – Vitium"
 
 # Chapter II – Vitium
 
-**Vitium** is the world of Contract II. The second contract: the seven sins, each in a hall of her own behind a gate on a small planet far from Aletheia. The sins go in order; once all seven have fallen, the eighth appears.
+**Vitium** is the world of Contract II. The second contract: the seven sins, each in a hall of her own behind a gate on a small planet far from Aletheia. The sins can be faced in any order; once all seven have fallen, the eighth appears.
 
 ## Map
 
@@ -67,7 +67,7 @@ After the Star Watcher, a **portal** stands at the foot of the stair in Aletheia
 
 ## Order
 
-The sins go in order. Only the hall of the next sin is open; the other gates are barred. When a sin falls, the bars of the next gate slide open and Halcy (RELAY) reads the next file ("VITIUM  n of seven"): something you blame yourself for.
+All seven gates stand open: face the sins in any order. As you walk up to a hall, Halcy (RELAY) reads its file, something you blame yourself for; each hall has its Roman numeral over the gate. When a sin falls her star goes out, and Halcy counts how many of the seven are down.
 
 ## The eighth – Tristitia
 

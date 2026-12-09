@@ -41,7 +41,7 @@ On falling:
 
 RELAY after the fall:
 
-<blockquote class="q">He is gone. You never needed what they had.<br>Two of seven.<cite>RELAY</cite></blockquote>
+<blockquote class="q">He is gone. You never needed what they had.<cite>RELAY</cite></blockquote>
 
 ## Attacks
 

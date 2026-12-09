@@ -41,7 +41,7 @@ On falling:
 
 RELAY after the fall:
 
-<blockquote class="q">Enough. It was always enough.<br>Five of seven.<cite>RELAY</cite></blockquote>
+<blockquote class="q">Enough. It was always enough.<cite>RELAY</cite></blockquote>
 
 ## Attacks
 

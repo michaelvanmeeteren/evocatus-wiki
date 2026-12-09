@@ -29,7 +29,7 @@ crumb: "vitium"
 
 As you arrive, RELAY reads out the file:
 
-<blockquote class="q">The last. You could never say you were wrong. Not even at the end.<br>Bring him down. All the way down.<cite>RELAY</cite></blockquote>
+<blockquote class="q">The seventh. You could never say you were wrong. Not even at the end.<br>Bring him down. All the way down.<cite>RELAY</cite></blockquote>
 
 Halfway through the fight:
 
@@ -41,7 +41,7 @@ On falling:
 
 RELAY after the fall:
 
-<blockquote class="q">You were wrong. It is all right to have been.<br>Seven of seven. That is all of them.<cite>RELAY</cite></blockquote>
+<blockquote class="q">You were wrong. It is all right to have been.<cite>RELAY</cite></blockquote>
 
 ## Attacks
 

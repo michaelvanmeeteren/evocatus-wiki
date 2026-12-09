@@ -41,7 +41,7 @@ On falling:
 
 RELAY after the fall:
 
-<blockquote class="q">He sleeps now. Do not let yourself.<br>Four of seven.<cite>RELAY</cite></blockquote>
+<blockquote class="q">He sleeps now. Do not let yourself.<cite>RELAY</cite></blockquote>
 
 ## Attacks
 

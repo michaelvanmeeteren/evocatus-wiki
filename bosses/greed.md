@@ -41,7 +41,7 @@ On falling:
 
 RELAY after the fall:
 
-<blockquote class="q">Let it go. There.<br>One of seven.<cite>RELAY</cite></blockquote>
+<blockquote class="q">Let it go. There.<cite>RELAY</cite></blockquote>
 
 ## Attacks
 

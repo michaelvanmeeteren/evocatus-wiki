@@ -41,7 +41,7 @@ On falling:
 
 RELAY after the fall:
 
-<blockquote class="q">The forge is going cold. So are you, finally.<br>Three of seven.<cite>RELAY</cite></blockquote>
+<blockquote class="q">The forge is going cold. So are you, finally.<cite>RELAY</cite></blockquote>
 
 ## Attacks
 

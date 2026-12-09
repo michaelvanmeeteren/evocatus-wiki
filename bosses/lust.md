@@ -41,7 +41,7 @@ On falling:
 
 RELAY after the fall:
 
-<blockquote class="q">Are you still you? Good.<br>Six of seven. One left.<cite>RELAY</cite></blockquote>
+<blockquote class="q">Are you still you? Good.<cite>RELAY</cite></blockquote>
 
 ## Attacks
 
