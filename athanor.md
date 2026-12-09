@@ -51,8 +51,12 @@ The map is drawn from above. Click a boss to go to its page.
 - **Its own colours.** Stone turns deep night-sea blue, lines foam white.
 - **The island.** One island to walk: hills and dunes with grass, sand down to the water, and a jagged mountain in the middle with a ridge running north. Step into the sea and you are back where you last rested.
 - **The harbour.** You come down on the beach in the south, by a portal home in the shape of Aletheia's gate (twelve stars along its lintel), among fishermen's cottages, a boat drawn up on the sand and nets hung to dry. Low stones carved with a kingfisher mark the ways to the four floors.
+- **The village.** More cottages climb the slope behind the harbour, with dry-stone walls round their plots and a chapel with a bell on the hill. A jetty on posts runs out from the sand, two boats moored at it.
+- **The coast.** The cliffs are laid in beds. Along the shore lie rock pools, driftwood and weed thrown up on the tideline, and the surf comes in and breaks.
 - **Places.** A lighthouse on the headland in the north; a wreck heeled over on the rocks in the east; in the west, the cave of sleep in a bluff over the shore, with poppies at its mouth.
 - **The floors.** Four square floors laid level into the island, numbered I to IV in the sand, each a day of how it ended: a beach with four mooring posts, a ship's deck, a floor of poppies with a couch by a river, and a shore with three rocks. There is no rail round them: walk onto a floor and the fight begins, and the sea stands up round it in a wall, its crest curling in over you. It lets itself down again once the fight is over.
+- **The distance.** Far out on the sea stand islands and cliffs, one with a ruined tower; gulls wheel over the coast and sails pass slowly.
+- **Weather.** Sea mist, rain showers and storms out over the water. Far off, a drowned sailor walks on the sea with his oar.
 - **Her father's isle.** To the south, a round rock with the four winds cut into its rim and standing stones round it, hidden inside a whirlwind of sea: water spiralling up round it in a great funnel, always turning.
 - **The distance.** Sea stacks standing in the swell, and a low moon with its path on the water.
 

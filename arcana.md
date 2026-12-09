@@ -58,7 +58,11 @@ The map is drawn from above. Click a boss to go to its page.
 - **The table.** A round table with a star in its top, set into the land. You come down here, and a portal by it takes you away again.
 - **Ways of cards.** Fans of small cards lie along level ways from the table to the foot of each great card.
 - **The cards.** Each great card lies set into the land like a stone floor. It has a border, a numeral, a name and a frame of light with one opening on the south side. Walk onto the card and the light closes: the fight begins.
-- **The distance.** Far off, tilted cards (sun, moon, star, pierced heart) float among the stars.
+- **Temple ruins.** Along the ways stand pairs of columns, robed statues with a ring over their heads, altars with three candles, and stairs that climb to nothing.
+- **The four suits.** A cup, a sword, a wand and a coin, each as big as a house, lie thrown down and half sunk in the land.
+- **Hanging rocks.** Rocks point-down hang in the dark round the rim, some still carrying a column or a card.
+- **The distance.** Far off, tilted cards (sun, moon, star, pierced heart) float among the stars, with other islands like this one, ruins on their tops, and great cards adrift.
+- **Weather.** Star-dust drifts up from the ground, small cards fall turning over, and stars fall across the dark. Far off, a fool with his bundle and his dog walks out toward the brink.
 
 After each card, Halcy (RELAY) speaks of that day, one of the days everything turned, and says how many of the seven are turned.
 

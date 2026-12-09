@@ -82,6 +82,7 @@ The map is drawn from above. Click a boss to go to its page.
 - **Landmarks.** A fallen colossus lying in the grass, a tall spire with hook rings up its side, and old ruins scattered between the arenas.
 - **The twelve arenas.** Each is a place of its own: the plaza, a second arena for the twins, the cistern, an archery range, a fighting pit, the sun court with its broken throne, a siege yard, the tide flats, the dead field, the hall of the balance, a gorge and a drowned temple. Step onto its floor and the boss wakes.
 - **Waystones.** Checkpoints across the land. A sleeping waystone rises with its sign when you find it; after a death you start at the last one you touched.
+- **Weather.** Mist banks drift over the plains, ash falls now and then, and a storm walks the horizon. Far off, hooded shades walk slowly across the land and are gone before you reach them.
 - **Puzzles and secrets.** Ten puzzles (constellations, light and shadow, crates and the drawbridge) and 28 small secrets lie on the land: see [Puzzles]({{ '/puzzles.html' | relative_url }}).
 
 ## Order

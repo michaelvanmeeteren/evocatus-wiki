@@ -63,6 +63,10 @@ After the Star Watcher, a **portal** stands at the foot of the stair in Aletheia
 - **The sky.** A black sun with a corona (an eclipse), Aletheia as a globe in the sky, and seven stars: one per sin. A defeated sin puts out her star.
 - **A real planet.** The plain is round and curves away at the edge; you cannot go further than about 340 m from the middle.
 - **Mountains.** A ring of jagged peaks stands round the rim of the plain, low behind the halls and highest in the south. Flat-topped mesas stand out on the open plain south of where you come down.
+- **Strata.** The mountains and mesas are laid down in beds, their edges scored round the slopes, with boulders fallen at their feet.
+- **The ruined town.** Between the roads lie the remains of a Roman town: house footings with mosaic floors, colonnades with their beams, temples on podiums, lone arches and stairs to nowhere. A broken aqueduct strides across the south of the plain. Dead scrub and rubble lie everywhere.
+- **The distance.** Past the curve of the small world rise the towers, columns, arches and a fallen dome of a city long gone.
+- **Weather.** Ash falls under the eclipse, heat haze lies low on the plain, and dry lightning cracks on the horizon. Far off, penitents walk bent double under the stones they carry.
 - **Roads.** From the landing platform, roads with dotted edges run to seven gates, each with a Roman numeral on its lintel. Behind each gate lies the hall of a sin.
 
 ## Order
