@@ -97,6 +97,14 @@ You start in the plaza with the first boss. The gates of the six late ones are s
 
 After the Star Watcher a portal to Vitium stands at the foot of the stair. Later more portals rise on Aletheia, each in the shape of where it goes: a great tarot card stood on end for the Arcana, and a wave with a kingfisher over it for the Halcyon Sea. Every other world has a portal home in the shape of Aletheia's gate, so you can always come back here and pick another way.
 
+## Fighting: the lamp and the line
+
+The bosses are made of ink, and light is what hurts them. Hold the **right mouse button** to raise the lamp in your left hand: its beam falls where you look. Keep it on an open crystal and the crystal bleaches away, a piece at a time, until it breaks. The nearer you stand, the narrower and fiercer the beam, and the faster it burns.
+
+The lamp has oil for about three and a half seconds of light. It comes back when you let the lamp rest; run it dry and it gutters out until it has gathered a little. A crystal you stop burning slowly heals.
+
+The **harpoon** (left mouse, and again to let go) no longer tears crystals out of a boss. Dash toward a hooked crystal and the line pulls you in; dash away and you tug the boss off balance. While it reels, the lamp burns it more than twice as fast. A tug is also what springs the tricks that need a hook.
+
 ## Views
 
 <div class="gallery">
