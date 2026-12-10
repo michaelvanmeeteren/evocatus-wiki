@@ -22,6 +22,14 @@ Every boss has a page of its own with portrait, story, attacks, trick and power:
 
 This wiki is updated whenever something in the game changes.
 
+## Sound
+
+Every sound in Halcyon is made from maths while you play; there are no sound files. A low drone runs under everything and grows into the music: each world plays in its own mode on D (Aletheia dorian, Vitium phrygian, the Arcana harmonic minor), and every boss has a phrase of its own.
+
+- **Halcy's theme.** A short phrase that comes back: on the title screen, softly when her voice rings in, after a won fight, and in full at the end.
+- **The air of each world.** Aletheia: wind over stone and far birds. Vitium: a deep hum that breathes, and a door somewhere in the halls. The Arcana: a clock ticking in the dark and a far choir. The Halcyon Sea: surf, gulls and a rope creaking at its post.
+- **The title screen.** The sea rolls, a buoy bell sounds each time the lighthouse turns its light on you, a falling star shimmers, and now and then a kingfisher calls.
+
 ## Controls and basics
 
 | Action | Key | What it does |
