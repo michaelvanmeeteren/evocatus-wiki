@@ -29,11 +29,11 @@ Every boss you defeat leaves its heart behind. Take it and you gain a power that
 
 | Heart | What it does | From |
 | --- | --- | --- |
-| **Heart of Avarice** | Every crystal you tear out gives you a dash back. | [Crassus]({{ '/bosses/greed.html' | relative_url }}) |
+| **Heart of Avarice** | Every crystal you break gives you a dash back. | [Crassus]({{ '/bosses/greed.html' | relative_url }}) |
 | **Heart of Envy** | For a moment after every dash, nothing can touch you. | [Tertius]({{ '/bosses/envy.html' | relative_url }}) |
 | **Heart of Wrath** | With one mark left, your dashes come back three times as fast. | [Furius]({{ '/bosses/wrath.html' | relative_url }}) |
 | **Heart of Sloth** | Stand still a while and a lost mark comes back. | [Lentulus]({{ '/bosses/sloth.html' | relative_url }}) |
-| **Heart of Gluttony** | Once in each fight, tearing out a crystal gives you back a mark. | [Apicius]({{ '/bosses/gluttony.html' | relative_url }}) |
+| **Heart of Gluttony** | Once in each fight, breaking a crystal gives you back a mark. | [Apicius]({{ '/bosses/gluttony.html' | relative_url }}) |
 | **Heart of Lust** | The harpoon's line draws you in far faster. | [Lucilla]({{ '/bosses/lust.html' | relative_url }}) |
 | **Heart of Pride** | Nothing to wield: only what you remember. | [Tarquin]({{ '/bosses/pride.html' | relative_url }}) |
 | **Heart of Sorrow** | Nothing to wield: only what you remember. | [Tristitia]({{ '/bosses/sorrow.html' | relative_url }}) |
@@ -46,7 +46,7 @@ Every boss you defeat leaves its heart behind. Take it and you gain a power that
 | **Heart of the Hanged Man** | While your line is fast in a crystal, dashes come back twice as fast. | [Fedele]({{ '/bosses/hanged.html' | relative_url }}) |
 | **Heart of Fortune** | Nothing to wield: only what you remember. | [Fortunato]({{ '/bosses/wheel.html' | relative_url }}) |
 | **Heart of Death** | After a blow you are untouchable a little longer. | [Lazzaro]({{ '/bosses/death.html' | relative_url }}) |
-| **Heart of the Moon** | For a moment after every crystal you tear out, nothing can touch you. | [Lunetta]({{ '/bosses/moon.html' | relative_url }}) |
+| **Heart of the Moon** | For a moment after every crystal you break, nothing can touch you. | [Lunetta]({{ '/bosses/moon.html' | relative_url }}) |
 | **Heart of the Hermit** | Nothing to wield: only what you remember. | [Anselmo]({{ '/bosses/hermit.html' | relative_url }}) |
 | **Heart of the World** | Every time you trick a boss, a lost mark comes back. | [Allegra]({{ '/bosses/world.html' | relative_url }}) |
 

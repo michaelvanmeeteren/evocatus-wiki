@@ -52,7 +52,7 @@ Outside the arena a shade waits and speaks of this boss:
 
 Every boss has one opening. Only after the trick do the sealed crystals open.
 
-<div class="trick">When he leaps back he hangs in the air for a moment. Hook him there and tear (dash away): he comes down hard on his face and lies there a moment, quiver and back open.</div>
+<div class="trick">When he leaps back he hangs in the air for a moment. Hook him there and tug (dash away): he comes down hard on his face and lies there a moment, quiver and back open.</div>
 
 ## Power
 
@@ -68,7 +68,7 @@ When you take its heart, the screen goes dark and a poem stands there for a mome
 - The harpoon only hits crystals; it glances off stone. Tear (dash away) to rip crystals loose.
 - Fall three times to this boss and a shade waits with a hint:
 
-<blockquote class="q">When he leaps back, he hangs in the air, helpless.<br>Hook him there, and tear him down.<cite>a shade</cite></blockquote>
+<blockquote class="q">When he leaps back, he hangs in the air, helpless.<br>Hook him there, and pull him down.<cite>a shade</cite></blockquote>
 
 
 ## Gallery

@@ -48,7 +48,7 @@ On falling:
 
 Every boss has one opening. Only after the trick do the sealed crystals open.
 
-<div class="trick">She cannot bear to be seen weeping. Hook her veil while she kneels and weeps, and tear: it comes away, she stands bared and stricken, and her heart breaks out of her back. Tearing while she walks does nothing.</div>
+<div class="trick">She cannot bear to be seen weeping. Hook her veil while she kneels and weeps, and tug: it comes away, she stands bared and stricken, and her heart breaks out of her back. Tearing while she walks does nothing.</div>
 
 ## Power
 

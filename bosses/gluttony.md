@@ -13,7 +13,7 @@ crumb: "vitium"
 <tr><th>World</th><td><a href="{{ '/vitium.html' | relative_url }}">Vitium</a></td></tr>
 <tr><th>Role</th><td>Sin V (Gluttony)</td></tr>
 <tr><th>Place</th><td>The Empty Table</td></tr>
-<tr><th>Power</th><td><b>Heart of Gluttony</b><br>Once in each fight, tearing out a crystal gives you back a mark.</td></tr>
+<tr><th>Power</th><td><b>Heart of Gluttony</b><br>Once in each fight, breaking a crystal gives you back a mark.</td></tr>
 <tr><th>Weak spots</th><td>Crystals on the body; heart and arms and legs open only after the trick</td></tr>
 <tr><th>Contract</th><td>Contract II, boss 5 of 8</td></tr>
 </table>
@@ -59,7 +59,7 @@ Every boss has one opening. Only after the trick do the sealed crystals open.
 
 ## Power
 
-Whoever defeats this boss gets **Heart of Gluttony**: once in each fight, tearing out a crystal gives you back a mark.
+Whoever defeats this boss gets **Heart of Gluttony**: once in each fight, breaking a crystal gives you back a mark. In the game: *"once in each fight, tearing out a crystal gives you back a mark"*.
 
 When you take its heart, the screen goes dark and a poem stands there for a moment:
 

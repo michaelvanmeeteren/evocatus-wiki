@@ -48,7 +48,7 @@ On falling:
 
 Every boss has one opening. Only after the trick do the sealed crystals open.
 
-<div class="trick">While the bag's neck is loose, hook the bag and tear: it splits, every wind gets out at once, and they throw him down on his own rock, open. (Nothing you carry keeps his winds off you.)</div>
+<div class="trick">While the bag's neck is loose, hook the bag and tug: it splits, every wind gets out at once, and they throw him down on his own rock, open. (Nothing you carry keeps his winds off you.)</div>
 
 ## Power
 
@@ -64,7 +64,7 @@ When you take its heart, the screen goes dark and a poem stands there for a mome
 - The harpoon only hits crystals; it glances off stone. Tear (dash away) to rip crystals loose.
 - Fall three times to this boss and a shade waits with a hint:
 
-<blockquote class="q">While the bag's neck is loose, the bag is his weakness.<br>Hook the bag when he lets a wind out, and tear.<cite>a shade</cite></blockquote>
+<blockquote class="q">While the bag's neck is loose, the bag is his weakness.<br>Hook the bag when he lets a wind out, and pull.<cite>a shade</cite></blockquote>
 
 
 ## Gallery

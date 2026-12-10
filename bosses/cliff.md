@@ -52,7 +52,7 @@ Outside the arena a shade waits and speaks of this boss:
 
 Every boss has one opening. Only after the trick do the sealed crystals open.
 
-<div class="trick">When he lands on a shelf, he totters. Hook him at once and tear before he finds his feet: he goes over the edge and lands on his back at the foot of the wall.</div>
+<div class="trick">When he lands on a shelf, he totters. Hook him at once and tug before he finds his feet: he goes over the edge and lands on his back at the foot of the wall.</div>
 
 ## Power
 

@@ -13,7 +13,7 @@ crumb: "vitium"
 <tr><th>World</th><td><a href="{{ '/vitium.html' | relative_url }}">Vitium</a></td></tr>
 <tr><th>Role</th><td>Sin I (Avarice)</td></tr>
 <tr><th>Place</th><td>The Counting House</td></tr>
-<tr><th>Power</th><td><b>Heart of Avarice</b><br>Every crystal you tear out gives you a dash back.</td></tr>
+<tr><th>Power</th><td><b>Heart of Avarice</b><br>Every crystal you break gives you a dash back.</td></tr>
 <tr><th>Weak spots</th><td>Crystals on the body; arms and legs and heart open only after the trick</td></tr>
 <tr><th>Contract</th><td>Contract II, boss 1 of 8</td></tr>
 </table>
@@ -59,7 +59,7 @@ Every boss has one opening. Only after the trick do the sealed crystals open.
 
 ## Power
 
-Whoever defeats this boss gets **Heart of Avarice**: every crystal you tear out gives you a dash back.
+Whoever defeats this boss gets **Heart of Avarice**: every crystal you break gives you a dash back. In the game: *"every crystal you tear out gives you a dash back"*.
 
 When you take its heart, the screen goes dark and a poem stands there for a moment:
 

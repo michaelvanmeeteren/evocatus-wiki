@@ -53,7 +53,7 @@ Outside the arena a shade waits and speaks of this boss:
 
 Every boss has one opening. Only after the trick do the sealed crystals open.
 
-<div class="trick">Her scythe leaves her hand and comes back. Hook it in the air and tear: it spins away behind her, and she turns her back on you to fetch it.</div>
+<div class="trick">Her scythe leaves her hand and comes back. Hook it in the air and tug: it spins away behind her, and she turns her back on you to fetch it.</div>
 
 ## Power
 
@@ -69,7 +69,7 @@ When you take its heart, the screen goes dark and a poem stands there for a mome
 - The harpoon only hits crystals; it glances off stone. Tear (dash away) to rip crystals loose.
 - Fall three times to this boss and a shade waits with a hint:
 
-<blockquote class="q">Her blade leaves her hand, and comes back to it.<br>Hook it in the air and tear it away.<cite>a shade</cite></blockquote>
+<blockquote class="q">Her blade leaves her hand, and comes back to it.<br>Hook it in the air and pull it away.<cite>a shade</cite></blockquote>
 
 
 ## Gallery
