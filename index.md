@@ -1,17 +1,19 @@
 ---
 layout: default
-title: "Evocatus Wiki"
+title: "Halcyon Wiki"
 ---
 
-# Evocatus Wiki
+# Halcyon Wiki
 
-## What is Evocatus
+## What is Halcyon
 
-Evocatus is a 1-bit first-person soulslike: two shades of grey, white lines, and only the weak spots of enemies in a bismuth rainbow. You are an **Evocatus**, a mercenary of "the company", with a whaling-harpoon launcher that only hits crystals.
+Halcyon is a 1-bit first-person soulslike: two shades of grey, white lines, and only the weak spots of enemies in a bismuth rainbow. You are **Kyan**, called back to the days you had with **Halcy**, the voice in your ear. Every boss is one of those days, grown hard in stone. You carry a line that bites only crystal, and a lamp that burns it out.
 
-The game is split into chapters (contracts):
+The name comes from the myth of Alcyone and Ceyx: the halcyon days, when the winds are held and the sea goes still.
 
-- **[Chapter I – Aletheia](aletheia.html).** Open country with a city, an aqueduct and ruins. Twelve bosses, each a former Evocatus with a sign of the zodiac, then the Star Watcher in the sky.
+The game is split into chapters:
+
+- **[Chapter I – Aletheia](aletheia.html).** Open country with a city, an aqueduct and ruins. Twelve bosses, each a day you shared under a sign of the zodiac, then the Star Watcher in the sky.
 - **[Chapter II – Vitium](vitium.html).** A small planet under an eclipse: seven sins, each in a hall of her own, and then the eighth.
 - **[Chapter III – The Arcana](arcana.html).** A stone table in the void ringed by giant tarot cards: six card bosses and a final boss, The World.
 - **[Chapter IV – The Halcyon Sea](athanor.html).** Their own myth, the sea where it ended: an island with four floors (ship, storm, dream, tide) and her father's isle, where Aeolus keeps the winds.

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{ page.title }} · Evocatus Wiki</title>
+<title>{{ page.title }} · Halcyon Wiki</title>
 <style>
   :root { --bg: #474747; --panel: #3a3a3a; --ink: #e8e8e8; --dim: #b4b4b4; --line: #8a8a8a; }
   * { box-sizing: border-box; }
@@ -91,7 +91,7 @@
 <body>
 <div class="wrap">
   <nav>
-    <a class="brand" href="{{ '/' | relative_url }}">Evocatus</a>
+    <a class="brand" href="{{ '/' | relative_url }}">Halcyon</a>
     <form action="{{ '/search.html' | relative_url }}"><input name="q" type="search" placeholder="Search…" aria-label="Search"></form>
     {% assign pages_nav = "index.html|Home,aletheia.html|Chapter I – Aletheia,vitium.html|Chapter II – Vitium,arcana.html|Chapter III – The Arcana,athanor.html|Chapter IV – The Halcyon Sea,bosses.html|All bosses,powers.html|All powers,puzzles.html|Puzzles,search.html|Search" | split: "," %}
     {% for item in pages_nav %}{% assign p = item | split: "|" %}
