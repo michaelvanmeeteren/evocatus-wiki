@@ -87,7 +87,7 @@ The map is drawn from above. Click a boss to go to its page.
 
 ## Order
 
-You start in the plaza with the first boss. The gates of the six late ones are shut and hung with chains until the puzzle beside them is solved. Press Tab to see the signs of the living bosses in the sky above their arenas.
+A new game starts east of the city, at the head of a long street that runs west to the waystation. On the way stand a stone post with a crystal eye, to try the line on, and a boulder grown with crystal, to try the lamp on. Her voice explains each one as you reach it, and then leaves you to walk. The first boss waits on the bluff past the waystation. The gates of the six late ones are shut and hung with chains until the puzzle beside them is solved. Press Tab to see the signs of the living bosses in the sky above their arenas.
 
 ## The Star Watcher
 
