@@ -15,13 +15,13 @@ crumb: "arcana"
 <tr><th>Place</th><td>Card XIII of the Arcana</td></tr>
 <tr><th>Power</th><td><b>Heart of Death</b><br>After a blow you are untouchable a little longer.</td></tr>
 <tr><th>Weak spots</th><td>Crystals on the body; heart and back open only after the trick</td></tr>
-<tr><th>Contract</th><td>Contract III, boss 4 of 7</td></tr>
+<tr><th>Contract</th><td>Chapter III, boss 4 of 7</td></tr>
 </table>
 </aside>
 
 # Lazzaro
 
-**Lazzaro** (Card XIII – Death) is a boss in [Chapter III – The Arcana]({{ '/arcana.html' | relative_url }}). On the card he rides a pale horse; the horse is long gone, and so is he: what is left is his cloak, hood up, hanging over the floor with nothing in it but two points of light, and bone hands round the haft of a scythe. He was once the company's last resort, sent when a contract had to be ended and nobody else would end it. Nobody has ever seen him move.
+**Lazzaro** (Card XIII – Death) is a boss in [Chapter III – The Arcana]({{ '/arcana.html' | relative_url }}). On the card he rides a pale horse; the horse is long gone, and so is he: what is left is his cloak, hood up, hanging over the floor with nothing in it but two points of light, and bone hands round the haft of a scythe. He is the day you know, the one you never once looked at. Nobody has ever seen him move.
 
 <blockquote class="q">...<cite>on waking</cite></blockquote>
 

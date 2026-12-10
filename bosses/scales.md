@@ -15,7 +15,7 @@ crumb: "aletheia"
 <tr><th>Place</th><td>The hall of the balance</td></tr>
 <tr><th>Power</th><td><b>Heart of the Balance</b><br>A lost mark comes back after a minute unharmed.</td></tr>
 <tr><th>Weak spots</th><td>Crystals on the body; heart and back open only after the trick</td></tr>
-<tr><th>Contract</th><td>Contract I, boss 10 of 13</td></tr>
+<tr><th>Contract</th><td>Chapter I, boss 10 of 13</td></tr>
 </table>
 </aside>
 
@@ -23,17 +23,17 @@ crumb: "aletheia"
 
 **Aristides** (Libra (the Scales)) is a boss in [Chapter I – Aletheia]({{ '/aletheia.html' | relative_url }}). Upright and square, a stone yoke across his shoulders like the beam of a balance, and in each hand a chain with a great weight. The Scales are cut into his breastplate; the weights are weak spots too. Two great pans of a balance are set in the floor of his hall.
 
-<blockquote class="q">Step up. Everyone is weighed. You will be too.<cite>on waking</cite></blockquote>
+<blockquote class="q">Say it. Put your hand on mine and say it.<cite>on waking</cite></blockquote>
 
 ## Story
 
 Halfway through the fight:
 
-<blockquote class="q">Heavier than you look. All those hearts you carry.<cite>Aristides</cite></blockquote>
+<blockquote class="q">Did you mean it? Weigh it. Did you?<cite>Aristides</cite></blockquote>
 
 On falling:
 
-<blockquote class="q">...even. Even, at last. Thank you.<cite>Aristides</cite></blockquote>
+<blockquote class="q">...even. You meant it. You did.<cite>Aristides</cite></blockquote>
 
 Outside the arena a shade waits and speaks of this boss:
 

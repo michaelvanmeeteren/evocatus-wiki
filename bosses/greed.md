@@ -15,13 +15,13 @@ crumb: "vitium"
 <tr><th>Place</th><td>The Counting House</td></tr>
 <tr><th>Power</th><td><b>Heart of Avarice</b><br>Every crystal you break gives you a dash back.</td></tr>
 <tr><th>Weak spots</th><td>Crystals on the body; arms and legs and heart open only after the trick</td></tr>
-<tr><th>Contract</th><td>Contract II, boss 1 of 8</td></tr>
+<tr><th>Contract</th><td>Chapter II, boss 1 of 8</td></tr>
 </table>
 </aside>
 
 # Crassus
 
-**Crassus** (Sin I (Avarice)) is a boss in [Chapter II – Vitium]({{ '/vitium.html' | relative_url }}). An Evocatus who was paid by the head, kept the heads, and then kept everything. All that is left of him is the hand that took it: a great right hand of stone, palm down, walking on its fingertips like a spider with the wrist held high. Rings on every finger, gold bands and a ring of coins round the wrist, and crystal breaking out of the stump.
+**Crassus** (Sin I (Avarice)) is a boss in [Chapter II – Vitium]({{ '/vitium.html' | relative_url }}). What you held on to, when you should have let go. All that is left of him is the hand that took it: a great right hand of stone, palm down, walking on its fingertips like a spider with the wrist held high. Rings on every finger, gold bands and a ring of coins round the wrist, and crystal breaking out of the stump.
 
 <blockquote class="q">Shut the door behind you. Everything in here is counted.<cite>on waking</cite></blockquote>
 

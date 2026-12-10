@@ -13,27 +13,27 @@ crumb: "aletheia"
 <tr><th>World</th><td><a href="{{ '/aletheia.html' | relative_url }}">Aletheia</a></td></tr>
 <tr><th>Role</th><td>Final boss of Chapter I</td></tr>
 <tr><th>Place</th><td>Among the stars, above the clouds</td></tr>
-<tr><th>Power</th><td><b>The Last Reading</b><br>The last reading: the sky over Aletheia is empty. His fall ends Contract I.</td></tr>
+<tr><th>Power</th><td><b>The Last Reading</b><br>The last reading: the sky over Aletheia is empty. His fall ends Aletheia.</td></tr>
 <tr><th>Weak spots</th><td>Crystals on the body; heart and back open only after the trick</td></tr>
-<tr><th>Contract</th><td>Contract I, boss 13 of 13</td></tr>
+<tr><th>Contract</th><td>Chapter I, boss 13 of 13</td></tr>
 </table>
 </aside>
 
 # Hipparchos
 
-**Hipparchos** (Final boss of Chapter I) is a boss in [Chapter I – Aletheia]({{ '/aletheia.html' | relative_url }}). The one who drew the twelve signs in the sky over Aletheia and gave each Evocatus their sign. A tall mantle with nobody in it: its hood crowned with crystal stars and two stars for eyes in the dark of it, its sleeves empty, and inside it, where it falls open, the night sky with the chart of the twelve signs. A staff floats in the right sleeve with a star at its tip: his stylus.
+**Hipparchos** (Final boss of Chapter I) is a boss in [Chapter I – Aletheia]({{ '/aletheia.html' | relative_url }}). The night she named the stars for you, and gave each of your days its sign. A tall mantle with nobody in it: its hood crowned with crystal stars and two stars for eyes in the dark of it, its sleeves empty, and inside it, where it falls open, the night sky with the chart of the twelve signs. A staff floats in the right sleeve with a star at its tip: his stylus.
 
-<blockquote class="q">Twelve signs. I drew every one of them. And here you are, the thirteenth.<cite>on waking</cite></blockquote>
+<blockquote class="q">That one is yours. And that one. I named them all for you.<cite>on waking</cite></blockquote>
 
 ## Story
 
 Halfway through the fight:
 
-<blockquote class="q">Hold still. I am not finished drawing you.<cite>Hipparchos</cite></blockquote>
+<blockquote class="q">Look up. You are not looking.<cite>Hipparchos</cite></blockquote>
 
 On falling:
 
-<blockquote class="q">...the sky is empty. I never once saw it empty.<cite>Hipparchos</cite></blockquote>
+<blockquote class="q">...the sky is empty. You remember them now. You do not need them.<cite>Hipparchos</cite></blockquote>
 
 ## Attacks
 
@@ -53,7 +53,7 @@ Every boss has one opening. Only after the trick do the sealed crystals open.
 
 ## Power
 
-Whoever defeats this boss gets **The Last Reading**: the last reading: the sky over Aletheia is empty. His fall ends Contract I. In the game: *"the sky over Aletheia is empty"*.
+Whoever defeats this boss gets **The Last Reading**: the last reading: the sky over Aletheia is empty. His fall ends Aletheia. In the game: *"the sky over Aletheia is empty"*.
 
 When you take its heart, the screen goes dark and a poem stands there for a moment:
 

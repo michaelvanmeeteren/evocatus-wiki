@@ -7,7 +7,7 @@ title: "Chapter II – Vitium"
 <div class="ibtitle">Vitium</div>
 <img src="{{ '/img/world/2_high.png' | relative_url }}" alt="Vitium">
 <table>
-<tr><th>Chapter</th><td>Contract II</td></tr>
+<tr><th>Chapter</th><td>Chapter II</td></tr>
 <tr><th>Kind</th><td>A small round planet under an eclipse</td></tr>
 <tr><th>Colours</th><td>Red-brown stone, golden lines</td></tr>
 <tr><th>Bosses</th><td>8</td></tr>
@@ -20,7 +20,7 @@ title: "Chapter II – Vitium"
 
 # Chapter II – Vitium
 
-**Vitium** is the world of Contract II. The second contract: the seven sins, each in a hall of her own behind a gate on a small planet far from Aletheia. The sins can be faced in any order; once all seven have fallen, the eighth appears.
+**Vitium** is the world of Chapter II. What you blame yourself for: the seven sins, each in a hall of her own behind a gate on a small planet far from Aletheia. The sins can be faced in any order; once all seven have fallen, the eighth appears.
 
 ## Map
 

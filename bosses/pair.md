@@ -15,7 +15,7 @@ crumb: "aletheia"
 <tr><th>Place</th><td>The second arena</td></tr>
 <tr><th>Power</th><td><b>Heart of the Pair</b><br>You can jump once more in mid-air.</td></tr>
 <tr><th>Weak spots</th><td>Crystals on the body; heart open only after the trick</td></tr>
-<tr><th>Contract</th><td>Contract I, boss 2 of 13</td></tr>
+<tr><th>Contract</th><td>Chapter I, boss 2 of 13</td></tr>
 </table>
 </aside>
 
@@ -23,17 +23,17 @@ crumb: "aletheia"
 
 **Ione & Eudora** (Gemini (the Twins)) is a boss in [Chapter I – Aletheia]({{ '/aletheia.html' | relative_url }}). Two great wolves of stone, lean and long-legged, hackles of crystal down their backs. Between their collars runs a chain of light, a leash neither will slip. Each bears half of the constellation: her stick figure on her flank, her bright star (Castor or Pollux) on her brow.
 
-<blockquote class="q">Sister, stay close. Like the old days.<cite>on waking</cite></blockquote>
+<blockquote class="q">Sister, stay close. He has come to take you.<cite>on waking</cite></blockquote>
 
 ## Story
 
 Halfway through the fight:
 
-<blockquote class="q">Not her. You do not touch her.<cite>Ione & Eudora</cite></blockquote>
+<blockquote class="q">Not her. You do not take her from me.<cite>Ione & Eudora</cite></blockquote>
 
 On falling:
 
-<blockquote class="q">...hold on to me. Hold on.<cite>Ione & Eudora</cite></blockquote>
+<blockquote class="q">...go with him, then. Hold on to him.<cite>Ione & Eudora</cite></blockquote>
 
 Outside the arena a shade waits and speaks of this boss:
 

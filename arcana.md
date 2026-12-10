@@ -7,12 +7,12 @@ title: "Chapter III – The Arcana"
 <div class="ibtitle">The Arcana</div>
 <img src="{{ '/img/world/3_high.png' | relative_url }}" alt="The Arcana">
 <table>
-<tr><th>Chapter</th><td>Contract III</td></tr>
+<tr><th>Chapter</th><td>Chapter III</td></tr>
 <tr><th>Kind</th><td>A stone table in the void, ringed by giant tarot cards</td></tr>
 <tr><th>Colours</th><td>Night-blue stone, parchment-white lines</td></tr>
 <tr><th>Bosses</th><td>7</td></tr>
 <tr><th>Final boss</th><td><a href="{{ '/bosses/world.html' | relative_url }}">Allegra</a></td></tr>
-<tr><th>Getting there</th><td>By the portal on Aletheia (a great card stood on end), or from Vitium, once Contract II is done.</td></tr>
+<tr><th>Getting there</th><td>By the portal on Aletheia (a great card stood on end), or from Vitium, once Vitium is done.</td></tr>
 <tr><th>Previous</th><td><a href="{{ '/vitium.html' | relative_url }}">Vitium</a></td></tr>
 <tr><th>Next</th><td><a href="{{ '/athanor.html' | relative_url }}">The Halcyon Sea</a></td></tr>
 </table>
@@ -20,7 +20,7 @@ title: "Chapter III – The Arcana"
 
 # Chapter III – The Arcana
 
-**The Arcana** is the world of Contract III. The third contract takes place on the Arcana: a table of stone floating in the void, with giant tarot cards around it. Every card is an arena; on every card waits the figure painted on it.
+**The Arcana** is the world of Chapter III. The days everything turned, laid out on the Arcana: a table of stone floating in the void, with giant tarot cards around it. Every card is an arena; on every card waits the figure painted on it.
 
 ## Map
 

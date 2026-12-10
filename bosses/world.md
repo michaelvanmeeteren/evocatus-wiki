@@ -15,13 +15,13 @@ crumb: "arcana"
 <tr><th>Place</th><td>Card XXI, behind the Wheel's card</td></tr>
 <tr><th>Power</th><td><b>Heart of the World</b><br>Every time you trick a boss, a lost mark comes back.</td></tr>
 <tr><th>Weak spots</th><td>Crystals on the body; heart, back and arms and legs open only after the trick</td></tr>
-<tr><th>Contract</th><td>Contract III, boss 7 of 7</td></tr>
+<tr><th>Contract</th><td>Chapter III, boss 7 of 7</td></tr>
 </table>
 </aside>
 
 # Allegra
 
-**Allegra** (Card XXI – The World, final boss of Chapter III) is a boss in [Chapter III – The Arcana]({{ '/arcana.html' | relative_url }}). The very first Evocatus. She finished every contract she was given; when there was nothing left to do, she dealt out the Arcana, laid the others on the cards and kept the last card for herself. Now she dances, a wand in each hand, inside a wreath of laurel that turns round her and never stops. In the corners of her card stand the four creatures of the fixed signs: bull, lion, eagle and man. The same four you met first in Aletheia.
+**Allegra** (Card XXI – The World, final boss of Chapter III) is a boss in [Chapter III – The Arcana]({{ '/arcana.html' | relative_url }}). The halcyon days, the dance of the two kingfishers. She dealt out the Arcana, laid your days on the cards and kept the last card for herself. Now she dances, a wand in each hand, inside a wreath of laurel that turns round her and never stops. In the corners of her card stand the four creatures of the fixed signs: bull, lion, eagle and man. The same four you met first in Aletheia.
 
 <blockquote class="q">All of it, every day of it. So I dance. Will you?<cite>on waking</cite></blockquote>
 

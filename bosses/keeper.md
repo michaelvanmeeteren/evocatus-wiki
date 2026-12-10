@@ -15,7 +15,7 @@ crumb: "aletheia"
 <tr><th>Place</th><td>The cistern, reached only along the aqueduct</td></tr>
 <tr><th>Power</th><td><b>Heart of the Keeper</b><br>You can bear one more blow.</td></tr>
 <tr><th>Weak spots</th><td>Crystals on the body; heart and back open only after the trick</td></tr>
-<tr><th>Contract</th><td>Contract I, boss 3 of 13</td></tr>
+<tr><th>Contract</th><td>Chapter I, boss 3 of 13</td></tr>
 </table>
 </aside>
 
@@ -23,17 +23,17 @@ crumb: "aletheia"
 
 **Thales** (Aquarius (the Water-Bearer)) is a boss in [Chapter I – Aletheia]({{ '/aletheia.html' | relative_url }}). The statue of a fountain: a tall robed figure, hooded, standing waist-deep in his own stone basin, a great urn in his hand pouring a stream that has set to crystal. He does not walk: the whole fountain grinds across the floor. The Water-Bearer is cut into the robe. He kept the water clean for a city that was already gone.
 
-<blockquote class="q">You came by the water road. So did I, long ago.<cite>on waking</cite></blockquote>
+<blockquote class="q">Thirsty? Everyone who comes this far is thirsty.<cite>on waking</cite></blockquote>
 
 ## Story
 
 Halfway through the fight:
 
-<blockquote class="q">I kept it clean. Every day. For no one. Every day.<cite>Thales</cite></blockquote>
+<blockquote class="q">I drew for you once. I will not draw again.<cite>Thales</cite></blockquote>
 
 On falling:
 
-<blockquote class="q">...let it fill. Let the dark water fill.<cite>Thales</cite></blockquote>
+<blockquote class="q">...drink, then. She meant it for you.<cite>Thales</cite></blockquote>
 
 Outside the arena a shade waits and speaks of this boss:
 

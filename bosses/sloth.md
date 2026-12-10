@@ -15,13 +15,13 @@ crumb: "vitium"
 <tr><th>Place</th><td>The Unmade Bed</td></tr>
 <tr><th>Power</th><td><b>Heart of Sloth</b><br>Stand still a while and a lost mark comes back.</td></tr>
 <tr><th>Weak spots</th><td>Crystals on the body; back and heart open only after the trick</td></tr>
-<tr><th>Contract</th><td>Contract II, boss 4 of 8</td></tr>
+<tr><th>Contract</th><td>Chapter II, boss 4 of 8</td></tr>
 </table>
 </aside>
 
 # Lentulus
 
-**Lentulus** (Sin IV (Sloth)) is a boss in [Chapter II – Vitium]({{ '/vitium.html' | relative_url }}). An Evocatus who lay down between two contracts and never saw a reason to get up. Now a great snail of stone: a soft foot, a shell wound in on itself on his back, eyes on stalks with their lids half down, and still the nightcap he lay down in. Slow in everything, and what he does is heavy.
+**Lentulus** (Sin IV (Sloth)) is a boss in [Chapter II – Vitium]({{ '/vitium.html' | relative_url }}). All the days you meant to, and did not. Now a great snail of stone: a soft foot, a shell wound in on itself on his back, eyes on stalks with their lids half down, and still the nightcap he lay down in. Slow in everything, and what he does is heavy.
 
 <blockquote class="q">Mm. Is it morning. Go away. Come back when it isn't.<cite>on waking</cite></blockquote>
 

@@ -15,7 +15,7 @@ crumb: "aletheia"
 <tr><th>Place</th><td>The garrison's archery range</td></tr>
 <tr><th>Power</th><td><b>Heart of the Warden</b><br>Your harpoon reaches farther.</td></tr>
 <tr><th>Weak spots</th><td>Crystals on the body; back open only after the trick</td></tr>
-<tr><th>Contract</th><td>Contract I, boss 4 of 13</td></tr>
+<tr><th>Contract</th><td>Chapter I, boss 4 of 13</td></tr>
 </table>
 </aside>
 
@@ -23,17 +23,17 @@ crumb: "aletheia"
 
 **Kallias** (Sagittarius (the Archer)) is a boss in [Chapter I – Aletheia]({{ '/aletheia.html' | relative_url }}). A bird of prey that stands like a man: a hawk's head with a hooked beak and a crest of crystal feathers, wings folded down his back, a fanned tail, long bird's legs on talons, and still a man's arms for the great stone bow. The Archer's Teapot is cut into his breastplate.
 
-<blockquote class="q">You walked into my sight. Few walk out of it.<cite>on waking</cite></blockquote>
+<blockquote class="q">Feet apart. Breathe out. Now loose.<cite>on waking</cite></blockquote>
 
 ## Story
 
 Halfway through the fight:
 
-<blockquote class="q">Thirty years on this range. I do not miss. I do not.<cite>Kallias</cite></blockquote>
+<blockquote class="q">You flinch. You always flinched.<cite>Kallias</cite></blockquote>
 
 On falling:
 
-<blockquote class="q">...a clean shot. At last, somebody's clean shot.<cite>Kallias</cite></blockquote>
+<blockquote class="q">...she hit it. The very first time, she hit it.<cite>Kallias</cite></blockquote>
 
 Outside the arena a shade waits and speaks of this boss:
 

@@ -15,7 +15,7 @@ crumb: "aletheia"
 <tr><th>Place</th><td>The tide flats</td></tr>
 <tr><th>Power</th><td><b>Heart of the Shell</b><br>The first blow of every fight glances off you.</td></tr>
 <tr><th>Weak spots</th><td>Crystals on the body; back open only after the trick</td></tr>
-<tr><th>Contract</th><td>Contract I, boss 8 of 13</td></tr>
+<tr><th>Contract</th><td>Chapter I, boss 8 of 13</td></tr>
 </table>
 </aside>
 
@@ -23,17 +23,17 @@ crumb: "aletheia"
 
 **Damon** (Cancer (the Crab)) is a boss in [Chapter I – Aletheia]({{ '/aletheia.html' | relative_url }}). A true crab of stone: a wide low shell on eight legs, eyes on stalks over its rim, his right claw one huge flat hand held across his front like a shield, his left a small quick pincer. The Crab is cut into his shell. There is nothing on the shield.
 
-<blockquote class="q">The tide comes in. The tide goes out. I stay where I am.<cite>on waking</cite></blockquote>
+<blockquote class="q">I am not leaving this house. The sea is right there.<cite>on waking</cite></blockquote>
 
 ## Story
 
 Halfway through the fight:
 
-<blockquote class="q">Go round me? Nothing goes round me. Nothing.<cite>Damon</cite></blockquote>
+<blockquote class="q">Go round me? This is my door.<cite>Damon</cite></blockquote>
 
 On falling:
 
-<blockquote class="q">...the tide is turning. Let it carry me out.<cite>Damon</cite></blockquote>
+<blockquote class="q">...leave it, then. We outgrew it.<cite>Damon</cite></blockquote>
 
 Outside the arena a shade waits and speaks of this boss:
 

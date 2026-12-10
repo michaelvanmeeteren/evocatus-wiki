@@ -15,7 +15,7 @@ crumb: "arcana"
 <tr><th>Place</th><td>Card XII of the Arcana</td></tr>
 <tr><th>Power</th><td><b>Heart of the Hanged Man</b><br>While your line is fast in a crystal, dashes come back twice as fast.</td></tr>
 <tr><th>Weak spots</th><td>Crystals on the body; heart and back open only after the trick</td></tr>
-<tr><th>Contract</th><td>Contract III, boss 2 of 7</td></tr>
+<tr><th>Contract</th><td>Chapter III, boss 2 of 7</td></tr>
 </table>
 </aside>
 

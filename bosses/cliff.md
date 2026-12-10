@@ -15,7 +15,7 @@ crumb: "aletheia"
 <tr><th>Place</th><td>The gorge, with rock shelves high in its walls</td></tr>
 <tr><th>Power</th><td><b>Heart of the Cliff</b><br>Jump again off any wall you touch in the air.</td></tr>
 <tr><th>Weak spots</th><td>Crystals on the body; heart and back open only after the trick</td></tr>
-<tr><th>Contract</th><td>Contract I, boss 11 of 13</td></tr>
+<tr><th>Contract</th><td>Chapter I, boss 11 of 13</td></tr>
 </table>
 </aside>
 
@@ -23,17 +23,17 @@ crumb: "aletheia"
 
 **Aigeus** (Capricornus (the Goat)) is a boss in [Chapter I – Aletheia]({{ '/aletheia.html' | relative_url }}). An ibex of stone, stocky and sure-footed on split hooves, neck held high, a beard of stone, and two great ridged horns sweeping up and back over him like sickles, crystal at their tips. The Goat is cut into his flanks.
 
-<blockquote class="q">Up here the air is clean. Down there is only you.<cite>on waking</cite></blockquote>
+<blockquote class="q">Higher. You can see the sea from the top.<cite>on waking</cite></blockquote>
 
 ## Story
 
 Halfway through the fight:
 
-<blockquote class="q">Climb, then! Climb if you want me!<cite>Aigeus</cite></blockquote>
+<blockquote class="q">Give me your hand. Climb!<cite>Aigeus</cite></blockquote>
 
 On falling:
 
-<blockquote class="q">...the bottom. So this is what it looks like.<cite>Aigeus</cite></blockquote>
+<blockquote class="q">...there it is. The whole sea, all of it.<cite>Aigeus</cite></blockquote>
 
 Outside the arena a shade waits and speaks of this boss:
 

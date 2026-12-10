@@ -15,13 +15,13 @@ crumb: "vitium"
 <tr><th>Place</th><td>The Cold Forge</td></tr>
 <tr><th>Power</th><td><b>Heart of Wrath</b><br>With one mark left, your dashes come back three times as fast.</td></tr>
 <tr><th>Weak spots</th><td>Crystals on the body; heart open only after the trick</td></tr>
-<tr><th>Contract</th><td>Contract II, boss 3 of 8</td></tr>
+<tr><th>Contract</th><td>Chapter II, boss 3 of 8</td></tr>
 </table>
 </aside>
 
 # Furius
 
-**Furius** (Sin III (Wrath)) is a boss in [Chapter II – Vitium]({{ '/vitium.html' | relative_url }}). An Evocatus who was angry once, with reason, and found it was the only thing that ever made him strong. Now he walks burning: a heavy body of smouldering stone, fists like coals, tongues of flame leaping off his shoulders, back, arms and legs, a tall flame for hair. Every crystal you take and every blow he throws feeds it.
+**Furius** (Sin III (Wrath)) is a boss in [Chapter II – Vitium]({{ '/vitium.html' | relative_url }}). The days you shouted. Anger was the only thing that ever made you feel strong. Now he walks burning: a heavy body of smouldering stone, fists like coals, tongues of flame leaping off his shoulders, back, arms and legs, a tall flame for hair. Every crystal you take and every blow he throws feeds it.
 
 <blockquote class="q">Good. Good. Somebody to hit.<cite>on waking</cite></blockquote>
 

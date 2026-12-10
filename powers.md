@@ -23,7 +23,7 @@ Every boss you defeat leaves its heart behind. Take it and you gain a power that
 | **Heart of the Balance** | A lost mark comes back after a minute unharmed. | [Aristides]({{ '/bosses/scales.html' | relative_url }}) |
 | **Heart of the Cliff** | Jump again off any wall you touch in the air. | [Aigeus]({{ '/bosses/cliff.html' | relative_url }}) |
 | **Heart of the Tides** | Hold jump as you fall and you drift down slowly. | [Nerea & Halia]({{ '/bosses/tides.html' | relative_url }}) |
-| **The Last Reading** | The last reading: the sky over Aletheia is empty. His fall ends Contract I. | [Hipparchos]({{ '/bosses/stars.html' | relative_url }}) |
+| **The Last Reading** | The last reading: the sky over Aletheia is empty. His fall ends Aletheia. | [Hipparchos]({{ '/bosses/stars.html' | relative_url }}) |
 
 ## [Chapter II – Vitium]({{ '/vitium.html' | relative_url }})
 

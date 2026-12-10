@@ -15,7 +15,7 @@ crumb: "aletheia"
 <tr><th>Place</th><td>The dead field, with grain taller than you</td></tr>
 <tr><th>Power</th><td><b>Heart of the Reaper</b><br>A missed harpoon comes back to you far faster.</td></tr>
 <tr><th>Weak spots</th><td>Crystals on the body; heart and back open only after the trick</td></tr>
-<tr><th>Contract</th><td>Contract I, boss 9 of 13</td></tr>
+<tr><th>Contract</th><td>Chapter I, boss 9 of 13</td></tr>
 </table>
 </aside>
 
@@ -23,17 +23,17 @@ crumb: "aletheia"
 
 **Demetria** (Virgo (the Maiden)) is a boss in [Chapter I – Aletheia]({{ '/aletheia.html' | relative_url }}). Tall and slender, her armour falling to the ground like a long robe, her face uncovered under a circlet with her bright star (Spica) on it. Great stone wings with crystal feathers stand behind her; she holds a sheaf of crystal ears, and a scythe whose blade is a sickle moon.
 
-<blockquote class="q">Nothing has grown here in a hundred years. I bring it in all the same.<cite>on waking</cite></blockquote>
+<blockquote class="q">Bring it in before the rain. Both of us.<cite>on waking</cite></blockquote>
 
 ## Story
 
 Halfway through the fight:
 
-<blockquote class="q">Lie down with the grain. It does not hurt for long.<cite>Demetria</cite></blockquote>
+<blockquote class="q">Faster. The sky is turning.<cite>Demetria</cite></blockquote>
 
 On falling:
 
-<blockquote class="q">...the last sheaf. Someone else can carry it now.<cite>Demetria</cite></blockquote>
+<blockquote class="q">...the last sheaf. She sang the whole way home.<cite>Demetria</cite></blockquote>
 
 Outside the arena a shade waits and speaks of this boss:
 

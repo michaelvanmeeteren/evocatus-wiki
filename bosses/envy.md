@@ -15,13 +15,13 @@ crumb: "vitium"
 <tr><th>Place</th><td>The Hall of Glass</td></tr>
 <tr><th>Power</th><td><b>Heart of Envy</b><br>For a moment after every dash, nothing can touch you.</td></tr>
 <tr><th>Weak spots</th><td>Crystals on the body; heart open only after the trick</td></tr>
-<tr><th>Contract</th><td>Contract II, boss 2 of 8</td></tr>
+<tr><th>Contract</th><td>Chapter II, boss 2 of 8</td></tr>
 </table>
 </aside>
 
 # Tertius
 
-**Tertius** (Sin II (Envy)) is a boss in [Chapter II – Vitium]({{ '/vitium.html' | relative_url }}). An Evocatus who could never be the one sent first, and so learned to be whoever was. Now a chameleon of stone, low on four sprawled legs, a tail curled under him, turret eyes that each look their own way, and your own face scratched into his casque. His launcher, made from memory and not quite right, is his tongue.
+**Tertius** (Sin II (Envy)) is a boss in [Chapter II – Vitium]({{ '/vitium.html' | relative_url }}). The lives you wanted that were other people's; even hers, sometimes. Now a chameleon of stone, low on four sprawled legs, a tail curled under him, turret eyes that each look their own way, and your own face scratched into his casque. His launcher, made from memory and not quite right, is his tongue.
 
 <blockquote class="q">You. Always you. It should have been me. Let me show you how it's done.<cite>on waking</cite></blockquote>
 

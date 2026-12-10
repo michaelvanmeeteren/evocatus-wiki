@@ -15,13 +15,13 @@ crumb: "arcana"
 <tr><th>Place</th><td>Card IX of the Arcana</td></tr>
 <tr><th>Power</th><td><b>Heart of the Hermit</b><br>Nothing to wield: only what you remember.</td></tr>
 <tr><th>Weak spots</th><td>Crystals on the body; heart and back open only after the trick</td></tr>
-<tr><th>Contract</th><td>Contract III, boss 6 of 7</td></tr>
+<tr><th>Contract</th><td>Chapter III, boss 6 of 7</td></tr>
 </table>
 </aside>
 
 # Anselmo
 
-**Anselmo** (Card IX – The Hermit) is a boss in [Chapter III – The Arcana]({{ '/arcana.html' | relative_url }}). He took the Arcana contract to get away from everyone, and has not spoken since. An old owl, big as a house, a lantern with a star burning in it hung from one wing. He has kept his card in the dark so long he no longer needs the lamp: in the dark his eyes go round and round, and he listens, until they find you.
+**Anselmo** (Card IX – The Hermit) is a boss in [Chapter III – The Arcana]({{ '/arcana.html' | relative_url }}). When you went off alone and would let no one follow, not even her. He has not spoken since. An old owl, big as a house, a lantern with a star burning in it hung from one wing. He has kept his card in the dark so long he no longer needs the lamp: in the dark his eyes go round and round, and he listens, until they find you.
 
 <blockquote class="q">Shh. Listen.<cite>on waking</cite></blockquote>
 

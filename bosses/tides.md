@@ -15,25 +15,25 @@ crumb: "aletheia"
 <tr><th>Place</th><td>The drowned temple</td></tr>
 <tr><th>Power</th><td><b>Heart of the Tides</b><br>Hold jump as you fall and you drift down slowly.</td></tr>
 <tr><th>Weak spots</th><td>Crystals on the body; heart open only after the trick</td></tr>
-<tr><th>Contract</th><td>Contract I, boss 12 of 13</td></tr>
+<tr><th>Contract</th><td>Chapter I, boss 12 of 13</td></tr>
 </table>
 </aside>
 
 # Nerea & Halia
 
-**Nerea & Halia** (Pisces (the Fishes)) is a boss in [Chapter I – Aletheia]({{ '/aletheia.html' | relative_url }}). Two Evocati who drowned together. Now two great fish of stone that swim in the air above the water, blunt-headed and deep-bodied, crystal rays in their fins. A cord of light runs between their tails.
+**Nerea & Halia** (Pisces (the Fishes)) is a boss in [Chapter I – Aletheia]({{ '/aletheia.html' | relative_url }}). The day you swam out past the rocks together, a cord between you. Now two great fish of stone that swim in the air above the water, blunt-headed and deep-bodied, crystal rays in their fins. A cord of light runs between their tails.
 
-<blockquote class="q">Two of us went under. Two of us came up. Not the same two.<cite>on waking</cite></blockquote>
+<blockquote class="q">Out past the rocks. Hold the cord. I have you.<cite>on waking</cite></blockquote>
 
 ## Story
 
 Halfway through the fight:
 
-<blockquote class="q">Round and round. You cannot watch us both.<cite>Nerea & Halia</cite></blockquote>
+<blockquote class="q">Do not let go of it. Do not let go.<cite>Nerea & Halia</cite></blockquote>
 
 On falling:
 
-<blockquote class="q">...together, then. The way we went in.<cite>Nerea & Halia</cite></blockquote>
+<blockquote class="q">...together, then. Back to the shore.<cite>Nerea & Halia</cite></blockquote>
 
 Outside the arena a shade waits and speaks of this boss:
 

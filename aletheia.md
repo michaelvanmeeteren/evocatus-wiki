@@ -7,7 +7,7 @@ title: "Chapter I – Aletheia"
 <div class="ibtitle">Aletheia</div>
 <img src="{{ '/img/world/1_high.png' | relative_url }}" alt="Aletheia">
 <table>
-<tr><th>Chapter</th><td>Contract I</td></tr>
+<tr><th>Chapter</th><td>Chapter I</td></tr>
 <tr><th>Kind</th><td>Open country with a city, an aqueduct and ruins</td></tr>
 <tr><th>Colours</th><td>Grey stone, white lines</td></tr>
 <tr><th>Bosses</th><td>13</td></tr>
@@ -19,7 +19,7 @@ title: "Chapter I – Aletheia"
 
 # Chapter I – Aletheia
 
-**Aletheia** is the world of Contract I. The first contract. Open country with a city, an aqueduct and ruins, in grey with white lines. Twelve former Evocati, each with a sign of the zodiac, guard an arena each. Once all twelve have fallen, the stair to the sky opens and Hipparchos, the Star Watcher, waits.
+**Aletheia** is the world of Chapter I. The days you shared. Open country with a city, an aqueduct and ruins, in grey with white lines. Twelve of those days, each under a sign of the zodiac, guard an arena each. Once all twelve have fallen, the stair to the sky opens and Hipparchos, the Star Watcher, waits.
 
 ## Map
 
@@ -91,7 +91,7 @@ You start in the plaza with the first boss. The gates of the six late ones are s
 
 ## The Star Watcher
 
-**Hipparchos, the Star Watcher**, waits above the clouds, reached by the stair once the twelve have fallen. He draws lines of light between stars; those lines bind him just as they bind you. Make sure a burning line hangs between you when he strides at you. His fall is the end of Contract I: the sky over Aletheia is empty, and the company has a next contract.
+**Hipparchos, the Star Watcher**, waits above the clouds, reached by the stair once the twelve have fallen. He draws lines of light between stars; those lines bind him just as they bind you. Make sure a burning line hangs between you when he strides at you. His fall is the end of Aletheia: the sky over it is empty, Halcy remembers her name, and a portal opens to what you blame yourself for.
 
 ## Portals
 

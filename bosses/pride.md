@@ -15,13 +15,13 @@ crumb: "vitium"
 <tr><th>Place</th><td>The High Court</td></tr>
 <tr><th>Power</th><td><b>Heart of Pride</b><br>Nothing to wield: only what you remember.</td></tr>
 <tr><th>Weak spots</th><td>Crystals on the body; heart and back open only after the trick</td></tr>
-<tr><th>Contract</th><td>Contract II, boss 7 of 8</td></tr>
+<tr><th>Contract</th><td>Chapter II, boss 7 of 8</td></tr>
 </table>
 </aside>
 
 # Tarquin
 
-**Tarquin** (Sin VII (Pride)) is a boss in [Chapter II – Vitium]({{ '/vitium.html' | relative_url }}). The first Evocatus, he says, and the best, and he never once looked down. A peacock as tall as a house, his train fanned behind him and every feather an eye, a crest grown into his head like a crown, and one long feather of his own in his wing for a sceptre. His beak always lifted.
+**Tarquin** (Sin VII (Pride)) is a boss in [Chapter II – Vitium]({{ '/vitium.html' | relative_url }}). You could never say you were wrong, not even at the end, and you never once looked down. A peacock as tall as a house, his train fanned behind him and every feather an eye, a crest grown into his head like a crown, and one long feather of his own in his wing for a sceptre. His beak always lifted.
 
 <blockquote class="q">Kneel. Everyone kneels. You will too, before the end.<cite>on waking</cite></blockquote>
 

@@ -15,13 +15,13 @@ crumb: "vitium"
 <tr><th>Place</th><td>The Walled Garden</td></tr>
 <tr><th>Power</th><td><b>Heart of Lust</b><br>The harpoon's line draws you in far faster.</td></tr>
 <tr><th>Weak spots</th><td>Crystals on the body; back and heart open only after the trick</td></tr>
-<tr><th>Contract</th><td>Contract II, boss 6 of 8</td></tr>
+<tr><th>Contract</th><td>Chapter II, boss 6 of 8</td></tr>
 </table>
 </aside>
 
 # Lucilla
 
-**Lucilla** (Sin VI (Lust)) is a boss in [Chapter II – Vitium]({{ '/vitium.html' | relative_url }}). An Evocatus who wanted to be wanted more than anything, and learned to make anything come to her. Tall and slight under veil on veil, long ribbons trailing from her wrists, her face never quite shown.
+**Lucilla** (Sin VI (Lust)) is a boss in [Chapter II – Vitium]({{ '/vitium.html' | relative_url }}). Wanting, for its own sake: what pulled you away from her. Tall and slight under veil on veil, long ribbons trailing from her wrists, her face never quite shown.
 
 <blockquote class="q">There you are. Don't stand so far away. Come here.<cite>on waking</cite></blockquote>
 

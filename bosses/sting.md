@@ -15,7 +15,7 @@ crumb: "aletheia"
 <tr><th>Place</th><td>The fighting pit, where prisoners were made to fight</td></tr>
 <tr><th>Power</th><td><b>Heart of the Sting</b><br>You can dash again sooner.</td></tr>
 <tr><th>Weak spots</th><td>Crystals on the body; heart and back open only after the trick</td></tr>
-<tr><th>Contract</th><td>Contract I, boss 5 of 13</td></tr>
+<tr><th>Contract</th><td>Chapter I, boss 5 of 13</td></tr>
 </table>
 </aside>
 
@@ -23,17 +23,17 @@ crumb: "aletheia"
 
 **Nikandros** (Scorpio (the Scorpion)) is a boss in [Chapter I – Aletheia]({{ '/aletheia.html' | relative_url }}). A true scorpion of plated stone: a low body on eight legs, great crystal-toothed pincers held out before him, and a jointed tail curling up and forward over his head to a crystal sting. The Scorpion is cut into his back.
 
-<blockquote class="q">The sand carries every step. I hear all of yours.<cite>on waking</cite></blockquote>
+<blockquote class="q">Say it, then. Say what you said on the road.<cite>on waking</cite></blockquote>
 
 ## Story
 
 Halfway through the fight:
 
-<blockquote class="q">Hold still. It is kinder if you hold still.<cite>Nikandros</cite></blockquote>
+<blockquote class="q">Still? You still think you were right?<cite>Nikandros</cite></blockquote>
 
 On falling:
 
-<blockquote class="q">...warm. I had forgotten the sand was warm.<cite>Nikandros</cite></blockquote>
+<blockquote class="q">...warm sand. We sat in it after, and laughed.<cite>Nikandros</cite></blockquote>
 
 Outside the arena a shade waits and speaks of this boss:
 

@@ -15,7 +15,7 @@ crumb: "arcana"
 <tr><th>Place</th><td>Card XVI of the Arcana</td></tr>
 <tr><th>Power</th><td><b>Heart of the Tower</b><br>A tricked boss stays open a third longer.</td></tr>
 <tr><th>Weak spots</th><td>Crystals on the body; heart and back open only after the trick</td></tr>
-<tr><th>Contract</th><td>Contract III, boss 1 of 7</td></tr>
+<tr><th>Contract</th><td>Chapter III, boss 1 of 7</td></tr>
 </table>
 </aside>
 

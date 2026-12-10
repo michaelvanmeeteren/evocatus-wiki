@@ -15,7 +15,7 @@ crumb: "arcana"
 <tr><th>Place</th><td>Card XVIII of the Arcana</td></tr>
 <tr><th>Power</th><td><b>Heart of the Moon</b><br>For a moment after every crystal you break, nothing can touch you.</td></tr>
 <tr><th>Weak spots</th><td>Crystals on the body; heart and back open only after the trick</td></tr>
-<tr><th>Contract</th><td>Contract III, boss 5 of 7</td></tr>
+<tr><th>Contract</th><td>Chapter III, boss 5 of 7</td></tr>
 </table>
 </aside>
 

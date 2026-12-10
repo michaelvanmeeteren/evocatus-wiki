@@ -15,13 +15,13 @@ crumb: "vitium"
 <tr><th>Place</th><td>The Struck Name, in the dark off the plain</td></tr>
 <tr><th>Power</th><td><b>Heart of Sorrow</b><br>Nothing to wield: only what you remember.</td></tr>
 <tr><th>Weak spots</th><td>Crystals on the body; heart and back open only after the trick</td></tr>
-<tr><th>Contract</th><td>Contract II, boss 8 of 8</td></tr>
+<tr><th>Contract</th><td>Chapter II, boss 8 of 8</td></tr>
 </table>
 </aside>
 
 # Tristitia
 
-**Tristitia** (The eighth sin (Sorrow)) is a boss in [Chapter II – Vitium]({{ '/vitium.html' | relative_url }}). Once there were eight evil thoughts, not seven, and the eighth was sorrow. When the list was cut down her name was the one left off; the company never wrote her a file. She was the first sent to Vitium and the only one nobody came for. Tall and stooped, veiled to the floor, her hands always at her face.
+**Tristitia** (The eighth sin (Sorrow)) is a boss in [Chapter II – Vitium]({{ '/vitium.html' | relative_url }}). Once there were eight evil thoughts, not seven, and the eighth was sorrow. When the list was cut down her name was the one left off. She is not something you did: she is what was left after. Tall and stooped, veiled to the floor, her hands always at her face.
 
 <blockquote class="q">Nobody came. For so long, nobody came. And now you.<cite>on waking</cite></blockquote>
 

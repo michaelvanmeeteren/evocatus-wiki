@@ -15,7 +15,7 @@ crumb: "aletheia"
 <tr><th>Place</th><td>The plaza</td></tr>
 <tr><th>Power</th><td><b>Heart of Kleon</b><br>You can dash once in mid-air.</td></tr>
 <tr><th>Weak spots</th><td>Crystals on the body; heart open only after the trick</td></tr>
-<tr><th>Contract</th><td>Contract I, boss 1 of 13</td></tr>
+<tr><th>Contract</th><td>Chapter I, boss 1 of 13</td></tr>
 </table>
 </aside>
 
@@ -23,17 +23,17 @@ crumb: "aletheia"
 
 **Kleon** (Taurus (the Bull)) is a boss in [Chapter I – Aletheia]({{ '/aletheia.html' | relative_url }}). A hulk of stone that goes on its knuckles like an ape: a vast armoured chest and shoulders, arms long enough to walk on, short legs, and a bull's head where his helm was, crystal horns grown out of it. The stars of the Bull are cut into his breastplate, and his weak spots sit on those stars. He held his plaza longer than anyone held anything.
 
-<blockquote class="q">...another one. There is always another one.<cite>on waking</cite></blockquote>
+<blockquote class="q">All night at her father's door. I can stand here all night.<cite>on waking</cite></blockquote>
 
 ## Story
 
 Halfway through the fight:
 
-<blockquote class="q">They chose me too. Did they tell you what it costs?<cite>Kleon</cite></blockquote>
+<blockquote class="q">Go? I was told to wait. So I wait.<cite>Kleon</cite></blockquote>
 
 On falling:
 
-<blockquote class="q">...relieved. Tell them I am relieved of my post.<cite>Kleon</cite></blockquote>
+<blockquote class="q">...the door. Morning, and the door opens.<cite>Kleon</cite></blockquote>
 
 Outside the arena a shade waits and speaks of this boss:
 

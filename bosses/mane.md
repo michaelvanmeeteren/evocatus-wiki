@@ -15,7 +15,7 @@ crumb: "aletheia"
 <tr><th>Place</th><td>The sun court, with the broken throne</td></tr>
 <tr><th>Power</th><td><b>Heart of the Mane</b><br>You can jump higher.</td></tr>
 <tr><th>Weak spots</th><td>Crystals on the body; heart and back open only after the trick</td></tr>
-<tr><th>Contract</th><td>Contract I, boss 6 of 13</td></tr>
+<tr><th>Contract</th><td>Chapter I, boss 6 of 13</td></tr>
 </table>
 </aside>
 
@@ -23,17 +23,17 @@ crumb: "aletheia"
 
 **Leontios** (Leo (the Lion)) is a boss in [Chapter I – Aletheia]({{ '/aletheia.html' | relative_url }}). A great cat of stone on four legs, deep-chested and long, a mane of crystal rays standing out round his face like the sun, and a little crystal sun at the end of his tail. The Lion is cut into his flanks.
 
-<blockquote class="q">Kneel. The sun still rises over this court, and so do I.<cite>on waking</cite></blockquote>
+<blockquote class="q">Stay in the sun with me. The day is long.<cite>on waking</cite></blockquote>
 
 ## Story
 
 Halfway through the fight:
 
-<blockquote class="q">Run, then! I always liked it better when they ran.<cite>Leontios</cite></blockquote>
+<blockquote class="q">Do not go inside. Not yet. Not today.<cite>Leontios</cite></blockquote>
 
 On falling:
 
-<blockquote class="q">...so the sun sets after all. Good. It is cooler.<cite>Leontios</cite></blockquote>
+<blockquote class="q">...so the sun sets after all. It was a good day.<cite>Leontios</cite></blockquote>
 
 Outside the arena a shade waits and speaks of this boss:
 

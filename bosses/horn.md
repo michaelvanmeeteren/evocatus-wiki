@@ -15,7 +15,7 @@ crumb: "aletheia"
 <tr><th>Place</th><td>The siege yard, among the rubble</td></tr>
 <tr><th>Power</th><td><b>Heart of the Horn</b><br>Your dash carries you further.</td></tr>
 <tr><th>Weak spots</th><td>Crystals on the body; heart and back open only after the trick</td></tr>
-<tr><th>Contract</th><td>Contract I, boss 7 of 13</td></tr>
+<tr><th>Contract</th><td>Chapter I, boss 7 of 13</td></tr>
 </table>
 </aside>
 
@@ -23,17 +23,17 @@ crumb: "aletheia"
 
 **Kriton** (Aries (the Ram)) is a boss in [Chapter I – Aletheia]({{ '/aletheia.html' | relative_url }}). Short and broad, his helm swept back into two great curled horns of stone with crystal along their ridges. The Ram's four stars are cut across his chest; his horns are weak spots too.
 
-<blockquote class="q">They built that gate to stop me. I went through it. I go through everything.<cite>on waking</cite></blockquote>
+<blockquote class="q">Another post. Another beam. It will hold.<cite>on waking</cite></blockquote>
 
 ## Story
 
 Halfway through the fight:
 
-<blockquote class="q">Again! Get up and let me hit you again!<cite>Kriton</cite></blockquote>
+<blockquote class="q">Again! Drive it in again!<cite>Kriton</cite></blockquote>
 
 On falling:
 
-<blockquote class="q">...it gave. Everything gives. Even me.<cite>Kriton</cite></blockquote>
+<blockquote class="q">...it holds. Our gate. It holds.<cite>Kriton</cite></blockquote>
 
 Outside the arena a shade waits and speaks of this boss:
 
